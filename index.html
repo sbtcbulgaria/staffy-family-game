@@ -127,7 +127,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='27.12-3',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='27.12-4',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
@@ -1577,7 +1577,7 @@ function dogInfo(d){if(!d||typeof d.n!='string')return null;const l=String(d.l||
  return{n:d.n.replace(/[<>&"']/g,'').slice(0,30)||'Dog',c:C[d.c]?d.c:'BG',f:!!d.f,L:{coat:int(l[0],5),pat:int(l[1],1),mark:int(l[2],2),ears:int(l[3],1),eyes:int(l[4],2),collar:int(l[5],4)},w:[col(w[0]),col(w[1])],p:int(d.p,1e6),v:Math.max(1,int(d.v,30)),a:int(d.a,1e6),k:!!d.k}}
 let profSent='';async function netProfile(){if(!LIVE.on)return;const K=LOOK,d={n:NAME,c:MYC,f:FEM,l:[K.coat,K.pat,K.mark,K.ears,K.eyes,K.collar].join(),w:[ST.wear.collar||'',ST.wear.band||''].join(),p:Math.round(ST.pts),v:lv(),a:ST.pawsGot||0,k:!!ST.champ},j=JSON.stringify(d);if(j==profSent)return;await NET.live.profile(d);profSent=j}
 const myPos=()=>{const p=me.root.position,here=['walk','meet','growl','tug','ringp'].includes(mode);return[p.x.toFixed(2),p.z.toFixed(2),(me.yaw%6.2832).toFixed(2),me.act||'',here?0:1].join()};
-async function netStart(){if(LIVE.on||!NET.me.member)return;LIVE.on=true;try{await cloud();await netProfile()}catch(e){LIVE.on=false;setTimeout(netStart,15000);return}
+async function netStart(){if(LIVE.on||!NET.me.member)return;LIVE.on=true;try{await cloud();await netProfile()}catch(e){LIVE.on=false;setTimeout(netStart,15000);return}LOG.send=NET.live.log;LOG.flush();
  ST.chat.unread=0;badge();
  const join=()=>{if(LIVE.out)LIVE.out();LIVE.out=NET.live.enter(myPos,up=>{LIVE.up=up;LIVE.last=''})};join();
  document.addEventListener('visibilitychange',()=>{if(document.hidden){LIVE.up=false;if(LIVE.out)LIVE.out();LIVE.out=null;NET.live.leave()}else join()});
@@ -2667,7 +2667,7 @@ function loop(now){DUCKS.forEach((d,i)=>{d.position.y=.12+Math.sin(now*.002+i*2)
 LX.name(NAME);setInterval(()=>LX.name(NAME),1500);LX.watch(document);
 needsUI();goalUI();
 if(!ST.me){if(ME_&&ME_.test){ST.me=ME_;save()}else if(!NET.ON)openMaker('new')}
-if(NET.ON){startOnline();if(NET.me.member){LOG.send=NET.live.log;LOG.flush()}}
+if(NET.ON)startOnline();
 if(ST.me&&!ST.intro){ST.intro=true;save();sheet(`<h2>Welcome to Staffy Family</h2><p>🏠 You start <b>at home</b> (the house with the red roof and the HOME sign at the south end of the park; the roof opens when you are inside). Feed your dog, take it out to pee, put it to bed, play with the toys.</p><p>🐾 The text at the bottom always says <b>what to do next</b>. A <b>golden trail</b> on the ground leads you there. Sniff makes it brighter.</p><p>🌳 The park is big. Walk into another dog to <b>Sniff, Play or Growl</b>.</p><p>🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.</p><p>🏆 The <b>Show Ring</b> is the green arch at the far end: alone or with people in a waiting room.</p><p>🐶 Tap your dog's name at the top for the <b>profile</b>: invites, shop, language.</p><p>≡ The menu has the rest: map, tasks, shop, chat, sound and language.</p><button class="btn" data-x>Let's go</button>`);$('#act').classList.add('pulse')}
 /* ================= NICE: living grass, clouds and their shadows, wind, butterflies and petals ================= */
 const NU={o:{value:new THREE.Vector2(-45,-39)},g:{value:new THREE.Color('#ffffff')},t:{value:0},p:{value:new THREE.Vector2()},c:{value:null},m:{value:null},cl:{value:1}};
