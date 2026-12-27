@@ -227,6 +227,9 @@ Talk with the park	Говори с парка
 More: profile, levels, sound, guide…	Още: профил, нива, звук, помощ…
 More	Още
 Sound	Звук
+Joystick	Джойстик
+Bottom left, moves your dog	Долу вляво, движи кучето
+<b>Move:</b> use the joystick at the bottom left: a little to walk, all the way to run. You can also tap or hold the ground and your dog goes there.	<b>Движение:</b> с джойстика долу вляво: леко за ходене, докрай за тичане. Можеш и да докоснеш или задържиш земята и кучето отива там.
 Bark, steps, bones, fanfare	Лай, стъпки, кокали, фанфари
 Vibration	Вибрация
 A light buzz for bones and levels	Леко бръмчене при кокал и ново ниво
@@ -1466,4 +1469,8 @@ You found the {0}! +20 points	Откри ново място: {0}! +20 точк�
 🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.	В парка: <b>Спортната арена</b> с гонене на примамка, теглене и аджилити (сам или с хора) и <b>Дъжд от кокали</b>. Те тренират кучето за ринга.
 🏆 The <b>Show Ring</b> is the green arch at the far end: alone or with people in a waiting room.	<b>Рингът</b> е зелената арка в далечния край: сам или с хора от чакалнята.
 🐶 Tap your dog's name at the top for the <b>profile</b>: invites, shop, language.	Докосни името на кучето горе за <b>профила</b>: покани, магазин, език.
+Stop the game?	Да спра ли играта?
+Stop this game first, then you can open something else.	Първо спри тази игра и после отвори друго.
+Keep playing	Продължи играта
+Stopped	Спряно
 `;

@@ -57,6 +57,7 @@ export const live={
  photo:(who,id)=>slow(val(`${live.room(who)}/p/${id}`)),
  del:(who,id,ph)=>slow(F.update(at(live.room(who)),Object.assign({['m/'+id]:null},ph?{['p/'+id]:null}:{}))),
  report:(w,n,m)=>slow(F.set(F.push(at('reports')),{u:me.uid,w,n:String(n).slice(0,30),m:String(m).slice(0,200),t:F.serverTimestamp()})),
+ log:o=>F.set(F.push(at('logs')),{...o,t:F.serverTimestamp()}),
  event:(to,n,k)=>slow(F.set(F.push(at('ev/'+to)),{u:me.uid,n,k,t:F.serverTimestamp()})),
  events:cb=>F.onChildAdded(at('ev/'+me.uid),s=>{const v=s.val();F.remove(s.ref).catch(()=>{});cb(v)})};
 /* ---- races with real people: a room = i (info), pl (players), live (positions), res (results) ---- */

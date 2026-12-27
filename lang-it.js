@@ -1,0 +1,1451 @@
+// Italian. One line = English<TAB>Italian. {0} = a name or a number, keep it. <b> stays <b>.
+export default String.raw`
+Bulgaria	Bulgaria
+Serbia	Serbia
+Romania	Romania
+Greece	Grecia
+Germany	Germania
+France	Francia
+Italy	Italia
+Spain	Spagna
+United Kingdom	Regno Unito
+Ireland	Irlanda
+Netherlands	Paesi Bassi
+Poland	Polonia
+Ukraine	Ucraina
+Austria	Austria
+Hungary	Ungheria
+Sweden	Svezia
+USA	USA
+Japan	Giappone
+Czechia	Cechia
+Slovakia	Slovacchia
+Slovenia	Slovenia
+Croatia	Croazia
+Montenegro	Montenegro
+Albania	Albania
+Cyprus	Cipro
+Portugal	Portogallo
+Belgium	Belgio
+Switzerland	Svizzera
+Denmark	Danimarca
+Norway	Norvegia
+Finland	Finlandia
+Estonia	Estonia
+Latvia	Lettonia
+Lithuania	Lituania
+Malta	Malta
+Canada	Canada
+Mexico	Messico
+Brazil	Brasile
+Argentina	Argentina
+Australia	Australia
+Team {0}	Squadra {0}
+Male	Maschio
+Female	Femmina
+Puppy	Cucciolo
+Teen	Adolescente
+Adult	Adulto
+Champion	Campione
+LAKE	LAGO
+FOREST	BOSCO
+LEVEL {0}	LIVELLO {0}
+Level {0}	Livello {0}
+level {0}	livello {0}
+Play	Gioca
+Yard	Cortile
+Lake	Lago
+Swim	Nuoto
+City	Città
+Bus	Bus
+Forest	Bosco
+Explore	Esplora
+Beach	Spiaggia
+Farm	Fattoria
+Mountain	Montagna
+Home	Casa
+HOME	CASA
+DOG	CANE
+FOOD	CIBO
+TUNNEL	TUNNEL
+NEWS	GIORNALE
+Sniff	Annusa
+Drink	Bevi
+Eat	Mangia
+Sleep	Sonno
+Show	Expo
+Race	Corsa
+Throw	Lancia
+Pee	Pipì
+Dig	Scava
+Jump	Salta
+Food	Cibo
+Water	Acqua
+Fun	Gioco
+Happy	Felice
+LOL	Risata
+Wink	Occhiolino
+Wow	Wow
+Sad	Triste
+Grumpy	Arrabbiato
+Sleepy	Assonnato
+Bone	Osso
+Paw	Zampa
+Hi	Ciao
+Private	Private
+Send	Invia
+Chat	Chat
+Close	Chiudi
+Enter	Entra
+Menu	Menu
+Open	Apri
+Go	Vai
+GO!	VIA!
+Levels	Livelli
+Map	Mappa
+Shop	Negozio
+Tasks	Compiti
+Rankings	Classifica
+Guide	Guida
+Demo: next level	Demo: livello successivo
+Demo: open the Show Ring now	Demo: apri il ring ora
+Demo: open everything (level 30)	Demo: apri tutto (livello 30)
+Demo: make the dog hungry and needing to pee	Demo: il cane ha fame e deve fare pipì
+Cancel	Annulla
+Speed	Velocità
+Strength	Forza
+Agility	Agility
+Confidence	Sicurezza
+Solo	Da solo
+With people	Con persone
+Invite	Invita
+CACs	CAC
+Condition	Forma
+Coat	Mantello
+Focus	Concentrazione
+Bond	Legame
+Grooming	Toelettatura
+Stacking	Posizione
+Class	Classe
+Continue	Continua
+Over	Finito
+Again	Ancora
+Later	Più tardi
+Start	Inizia
+Tap	Tocca
+Next	Avanti
+Calm	Calmo
+Shoulders	Spalle
+Hindquarters	Parte posteriore
+Tail	Coda
+Good	Bene
+Needs	Bisogni
+Needs {0}	Serve {0}
+Info	Info
+Dogs	Cani
+Teams	Squadre
+Red	Rosso
+Fawn	Fulvo
+Black	Nero
+Blue	Blu
+White	Bianco
+Liver	Marrone
+Green	Verde
+Gold	Oro
+Yellow	Giallo
+Sex	Sesso
+Colour	Colore
+Pattern	Disegno
+Solid	Tinta unita
+Brindle	Tigrato
+None	Nessuno
+Chest	Petto
+Collar	Collare
+Handler	Conduttore
+Man	Uomo
+Woman	Donna
+Skin	Pelle
+Hair	Capelli
+Shirt	Maglietta
+Back	Indietro
+Save	Salva
+Dog	Cane
+Country	Paese
+Saved	Salvato
+Password	Password
+Email	Email
+says: chase me!	dice: rincorrimi!
+Join	Entra
+Stats	Statistiche
+Language	Lingua
+Done	Fatto
+Wearing	Indossato
+Yours	Tuo
+Wear	Indossa
+Buy	Compra
+Track	Pista
+Legend	Leggenda
+Waves	Onde
+Fog	Nebbia
+Missions	Missioni
+Today	Oggi
+Tables: stop, stay, go!	Tavoli: stop, fermo, via!
+Storm: collect 8 ducks in the waves	Tempesta: raccogli 8 paperelle tra le onde
+Together: 24 gloves in the snowstorm	Insieme: 24 guanti nella bufera
+Run	Corri
+Bosses	Boss
+YOU	TU
+You	Tu
+(you)	(tu)
+{0} (you)	{0} (tu)
+Boss: The Great Escape	Boss: La grande fuga
+Boss: Lost in the City	Boss: Perso in città
+New: the Show Ring is open!	Novità: il ring è aperto!
+Meadow	Prato
+Stop	Stop
+Leave	Esci
+Step	Passo
+Walk on	Vai avanti
+Growl	Ringhia
+Growl-off with	Sfida di ringhi con
+Tap GRRR when the marker is in the green. The first dog to lose its nerve backs down. Nobody gets hurt.	Tocca GRRR quando il segno è nel verde. Il primo cane che perde coraggio si tira indietro. Nessuno si fa male.
+GRRR!	GRRR!
+Waiting room	Sala d'attesa
+Your dog	Il tuo cane
+Tap Sniff to see the golden trail	Tocca Annusa per vedere la scia d'oro
+Turn the view	Gira la vista
+Zoom	Zoom
+Photo	Foto
+Send a photo	Invia una foto
+online now	online ora
+delete	elimina
+Not deleted.	Non eliminato.
+Places and missions	Posti e missioni
+{0}/{1} done today	{0}/{1} fatti oggi
+{0} new	{0} nuovi
+Talk with the park	Parla con il parco
+More: profile, levels, sound, guide…	Altro: profilo, livelli, suono, guida…
+More	Altro
+Sound	Suono
+Bark, steps, bones, fanfare	Abbai, passi, ossi, fanfara
+Vibration	Vibrazione
+A light buzz for bones and levels	Una leggera vibrazione per ossi e livelli
+Graphics	Grafica
+Now: {0}	Ora: {0}
+Change	Cambia
+On	Sì
+Off	No
+Automatic	Automatica
+High	Alta
+Low (smoothest)	Bassa (la più fluida)
+Skills, friends, invites, language, log out	Abilità, amici, inviti, lingua, uscita
+For testers	Per i tester
+Back to the menu	Torna al menu
+OK	OK
+Tug of War	Tiro alla fune
+Tug of War with	Tiro alla fune con
+Tug of War is played on the grass in the park. Go there first.	Il tiro alla fune si gioca sull'erba del parco. Prima vai lì.
+{0} is busy now. Try again soon.	{0} ora è occupato. Riprova tra poco.
+There is no room here. Go to an open place on the grass.	Qui non c'è spazio. Vai in un punto aperto sull'erba.
+Tap fast while the button is green. When it turns red the other dog pulls: do not tap, hold still!	Tocca veloce mentre il pulsante è verde. Quando diventa rosso, tira l'altro cane: non toccare, resisti!
+It is resting: tap, tap, tap!	Si riposa: tocca, tocca, tocca!
+Careful, it takes a breath…	Attento, prende fiato…
+It pulls! Do not tap, hold still!	Tira! Non toccare, resisti!
+HOLD!	RESISTI!
+{0} lets go of the rope.	{0} ha lasciato la fune.
+{0} was stronger. Tap only while the button is green.	{0} era più forte. Tocca solo mentre il pulsante è verde.
+Strength is now {0}	Forza ora è {0}
++{0} points	+{0} punti
+{0} points	{0} punti
+{0} paws	{0} zampe
+{0} bones	{0} ossi
+You already won against this dog today: the full reward is back tomorrow.	Hai già battuto questo cane oggi: il premio intero torna domani.
+Level {0} of 30	Livello {0} di 30
+{0} of {1}	{0} di {1}
+{0} of {1} missions	{0} di {1} missioni
+{0}'s way	La strada di {0}
+Try again!	Riprova!
+to level {0}	al livello {0}
+{0}/{1} to level {2}	{0}/{1} al livello {2}
+trains {0}	allena {0}
+Every game trains {0}.	Ogni partita allena {0}.
+More languages are coming	Arrivano altre lingue
+Tap a language: the game opens again in it.	Tocca una lingua: il gioco si riapre in quella lingua.
+Next: the {0}.	Prossimo: {0}.
+Message as {0}…	Messaggio come {0}…
+This invite code does not work, or somebody has already used it. Ask your friend for a new one.	Questo codice non funziona o è già stato usato. Chiedine uno nuovo al tuo amico.
+This account has no invite yet. Type your invite code above and try again.	Questo account non ha ancora un invito. Scrivi il codice sopra e riprova.
+No answer from the server. Check your internet and try again.	Il server non risponde. Controlla internet e riprova.
+There is already an account with this email. Tap “I already have a dog”.	C'è già un account con questa email. Tocca „Ho già un cane“.
+This email does not look right.	Questa email non sembra giusta.
+Type your email first.	Scrivi prima la tua email.
+The password must have at least 6 characters.	La password deve avere almeno 6 caratteri.
+Type a password.	Scrivi una password.
+Wrong email or password.	Email o password sbagliata.
+Too many tries. Wait a few minutes.	Troppi tentativi. Aspetta qualche minuto.
+No internet. Try again when you are online.	Niente internet. Riprova quando sei online.
+Something went wrong. Please try again.	Qualcosa è andato storto. Riprova.
+FARM	FATTORIA
+MOUNTAIN	MONTAGNA
+Your dogs bump into each other. What now?	I vostri cani si sono scontrati. E adesso?
+3D does not work on this device or browser.	Il 3D non funziona su questo telefono o browser.
+Together: 24 eggs before the fox wakes up	Insieme: 24 uova prima che la volpe si svegli
+Together: clean the city at night, 24 bottles	Insieme: pulite la città di notte, 24 bottiglie
+{0} ({1}/{2})	{0} ({1}/{2})
+Welcome to the park!	Benvenuto al parco!
+{0} is ready	{0} è pronto
+The game opens again in the language you choose.	Il gioco si riapre nella lingua che scegli.
+{0}: missions	{0}: missioni
+Take the bus: walk around the {0}	Prendi il bus ed esplora: {0}
+become {0} first	prima diventa {0}
+You are at the {0}	Sei qui: {0}
+You are on the {0}	Sei qui: {0}
+{0} s · mud {1}%	{0} s · fango {1}%
+mud {0}%	fango {0}%
+{0} s	{0} s
+The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
+Go!	Via!
+{0} friend	{0} amico
+missions	missioni
+{0} pts	{0} pt
+magnet {0}	calamita {0}
+Ouch!	Ahi!
++{0} Golden!	+{0} D'oro!
++{0} bonus	+{0} bonus
+Magnet!	Calamita!
+You caught bones for <b>{0}</b> points.	Hai preso ossi per <b>{0}</b> punti.
+Best: {0}	Record: {0}
+Focus +2 · Bond +1	Concentrazione +2 · Legame +1
+Progress saved	Progressi salvati
+To the park	Al parco
+3D park	Parco 3D
+results	risultati
+Level	Livello
+Rain	Pioggia
+Night	Notte
+Snow	Neve
+a tree	un albero
+the dock	molo
+cat	il gatto
+duck	l'anatra
+squirrel	lo scoiattolo
+gull	il gabbiano
+chicken	la gallina
+hare	la lepre
+fox	la volpe
+toys	giochi
+toy	gioco
+rubber ducks	paperelle di gomma
+pine cones	pigne
+cone	pigna
+shells	conchiglie
+shell	conchiglia
+eggs	uova
+egg	uovo
+gloves	guanti
+glove	guanto
+bottles	bottiglie
+bottle	bottiglia
+tennis balls	palline da tennis
+balls	palle
+ball	palla
+mushrooms	funghi
+mushroom	fungo
+lost puppies	cuccioli persi
+puppies	cuccioli
+puppy	il cucciolo
+lamb	l'agnellino
+lambs	agnellini
+dogs	cani
+dog	cane
+backpacks	zaini
+backpack	zaino
+potatoes	patate
+potato	patata
+chests	forzieri
+chest	forziere
+nut stashes	scorte di noci
+nuts	noci
+sock	il calzino
+sausage	la salsiccia
+sausages	salsicce
+slipper	la ciabatta
+cake	la torta
+stick	il bastone
+paper	il giornale
+letter	la lettera
+scarf	la sciarpa
+ring	il salvagente
+ice cream	il gelato
+carrot	la carota
+blanket	la coperta
+soup	la zuppa
+bus ticket	biglietto
+bus tickets	biglietti
+tickets	biglietti
+ticket	biglietto
+map pieces	pezzi della mappa
+grooming	toelettatura
+playing with dogs	giocare con i cani
+If you don't play for a day they drop by 2 (never under 30).	Se non giochi per un giorno scendono di 2 (mai sotto 30).
+The menu has the rest: map, tasks, shop, chat, sound and language.	Il resto è nel menu: mappa, compiti, negozio, chat, suono e lingua.
+{0} (level {1})	{0} (livello {1})
+the Swim skill (Map → Train your dog, 60 bones)	l'abilità Nuoto (Mappa → Addestra il cane, 60 ossi)
+the Track skill (Map → Train your dog, 100 bones)	l'abilità Pista (Mappa → Addestra il cane, 100 ossi)
+level {0} (you are level {1}) and {2}	livello {0} (sei al livello {1}) e {2}
+Focus 60 (now {0}). Bone Drop raises Focus	Concentrazione 60 (ora {0}). Pioggia di ossi aumenta la Concentrazione
+Go to {0} and tap {1}	Vai a {0} e tocca {1}
+Opens at level {0}. A friend who is level {1} can invite you earlier	Apre al livello {0}. Un amico al livello {1} può invitarti prima
+{0}/{1} wins → {2}	{0}/{1} vittorie → {2}
+they float in the water	galleggiano nell'acqua
+Stand still on a hole until the green circle fills. Stay out of the yellow views of the owner and Grandma.	Stai fermo su una buca finché il cerchio verde si riempie. Stai fuori dagli sguardi gialli del padrone e della nonna.
+Stand still on a hole until the green circle fills. Stay out of the yellow view of the owner.	Stai fermo su una buca finché il cerchio verde si riempie. Stai fuori dallo sguardo giallo del padrone.
+Pick them up: {0}/{1} (they float in the water)	Prendili: {0}/{1} (galleggiano nell'acqua)
+Follow the trail to {0} and tap {1}	Segui la scia fino a {0} e tocca {1}
+Small dog energy in a big body.	Un cane piccolo in un corpo grande.
+Lose no hen for ⭐⭐⭐	Non perdere galline per ⭐⭐⭐
+level {0} (you are level {1}) and the Swim skill (Map → Train your dog, 60 bones)	livello {0} (sei al livello {1}) e l'abilità Nuoto (Mappa → Addestra il cane, 60 ossi)
+level {0} (you are level {1}) and the Track skill (Map → Train your dog, 100 bones)	livello {0} (sei al livello {1}) e l'abilità Pista (Mappa → Addestra il cane, 100 ossi)
+level {0} (you are level {1}) and Focus 60 (now {2}). Bone Drop raises Focus	livello {0} (sei al livello {1}) e Concentrazione 60 (ora {2}). Pioggia di ossi aumenta la Concentrazione
+Needs level {0} (you are level {1}) and {2}	Serve livello {0} (sei al livello {1}) e {2}
+Needs level {0} (you are level {1}) and the Swim skill (Map → Train your dog, 60 bones)	Serve livello {0} (sei al livello {1}) e l'abilità Nuoto (Mappa → Addestra il cane, 60 ossi)
+Needs level {0} (you are level {1}) and the Track skill (Map → Train your dog, 100 bones)	Serve livello {0} (sei al livello {1}) e l'abilità Pista (Mappa → Addestra il cane, 100 ossi)
+Needs level {0} (you are level {1}) and Focus 60 (now {2}). Bone Drop raises Focus	Serve livello {0} (sei al livello {1}) e Concentrazione 60 (ora {2}). Pioggia di ossi aumenta la Concentrazione
+Your dog grows:	Il tuo cane cresce:
+<b>Your dog grows:</b> {0}	<b>Il tuo cane cresce:</b> {0}
+The title <b>Champion</b> itself is won at the World Show.	Il titolo di <b>Campione</b> si vince all'Esposizione mondiale.
+Snowballs!	Palle di neve!
+Cross {0} lanes	Attraversa {0} corsie
+Hide and seek	Nascondino
+Two fingers: zoom and turn the view	Due dita: zoom e giro della vista
+<b>Two fingers</b> on the ground zoom and turn the view.	<b>Due dita</b> a terra fanno zoom e girano la vista.
+Sniff also turns it towards where you need to go, and a yellow arrow at the edge of the screen points there.	Anche Annusa la gira verso dove devi andare, e una freccia gialla sul bordo dello schermo indica il punto.
+<b>Needs:</b> 🍖 food (red bowl), 💧 water (blue bowl), 🌳 pee (outside, at a tree), 💤 sleep (the bed), 🎾 fun (toys or other dogs).	<b>Bisogni:</b> 🍖 cibo (ciotola rossa), 💧 acqua (ciotola blu), 🌳 pipì (fuori, da un albero), 💤 sonno (il letto), 🎾 gioco (giochi o altri cani).
+You see one only when it is getting low; your dog's profile shows them all.	Ne vedi uno solo quando sta calando; nel profilo del cane ci sono tutti.
+They go down slowly, even when the game is closed.	Calano piano, anche a gioco chiuso.
+Your dog never gets sick, it is only sad and weaker in the ring.	Il cane non si ammala mai, è solo triste e più debole sul ring.
+Photo of {0}	Foto di {0}
+Take a photo of your dog	Fai una foto al tuo cane
+Share or save	Condividi o salva
+Send to the park chat	Invia nella chat del parco
+Send to a friend	Invia a un amico
+Another angle	Un'altra angolazione
+Sending…	Invio…
+Sent	Inviato
+The photo could not be shared.	Non è stato possibile condividere la foto.
+Block	Blocca
+Unblock	Sblocca
+Blocked	Bloccati
+Block {0}?	Bloccare {0}?
+{0} is blocked	{0} è bloccato
+block	blocca
+Block and report to the club	Blocca e segnala al club
+You will not see messages, photos, paws or invitations from this player any more. They are not told about it. You can unblock them in Barkline, under Private.	Non vedrai più messaggi, foto, zampe o inviti di questo giocatore. Lui non lo saprà. Puoi sbloccarlo in Barkline, in Private.
+Level 30 is the last level	Il livello 30 è l'ultimo
+Joystick	Joystick
+Bottom left, moves your dog	In basso a sinistra, muove il tuo cane
+<b>Move:</b> use the joystick at the bottom left: a little to walk, all the way to run. You can also tap or hold the ground and your dog goes there.	<b>Movimento:</b> usa il joystick in basso a sinistra: poco per camminare, fino in fondo per correre. Puoi anche toccare o tenere premuto il terreno e il cane va lì.
+Stop the game?	Fermare il gioco?
+Stop this game first, then you can open something else.	Prima ferma questo gioco, poi puoi aprire altro.
+Keep playing	Continua a giocare
+Stopped	Fermato
+North Macedonia	Macedonia del Nord
+Türkiye	Turchia
+Bosnia and Herzegovina	Bosnia ed Erzegovina
+New Zealand	Nuova Zelanda
+South Africa	Sudafrica
+at the Beach	in spiaggia
+at the Agility Yard	al campo di agility
+at the Farm	alla fattoria
+on the Mountain	in montagna
+Champion age	Età da campione
+Daily missions	Missioni del giorno
+The Lake is open (learn Swim in the Map)	Il lago è aperto (impara Nuoto dalla Mappa)
+3 daily missions in every place	3 missioni del giorno in ogni posto
+Yard chapter 2: The Big Heist	Cortile, capitolo 2: Il grande colpo
+The City bus runs	L'autobus di città è in servizio
+Lake chapter 2: Waves	Lago, capitolo 2: Onde
+The Show Ring is open	Il ring è aperto
+The Forest is open (learn Track in the Map)	Il bosco è aperto (impara Pista dalla Mappa)
+The Dig skill and night missions	L'abilità Scavo e le missioni notturne
+City chapter 2: Rush Hour	Città, capitolo 2: Ora di punta
+The Beach is open: take the Beach bus in the park	La spiaggia è aperta: prendi l'autobus dal parco
+Forest chapter 2: Fog	Bosco, capitolo 2: Nebbia
+The National show	L'esposizione nazionale
+The Agility Yard, Jump and Fast legs level 3	Il campo di agility, Salto e Zampe veloci livello 3
+Beach chapter 2: High Tide	Spiaggia, capitolo 2: Alta marea
+Rain and snow in the daily missions	Pioggia e neve nelle missioni del giorno
+The Farm is open	La fattoria è aperta
+The Mountain is open	La montagna è aperta
+Farm chapter 2: Sheep and Foxes	Fattoria, capitolo 2: Pecore e volpi
+The Rescue Team	La squadra di soccorso
+Puppies that follow you	Cuccioli che ti seguono
+The World show	L'esposizione mondiale
+Mountain chapter 2: The Storm	Montagna, capitolo 2: La tempesta
+Legend chapters with gold stars in every place	Capitoli leggendari con stelle d'oro in ogni posto
+City chapter 3: Night City	Città, capitolo 3: Città di notte
+Missions with a friend online	Missioni con un amico online
+The Legend's Lap, the golden collar and the Hall of Fame	Il giro della leggenda, il collare d'oro e la Hall of Fame
+{0} grows up: {1}	{0} è cresciuto: {1}
+. Follow the trail!	. Segui la scia!
+Level {0}! {1}	Livello {0}! {1}
+Mark 3 trees	Segna 3 alberi
+Fetch the ball 3 times	Riporta la palla 3 volte
+Jump over a bench 2 times	Salta una panchina 2 volte
+Go through the tunnel	Attraversa il tunnel
+Collect 10 bones	Raccogli 10 ossi
+✓ {0}: +15 points, +5 bones	{0}: +15 punti, +5 ossi
+All five tasks done! +40 points, Bond +5	Tutti e cinque i compiti fatti! +40 punti, Legame +5
+CITY BUS	BUS CITTÀ
+SHOW RING	RING
+BEACH BUS	BUS SPIAGGIA
+CITY BUS · LEVEL 6	BUS CITTÀ · LIVELLO 6
+BEACH BUS · LEVEL 13	BUS SPIAGGIA · LIVELLO 13
+BEACH & MORE BUS	BUS SPIAGGIA E ALTRO
+SHOW RING · LEVEL	RING · LIVELLO
+Bone Drop	Pioggia di ossi
+Catch the bones, dodge the cat	Prendi gli ossi, evita il gatto
+Home & Yard	Casa e cortile
+Find your 3 hidden toys	Trova i tuoi 3 giochi nascosti
+Swim to the island and bring the stick back	Nuota fino all'isola e riporta il bastone
+Take the newspaper to the green door, 3 times	Porta il giornale alla porta verde, 3 volte
+Find Bella's lost ball and bring it back	Trova la palla persa di Bella e riportala
+Beach bus	Bus spiaggia
+Shells, waves and buried treasure	Conchiglie, onde e tesori sepolti
+Agility Yard	Campo di agility
+Gates, bars, tunnels	Porte, ostacoli, tunnel
+Sheep, hens and a fox	Pecore, galline e una volpe
+Snow, snowballs, rescues	Neve, palle di neve, salvataggi
+LAKE · SWIM	LAGO · NUOTO
+SPORTS ARENA	ARENA SPORTIVA
+BONE DROP	PIOGGIA DI OSSI
+YARD · TOYS	CORTILE · GIOCHI
+FOREST TRAIL	SENTIERO DEL BOSCO
+You are	Sei
+Tap Bus at the bus stop: missions, or the ride back to the park	Tocca Bus alla fermata: missioni o ritorno al parco
+You are in the City	Sei in città
+Go home	Vai a casa
+Your house is at the south end of the park, under the HOME sign	La tua casa è in fondo al parco, sotto il cartello CASA
+{0} needs to pee!	{0} deve fare pipì!
+Take your dog outside to a tree	Porta il cane fuori, da un albero
+{0} is thirsty	{0} ha sete
+Go to the blue water bowl in the kitchen	Vai alla ciotola blu dell'acqua in cucina
+{0} is hungry	{0} ha fame
+Go to the red food bowl in the kitchen	Vai alla ciotola rossa del cibo in cucina
+{0} is tired	{0} ha sonno
+Go to the bed in your house	Vai al letto in casa tua
+New place: the {0}!	Nuovo posto: {0}!
+Learn {0}: it opens the {1}	Impara {0}: apre {1}
+Menu ≡ → Map → Train your dog: {0} costs {1} bones (you have {2})	Menu ≡ → Mappa → Addestra il cane: {0} costa {1} ossi (ne hai {2})
+Follow the trail to the big green arch	Segui la scia fino al grande arco verde
+Read today's list	Leggi la lista di oggi
+It is on the fridge in the kitchen	È sul frigo in cucina
+Walk to a tree and tap Pee	Vai da un albero e tocca Pipì
+Run to the ball and pick it up	Corri alla palla e prendila
+Go to the yellow ball and tap Throw	Vai alla palla gialla e tocca Lancia
+Run at the bench and tap Jump to jump over it	Corri verso la panchina e tocca Salta per superarla
+Walk through the blue tunnel from one end to the other	Attraversa il tunnel blu da una parte all'altra
+Walk over the white bones on the grass	Passa sopra gli ossi bianchi sull'erba
+Focus 60 opens the City (now {0})	Concentrazione 60 apre la città (ora {0})
+Play Bone Drop: every game raises Focus	Gioca a Pioggia di ossi: ogni partita aumenta la Concentrazione
+Save {0} bones for {1} (you have {2})	Metti da parte {0} ossi per {1} (ne hai {2})
+{0} opens the {1}. Daily missions and today's list give bones	{0} apre {1}. Le missioni e la lista di oggi danno ossi
+{0} is bored	{0} si annoia
+Play with the toys at home, or with a dog in the park	Gioca con i giochi a casa o con un cane nel parco
+Earn points: level {0} at {1}	Guadagna punti: livello {0} a {1}
+Play a game in the Sports Arena (the Show Ring opens at level {0})	Fai un gioco nell'arena sportiva (il ring apre al livello {0})
+Enter a show	Partecipa a un'esposizione
+Go to the Show Ring	Vai al ring
+Today's list	Lista di oggi
+👇 You're here! Tap {0}	Sei arrivato! Tocca {0}
+🐾 {0}: {1}. Follow the golden trail!	{0}: {1}. Segui la scia d'oro!
+Yum! Food is full	Gnam! Pancia piena
+Slurp! Water is full. Soon it will need to pee	Slurp! Acqua al massimo. Presto dovrà fare pipì
+Zzz…	Zzz…
+Rested!	Riposato!
+Fetch! Fun +30	Riporta! Gioco +30
+Good dog!	Bravo cane!
+Walk done! Bond +2	Passeggiata fatta! Legame +2
+· Tree marked!	Albero segnato!
+Golden bone! +5 bones	Osso d'oro! +5 ossi
+Dock Diving opens soon: jump off the dock as far as you can	I tuffi dal molo arrivano presto: salta più lontano che puoi
+Anyone at the Sports Arena?	C'è qualcuno all'arena sportiva?
+Who wants a lure race?	Chi fa una corsa con la preda finta?
+Show Ring in 5 min, join me! :win:	Ring tra 5 min, vieni anche tu! :win:
+My dog just won a growl-off :grr:	Il mio cane ha appena vinto una sfida di ringhi :grr:
+Good morning, park! :happy:	Buongiorno, parco! :happy:
+Where is the golden bone today? :bone:	Dov'è l'osso d'oro oggi? :bone:
+Agility is so hard :lol:	L'agility è difficilissima :lol:
+Anyone up for weight pull?	Qualcuno per il traino?
+Haha yes! :lol:	Haha sì! :lol:
+Meet you at the arena	Ci vediamo all'arena
+Good dog! :love:	Bravo cane! :love:
+See you in the ring :win:	Ci vediamo sul ring :win:
+On my way	Arrivo
+In love	Innamorato
+Woof!	Bau!
+WOOF!	BAU!
+Welcome to the park! :happy:	Benvenuto al parco! :happy:
+Lure race anyone?	Corsa con la preda, qualcuno?
+Max is ready :grr:	Max è pronto :grr:
+No messages yet. Say woof!	Ancora nessun messaggio. Di' bau!
+Park (everyone)	Parco (tutti)
+← All chats	Tutte le chat
+Everyone in the park sees this. You write as <b>{0}</b>.	Tutti nel parco lo vedono. Scrivi come <b>{0}</b>.
+📷 Photo	Foto
+Say hi	Saluta
+📷 (old photo)	(foto vecchia)
+The phone memory is full: the photo was not kept	La memoria del telefono è piena: la foto non è stata salvata
+So cute! :love:	Che carino! :love:
+What a smile! :happy:	Che sorriso! :happy:
+Wow! :wow:	Wow! :wow:
+💬 {0}: new message	{0}: nuovo messaggio
+Cuddles first, then zoomies.	Prima le coccole, poi le corse pazze.
+Ask me about my ball.	Chiedimi della mia palla.
+Born to sniff.	Nato per annusare.
+I love the lake!	Adoro il lago!
+Best friend of every kid in the park.	Il migliore amico di ogni bimbo del parco.
+Training for the Show Ring.	Mi alleno per il ring.
+Will trade a sock for a treat.	Scambio un calzino con un premietto.
+· same team as you	la tua stessa squadra
+Friend ♥	Amico
+Paw given today ✓	Zampa data oggi
+🐾 Give paw	Dai la zampa
+Handler: <b>{5}</b> · {6} · {7}	Conduttore: <b>{5}</b> · {6} · {7}
+Level {8}	Livello {8}
+Chase me?	Mi rincorri?
+💬 Message	Messaggio
+Walk to {15}	Vai da {15}
+Let's go!	Andiamo!
+Woof woof!	Bau bau!
+Today's list 📝	Lista di oggi
+The same 5 tasks every day, in the park. Each gives +15 points and +5 bones, all five +40 points and Bond +5.	Gli stessi 5 compiti ogni giorno, nel parco. Ognuno dà +15 punti e +5 ossi, tutti e cinque +40 punti e Legame +5.
+Tap <b>Sniff</b> any time: the golden trail shows where to go next.	Tocca <b>Annusa</b> quando vuoi: la scia d'oro mostra dove andare.
+Let's go	Andiamo
+Show the way home	Mostra la strada di casa
+Level {2} of 30 · {3} points	Livello {2} di 30 · {3} punti
+Collars and bandanas	Collari e bandane
+Best dogs and countries	I migliori cani e paesi
+Hall of Fame	Hall of Fame
+Legends, and how far your dog is	Le leggende, e quanto manca al tuo cane
+How to play	Come si gioca
+🔄 Start the game from the beginning	Ricomincia il gioco dall'inizio
+Follow the golden trail home	Segui la scia d'oro fino a casa
+Everything is open. Open the Map to start.	È tutto aperto. Apri la Mappa per iniziare.
+The Show Ring is open. Walk in through the gate.	Il ring è aperto. Entra dal cancello.
+Watch the text at the bottom	Guarda il testo in basso
+Start from the beginning?	Ricominciare dall'inizio?
+Your dog, level, points, trophies and friends in this demo are deleted. You make a new dog and handler.	Il cane, il livello, i punti, i trofei e gli amici vengono cancellati. Crei un nuovo cane e un nuovo conduttore.
+Yes, start again	Sì, ricomincia
+Level {2}	Livello {2}
+Every level opens something new in the world. The trail leads you there.	Ogni livello apre qualcosa di nuovo nel mondo. La scia ti porta lì.
+Now: <b>{1}</b>.	Ora: <b>{1}</b>.
+<b>Move:</b> hold your finger on the ground and your dog runs there. Tap a spot to walk there.	<b>Muoversi:</b> tieni il dito a terra e il cane corre lì. Tocca un punto per andarci camminando.
+<b>The text at the bottom</b> always says what to do next, and a <b>golden trail</b> on the ground leads to a light where you need to go. <b>Sniff</b> makes the trail brighter and turns the view towards it.	<b>Il testo in basso</b> dice sempre cosa fare dopo, e una <b>scia d'oro</b> a terra porta a una luce dove devi andare. <b>Annusa</b> rende la scia più viva e gira la vista verso di essa.
+<b>The big green button</b> changes with the place: Eat at the bowl, Sleep in the bed, Pee at a tree, Play at the toy box, Today's list at the fridge.	<b>Il grande pulsante verde</b> cambia con il posto: Mangia alla ciotola, Dormi nel letto, Pipì da un albero, Gioca alla scatola dei giochi, Lista di oggi al frigo.
+<b>Other dogs:</b> walk into one to meet it: Sniff, Play or Growl. Tap a dog to see its card and send it a message.	<b>Altri cani:</b> avvicinati a uno per conoscerlo: Annusa, Gioca o Ringhia. Tocca un cane per vedere la sua scheda e scrivergli.
+<b>Barkline 💬</b> (top): the park chat for everyone, and private chats. You write as your dog.	<b>Barkline 💬</b> (in alto): la chat del parco per tutti e le chat private. Scrivi come il tuo cane.
+<b>The big round button</b> changes with the place: Drink, Eat, Sleep, Pee, Dig, Play, Race, Show. When you reach the right spot it turns <b>orange</b> and a bubble says what to tap.	<b>Il grande pulsante rotondo</b> cambia con il posto: Bevi, Mangia, Dormi, Pipì, Scava, Gioca, Corsa, Expo. Quando arrivi nel punto giusto diventa <b>arancione</b> e un fumetto dice cosa toccare.
+<b>Bone Drop</b> (the field next to the Sports Arena) opens as a 2D game: drag your dog left and right, catch bones, and dodge the pots and cans the cat throws. 3 lives.	<b>Pioggia di ossi</b> (il campo vicino all'arena sportiva) si apre come gioco 2D: trascina il cane a destra e a sinistra, prendi gli ossi ed evita vasi e lattine lanciati dal gatto. 3 vite.
+<b>Show Ring:</b> alone, or with people in the waiting room.	<b>Ring:</b> da solo o con le persone nella sala d'attesa.
+♥ friend	amico
+{0} bumps into {1}. What now?	{0} si è scontrato con {1}. E adesso?
+{0} is your friend now ♥	{0} ora è tuo amico ♥
+Good to see {0} again	Che bello rivederti, {0}
+Zoomies! Fun +30	Corsa pazza! Gioco +30
+Missed…	Mancato…
+{0} backs down. Confidence +1 (helps in the ring)	{0} si tira indietro. Sicurezza +1 (aiuta sul ring)
+{0} backs down this time	{0} si tira indietro stavolta
+Lure coursing	Corsa alla preda
+Chase the lure across the big field. Keep your finger on the field and lead your dog after it. Golden bones give a burst of speed.	Insegui la preda finta nel grande campo. Tieni il dito sul campo e guida il cane dietro di lei. Gli ossi d'oro danno uno scatto di velocità.
+Weight pull	Traino
+Pull the cart down the 16 m lane. Tap Pull! when the marker is in the green.	Traina il carrello per la pista di 16 m. Tocca Tira! quando il segno è nel verde.
+A 110 m course: jump the bars and tyres, leap the water early, run through the tunnel without jumping. Grab bones on the way and hit the yellow arrows for speed.	Un percorso di 110 m: salta ostacoli e gomme, salta in anticipo sull'acqua, attraversa il tunnel senza saltare. Prendi gli ossi e passa sulle frecce gialle per andare più veloce.
+Show Ring	Ring
+Show alone with dogs from the park, or wait for people who are online.	Gareggia da solo con i cani del parco o aspetta persone online.
+Sports Arena	Arena sportiva
+Choose a game, then play alone or with people who are online.	Scegli un gioco, poi gioca da solo o con persone online.
+Every game trains	Ogni partita allena
+Not now	Non ora
+Choose another game	Scegli un altro gioco
+Waiting room ·	Sala d'attesa
+Starts in <b>0:{0}</b> or when 5 dogs are in.	Inizia tra <b>0:{0}</b> o quando ci sono 5 cani.
+(demo: 20 s, real game: 2 min. Empty places are filled with dogs from the park.)	(demo: 20 s, gioco vero: 2 min. I posti vuoti vanno ai cani del parco.)
+· invited	invitato
+· online	online
+waiting…	in attesa…
+Start now (2+ dogs)	Inizia ora (2+ cani)
+Start now	Inizia ora
+Invite from the park	Invita dal parco
+Dogs that are in the park now.	I cani che sono nel parco ora.
+Sent…	Inviato…
+{0} accepted!	{0} ha accettato!
+City Circuit	Circuito cittadino
+City Winner	Vincitore di città
+Riverside City Show	Esposizione „Lungofiume“
+Old Town City Show	Esposizione „Città vecchia“
+Seaside City Show	Esposizione „In riva al mare“
+National Circuit	Circuito nazionale
+National Champion	Campione nazionale
+Spring National	Nazionale di primavera
+Summer National	Nazionale d'estate
+Autumn National	Nazionale d'autunno
+Winter National	Nazionale d'inverno
+World Show	Esposizione mondiale
+Mrs. Hall	Sig.ra Hall
+Loves movement	Ama il movimento
+Mr. Ivanov	Sig. Ivanov
+Looks at coat and head	Guarda mantello e testa
+Ms. Rossi	Sig.ra Rossi
+Wants a calm, steady dog	Vuole un cane calmo e stabile
+On the bench before the class you get your dog ready: wipe off the mud, brush the coat, then polish it until it shines.	Sulla panca prima della classe prepari il cane: togli il fango, spazzola il mantello, poi lucidalo finché brilla.
+Rub the mud spots, swipe across your dog to brush, then hold your finger on it to polish.	Strofina le macchie di fango, passa il dito sul cane per spazzolarlo, poi tienilo fermo per lucidare.
+The dogs stand in a row and each handler sets the legs. The judge wants a Staffy standing square: front legs straight, back legs a little behind.	I cani stanno in fila e ogni conduttore sistema le zampe. Il giudice vuole uno Staffy ben piantato: zampe davanti dritte, dietro un po' arretrate.
+Each leg swings back and forth. Tap Set leg when the marker is in the green.	Ogni zampa oscilla avanti e indietro. Tocca Sistema quando il segno è nel verde.
+Table exam	Esame sul tavolo
+Staffies are examined on the table. The judge checks the bite and the teeth, the head, then the body down to the tail. A calm dog scores well.	Gli Staffy si esaminano sul tavolo. Il giudice controlla morso e denti, la testa, poi il corpo fino alla coda. Un cane calmo prende un buon voto.
+Before each check tap when the white circle meets the green one.	Prima di ogni controllo tocca quando il cerchio bianco incontra quello verde.
+Group gait	Andatura di gruppo
+The class goes round the ring together, anticlockwise, dog on your left. The judge wants a steady, even trot and a safe gap to the dog in front.	La classe gira insieme sul ring, in senso antiorario, con il cane a sinistra. Il giudice vuole un trotto regolare e una distanza sicura dal cane davanti.
+Hold the button to trot faster, let go to slow down. Keep the marker in the green, above all when the judge is watching you.	Tieni il pulsante per trottare più veloce, lascialo per rallentare. Tieni il segno nel verde, soprattutto quando il giudice ti guarda.
+Individual movement	Movimento individuale
+Each dog moves alone. The judge asks for a pattern (down and back, triangle or L) to see how your dog moves coming, going and from the side.	Ogni cane si muove da solo. Il giudice chiede una figura (andata e ritorno, triangolo o L) per vedere come si muove il cane quando arriva, quando va e di lato.
+Put your finger on the ring and lead your dog after the yellow dot along the line.	Metti il dito sul ring e guida il cane dietro il punto giallo lungo la linea.
+Final line-up	Schieramento finale
+The whole class stands in a line and the judge walks along it one last time before placing the dogs. Your dog has to stand alert and look keen.	Tutta la classe è in fila e il giudice passa un'ultima volta prima della classifica. Il tuo cane deve essere attento e vivace.
+Tap Bait to keep your dog alert (not too often, or it jumps). Tap anything that distracts it.	Tocca Premio per tenere attento il cane (non troppo spesso, o salta). Tocca tutto ciò che lo distrae.
+Best of Sex	Migliore di sesso
+Best of Breed	Migliore di razza
+Best in Show	Best in Show
+Rain this morning	Pioggia stamattina
+More mud on the coat.	Più fango sul mantello.
+A cat in the crowd	Un gatto tra il pubblico
+More distractions in the line-up.	Più distrazioni nello schieramento.
+Nervous before the ring	Nervosismo prima del ring
+The table exam is faster.	L'esame sul tavolo è più veloce.
+The crowd loves you	Il pubblico ti adora
++5 to every round.	+5 a ogni turno.
+Nice puppy. See you in the ring, rookie.	Bel cucciolo. Ci vediamo sul ring, novellino.
+So you made it to the nationals. %R doesn't lose twice.	Così sei arrivato alle nazionali. %R non perde due volte.
+The whole world is watching. Only one of us leaves with the crown.	Tutto il mondo guarda. Solo uno di noi se ne va con la corona.
+Best Female	Migliore femmina
+Best Male	Miglior maschio
+The ring opens at level <b>{0}</b>. You are level {1}.	Il ring apre al livello <b>{0}</b>. Tu sei al livello {1}.
+Your dog's stats count 40% of every round. Condition: Sports Arena · Coat: grooming · Focus: Bone Drop · Bond: playing with dogs.	Le statistiche del cane valgono il 40% di ogni turno. Forma: arena sportiva · Mantello: toelettatura · Concentrazione: Pioggia di ossi · Legame: giocare con i cani.
+opens at level	apre al livello
+win Best in Show → Champion	vinci il Best in Show → Campione
+· <b>checkpoint: {0}, stage {1}</b>	<b>salvato: {0}, fase {1}</b>
+Judge {3} · {4} counts double{5}	Giudice {3} · {4} vale doppio{5}
+<b>You are a Champion.</b> Every game still earns points for the rankings and your team.	<b>Sei un campione.</b> Ogni partita dà ancora punti per la classifica e la squadra.
+{1} · {2} dogs in your class	{1} · {2} cani nella tua classe
+Judge: {3}	Giudice: {3}
+{4}. {5} counts double.	{4}. {5} vale doppio.
+Rounds: {10}	Turni: {10}
+Start with dogs from the park	Inizia con i cani del parco
+Wait for people online (lobby)	Aspetta persone online (sala)
+Previous stage: <b>{0}/100</b> · ✓ Checkpoint saved	Fase precedente: <b>{0}/100</b> · ✓ Salvato
+{0} dogs in this round.	{0} cani in questo turno.
+{0} · stage {1} of {2}	{0} · fase {1} di {2}
+You beat your rival <b>{0}</b>! +30% bonus.	Hai battuto il tuo rivale <b>{0}</b>! +30% bonus.
+You get a <b>CAC</b> certificate!	Ricevi un certificato <b>CAC</b>!
+This counts as a <b>win</b> on the City Circuit.	Vale come <b>vittoria</b> nel Circuito cittadino.
+· your rival	il tuo rivale
+The National Circuit opens at level	Il Circuito nazionale apre al livello
+The World Show opens at level	L'Esposizione mondiale apre al livello
+<b>New title: {0}!</b> {1}	<b>Nuovo titolo: {0}!</b> {1}
+The show ends here for you. Raise your dog's stats and try again.	L'esposizione finisce qui per te. Migliora le statistiche del cane e riprova.
+That's the last round of this show. Well done!	Era l'ultimo turno. Ben fatto!
+Next round: {0}	Prossimo turno: {0}
+Try again	Riprova
+Back to the park	Torna al parco
+{0} · result	{0} · risultato
+{1} points to <b>{2}</b>.	{1} punti per <b>{2}</b>.
+Stages: {8} · your dog's stats count 40%	Fasi: {8} · le statistiche del cane valgono il 40%
+<b>+{10} points · +{11} 🦴</b>	<b>+{10} punti · +{11} 🦴</b>
+shown in lovely condition	presentato in splendida forma
+moves with drive	si muove con slancio
+steady on the table, correct bite	fermo sul tavolo, morso corretto
+sound coming and going	corretto in arrivo e in uscita
+kept its focus in the line-up	concentrato nello schieramento
+coat needs more care	il mantello ha bisogno di più cure
+lost the pace going round	ha perso il ritmo nel giro
+did not stand square	non era ben piantato
+unsettled on the table	inquieto sul tavolo
+erratic on the move	irregolare nel movimento
+distracted in the line-up	distratto nello schieramento
+A typical Staffy	Un tipico Staffy
+Strong head, {0}{1}.	Testa forte, {0}{1}.
+Champion! 👑	Campione!
+<b>{0}</b> won Best in Show at the World Show.	<b>{0}</b> ha vinto il Best in Show all'Esposizione mondiale.
+You get a cup, the title "Champion" next to your name and a crown for your dog. Everyone in the park can see it.	Ricevi una coppa, il titolo „Campione“ accanto al nome e una corona per il cane. Tutti nel parco la vedono.
+From now on Champions compete for a place in the rankings, and teams compete for first place.	Da ora i campioni lottano per un posto in classifica e le squadre per il primo posto.
+1 of 3 · Rub off the mud spots	1 di 3 · Togli le macchie di fango
+Mud spots left: {0}	Macchie rimaste: {0}
+Clean!	Pulito!
+2 of 3 · Brush: swipe across your dog	2 di 3 · Spazzola: passa il dito sul cane
+Brush strokes {0} of {1}	Spazzolate {0} di {1}
+Smooth coat!	Mantello liscio!
+3 of 3 · Polish: hold your finger on your dog	3 di 3 · Lucida: tieni il dito sul cane
+Shine {0}%	Brillantezza {0}%
+Set leg	Sistema
+front leg (near)	zampa davanti (vicina)
+back leg (near)	zampa dietro (vicina)
+front leg (far)	zampa davanti (lontana)
+back leg (far)	zampa dietro (lontana)
+Perfect!	Perfetto!
+A bit off	Un po' fuori
+Leg {0} of 4 · {1}	Zampa {0} di 4 · {1}
+Legs set:	Zampe sistemate:
+Show the bite	Mostra il morso
+Head and eyes	Testa e occhi
+Ribs and body	Costole e corpo
+Wriggly!	Si agita!
+Check {0} of {1}	Controllo {0} di {1}
+The judge checks:	Il giudice controlla:
+Tap Calm when the circles meet	Tocca Calmo quando i cerchi si incontrano
+Hold to trot	Tieni per trottare
+<b>good pace</b>	<b>buon ritmo</b>
+Your dog pulls ahead!	Il cane tira avanti!
+Your dog stops to sniff…	Il cane si ferma ad annusare…
+Too close to the dog in front!	Troppo vicino al cane davanti!
+{0} s · on pace {1}%	{0} s · a ritmo {1}%
+👁 The judge is watching you!	Il giudice ti guarda!
+Good pace, keep it	Buon ritmo, continua così
+Too slow: hold the button	Troppo lento: tieni il pulsante
+Too fast: let go	Troppo veloce: lascia
+Judge {0}: “{1}, please.”	Giudice {0}: „{1}, prego.“
+Close to the dot: {0}% · {1}% of the pattern	Vicino al punto: {0}% · {1}% della figura
+Nice and close!	Molto bene!
+Catch up with the yellow dot	Raggiungi il punto giallo
+Touch the ring and lead your dog	Tocca il ring e guida il cane
+after the yellow dot along the line	dietro il punto giallo lungo la linea
+Start at S	Parti da S
+Bait 🍖	Premio
+<b>alert</b>	<b>attento</b>
+Too much bait: your dog jumps!	Troppi premi: il cane salta!
+Good dog	Bravo cane
+Easy now!	Calma!
+BEEP!	BIIP!
+Distracted!	Distratto!
+👁 The judge is looking at your dog!	Il giudice guarda il tuo cane!
+Your dog is getting bored: Bait!	Il cane si annoia: Premio!
+Keep your dog alert	Tieni attento il cane
+{0} s · score {1} · tap 🦋🎾🐈 to keep your dog calm	{0} s · punti {1} · tocca 🦋🎾🐈 per tenerlo calmo
+STAFFY GAMES	GIOCHI STAFFY
+LURE FIELD	CAMPO CORSA
+Get ready…	Preparati…
+Pull!	Tira!
+Jump!	Salta!
+Starts in {0}…	Inizia tra {0}…
+🦴 Golden bone! Speed burst	Osso d'oro! Scatto di velocità
+· keep your finger on the field	tieni il dito sul campo
+{0} s · close to the lure {1}%{2}{3}	{0} s · vicino alla preda {1}%{2}{3}
+Clear! Combo ×{0}	Pulito! Serie ×{0}
+Clear!	Pulito!
+Knocked the bar!	Ha buttato giù la barra!
+Missed the tyre!	Ha mancato la gomma!
+Jumped on the tunnel!	È saltato sul tunnel!
+Splash! Jump earlier	Splash! Salta prima
+Speed!	Velocità!
+Finished! Waiting for the others…	Arrivato! Aspettiamo gli altri…
+{0} / {1} m · tap Pull! in the green	{0} / {1} m · tocca Tira! nel verde
+· combo ×	serie ×
+{0} / {1} m · clear {2}{3} · 🦴 {4}	{0} / {1} m · puliti {2}{3} · 🦴 {4}
+Slipped…	Scivolato…
+Close to the lure: <b>{0}%</b> of the time.	Vicino alla preda: <b>{0}%</b> del tempo.
+· clean run +10	percorso netto +10
+Clear: <b>{0} of {1}</b> · best combo ×{2}{3}	Puliti: <b>{0} di {1}</b> · serie migliore ×{2}{3}
+You won! 🥇	Hai vinto!
++{3} points{4} · {5} is now {6} (helps in the ring)	+{3} punti{4} · {5} ora è {6} (aiuta sul ring)
+Play again	Gioca ancora
+Show Ring · L	Ring · L
+Lake · L	Lago · L
+City bus · L6	Bus città · L6
+City bus	Bus città
+Beach bus · L13	Bus spiaggia · L13
+Forest · L	Bosco · L
+⭐ is where to go now · the yellow arrow is {0}. Tap a place below to play.	⭐ è dove andare ora · la freccia gialla è {0}. Tocca un posto qui sotto per giocare.
+Stars {0}/{1} · Today {2}/{3} · Golden bones {4}/3	Stelle {0}/{1} · Oggi {2}/{3} · Ossi d'oro {4}/3
+· Focus +1	Concentrazione +1
+{0}: +{1} points, +{2} 🦴{3}	{0}: +{1} punti, +{2} 🦴{3}
+Back in the park	Di nuovo al parco
+🔒 {0} opens at level {1}. You are level {2}.	{0} apre al livello {1}. Tu sei al livello {2}.
+Opens at level	Apre al livello
+Red collar	Collare rosso
+Blue collar	Collare blu
+Gold collar	Collare d'oro
+Red bandana	Bandana rossa
+Green bandana	Bandana verde
+Black bandana	Bandana nera
+in the park	nel parco
+· your team	la tua squadra
+Your points also count for <b>{3}</b>.	I tuoi punti valgono anche per <b>{3}</b>.
+Welcome to Staffy Family	Benvenuto in Staffy Family
+Choose carefully: the name cannot be changed later.	Scegli bene: il nome non si può cambiare dopo.
+Name: <b>{0}</b> · the name cannot be changed	Nome: <b>{0}</b> · il nome non si può cambiare
+Chest and paws	Petto e zampe
+You, the handler	Tu, il conduttore
+You walk your dog into the Show Ring.	Tu porti il cane sul ring.
+Your country	Il tuo paese
+Your points count for your country's team.	I tuoi punti valgono per la squadra del tuo paese.
+Ready, {0}!	Pronto, {0}!
+You start at home. Feed your dog, then go out to the park and follow the golden trail.	Inizi a casa. Dai da mangiare al cane, poi esci nel parco e segui la scia d'oro.
+Go to the park	Vai al parco
+Save your dog	Salva il tuo cane
+Welcome back	Bentornato
+Log in and your dog comes back with all its points.	Accedi e il tuo cane torna con tutti i punti.
+Make an account, so {0} is kept online and you can play with other people.{1}	Crea un account, così {0} resta salvato online e puoi giocare con altre persone.{1}
+The game for people who love Staffordshire bull terriers.	Il gioco per chi ama gli Staffordshire bull terrier.
+Make an account and create your dog.	Crea un account e il tuo cane.
+Choose a password (6 or more)	Scegli una password (almeno 6)
+Log in	Accedi
+I already have a dog	Ho già un cane
+I am a new player	Sono un nuovo giocatore
+Your email is only for logging in. Other players do not see it.	L'email serve solo per accedere. Gli altri giocatori non la vedono.
+Forgot password	Password dimenticata
+We sent you an email with a link for a new password. Look in Spam too.	Ti abbiamo inviato un'email con un link per una nuova password. Guarda anche nello Spam.
+No internet	Niente internet
+You need internet the first time you play.	La prima volta serve internet per giocare.
+Your dog is saved online ✓	Il tuo cane è salvato online
+sent you a message	ti ha scritto
+gave you a paw 🐾	ti ha dato la zampa
+sniffs you: hello!	ti annusa: ciao!
+wants to play! 🎾	vuole giocare!
+growls at you 😤	ti ringhia
+Who plays	Chi gioca
+with me?	con me?
+The waiting room was closed	La sala d'attesa è stata chiusa
+in the waiting room	in sala d'attesa
+Nobody came this time: you play with dogs from the park	Stavolta non è venuto nessuno: giochi con i cani del parco
+Starts in <b>0:{0}</b> or when you tap Start.	Inizia tra <b>0:{0}</b> o quando tocchi Inizia.
+Only real people. If nobody comes, you play with dogs from the park.	Solo persone vere. Se non viene nessuno, giochi con i cani del parco.
+Looking for people…	Cerchiamo persone…
+People who are online now.	Le persone online ora.
+Nobody else is online right now. Send a friend the link of the game.	Nessun altro è online ora. Manda a un amico il link del gioco.
+Sent ✓	Inviato
+The judge is thinking…	Il giudice sta pensando…
+You are done. Now the other dogs finish their class.	Hai finito. Ora gli altri cani completano la classe.
+Do not wait	Non aspettare
+Dogs that are not ready are left out of your result.	I cani che non hanno finito non contano nel tuo risultato.
+still in the ring	ancora sul ring
+left the show	ha lasciato l'esposizione
+invites you to	ti invita a
+invites you to the Show Ring, but your dog is not ready for this show yet	ti invita sul ring, ma il tuo cane non è ancora pronto per questa esposizione
+Your started show will be replaced.	L'esposizione che hai iniziato verrà sostituita.
+{0} invites you	{0} ti invita
+Play <b>{1}</b> together?{2}	Giocate a <b>{1}</b> insieme?{2}
+This game has already started	Questa partita è già iniziata
+came to the park 🐾	è arrivato al parco
+Level {6}	Livello {6}
+Walk to {13}	Vai da {13}
+Only you two see this chat in the game. Messages are stored in the game database, which the club runs.	Solo voi due vedete questa chat nel gioco. I messaggi sono salvati nel database del gioco, gestito dal club.
+: only you right now	: solo tu per ora
+<b>{0} online</b>{1}. Everyone in the game can read this.	<b>{0} online</b>{1}. Tutti nel gioco possono leggere qui.
+not in the park	non è nel parco
+Nobody else is online right now. When somebody comes to the park, you can write to them here.	Nessun altro è online ora. Quando qualcuno arriva al parco, puoi scrivergli qui.
+This photo cannot be opened. Try another one.	Questa foto non si apre. Provane un'altra.
+Not sent.	Non inviato.
+Titles: <b>{0}</b>{1}	Titoli: <b>{0}</b>{1}
+No rosettes yet. Win a class in the Show Ring.	Ancora nessuna coccarda. Vinci una classe sul ring.
+Sniff dogs in the park	Annusa i cani nel parco
+Send your friends the link of the game. Everybody can join.	Manda agli amici il link del gioco. Può entrare chiunque.
+🔗 Share the game	Condividi il gioco
+{1}<b>{2}</b> · your points count for your team	{1}<b>{2}</b> · i tuoi punti valgono per la squadra
+{3} · Level {4} of 30 · {5} points · {6} 🦴	{3} · Livello {4} di 30 · {5} punti · {6} 🦴
+(count 40% in the ring)	(valgono il 40% sul ring)
+Sport skills	Abilità sportive
+Speed {8}	Velocità {8}
+Lure race	Corsa alla preda
+Strength {9}	Forza {9}
+Agility {10}	Agility {10}
+Agility course	Percorso agility
+Confidence {11}	Sicurezza {11}
+Won growl-offs	Sfide di ringhi vinte
+Trophy cabinet	Bacheca dei trofei
+Friends {14}	Amici {14}
+✏️ Edit dog and handler	Modifica cane e conduttore
+🛍️ Shop	Negozio
+Invite friends	Invita amici
+Log out	Esci
+Log out?	Vuoi uscire?
+{0} is saved online. Log in again with your email and password, on this phone or another one.	{0} è salvato online. Accedi di nuovo con email e password, su questo telefono o un altro.
+Not saved online yet, so you stay logged in.	Non ancora salvato online, quindi resti collegato.
+Link copied: send it to your friends	Link copiato: mandalo ai tuoi amici
+The link of the game	Il link del gioco
+Press on the link, select all and copy it, then send it to your friend.	Tieni premuto il link, seleziona tutto e copialo, poi mandalo al tuo amico.
+Take off	Togli
+You have <b>{0}</b> 🦴. What you buy shows on your dog straight away.	Hai <b>{0}</b> 🦴. Quello che compri si vede subito sul cane.
+Back to profile	Torna al profilo
+Bought:	Comprato:
+Legend 👑	Leggenda
+Level 30 · {0}	Livello 30 · {0}
+Level {0} · {1} · {2}/{3}{4}	Livello {0} · {1} · {2}/{3}{4}
+You're here: tap the orange {0} button	Sei arrivato: tocca il pulsante arancione {0}
+You're here: tap the orange {0} button · next: {1}	Sei arrivato: tocca il pulsante arancione {0} · poi: {1}
+· follow the golden trail	segui la scia d'oro
+🔒 The {0} opens at level {1}. You are level {2}: earn points with care, games and today's list.	{0} apre al livello {1}. Sei al livello {2}: guadagna punti con cure, giochi e la lista di oggi.
+🔒 Learn Swim first: Menu ≡ → Map → Train your dog	Prima impara Nuoto: Menu ≡ → Mappa → Addestra il cane
++1 bone	+1 osso
+Good dog! +3	Bravo cane! +3
+Through the tunnel!	Attraverso il tunnel!
+Nice jump!	Bel salto!
+Splash! 💦	Splash!
+Fetch! 🎾	Riporta!
+Opens the Lake	Apre il lago
+Opens the Forest, shows paw prints	Apre il bosco, mostra le impronte
+Big jump	Grande salto
+Jump higher	Salta più in alto
+Fast legs	Zampe veloci
+Run faster	Corre più veloce
+Every golden bone gives 2 extra bones	Ogni osso d'oro dà 2 ossi in più
+the YARD · TOYS sign	il cartello CORTILE · GIOCHI
+the CITY BUS stop	la fermata BUS CITTÀ
+the FOREST TRAIL sign	il cartello SENTIERO DEL BOSCO
+the BEACH BUS stop	la fermata BUS SPIAGGIA
+the BEACH & MORE BUS stop	la fermata BUS SPIAGGIA E ALTRO
+level {0} (you are level {1})	livello {0} (sei al livello {1})
+PARK BUS · MISSIONS	BUS PARCO · MISSIONI
+AGILITY YARD	CAMPO DI AGILITY
+Steal the sock from the washing line and hide it in your dog house	Ruba il calzino dallo stendino e nascondilo nella tua cuccia
+Dig in the flowerbed 3 times without being seen	Scava nell'aiuola 3 volte senza farti vedere
+Sneak to the back door while the owner gardens	Sgattaiola alla porta sul retro mentre il padrone fa giardinaggio
+Steal the sausage from the grill and take it to your dog house	Ruba la salsiccia dalla griglia e portala nella tua cuccia
+Steal Grandma's slipper and hide it in your dog house	Ruba la ciabatta della nonna e nascondila nella tua cuccia
+Dig 4 holes while two people are watching	Scava 4 buche mentre due persone guardano
+Collect 6 toys before anyone notices	Raccogli 6 giochi prima che qualcuno se ne accorga
+Steal the cake from the garden table	Ruba la torta dal tavolo del giardino
+The Big Heist: 3 sausages from the grill to your dog house	Il grande colpo: 3 salsicce dalla griglia alla tua cuccia
+Swim to the island and bring the stick back to the shore	Nuota fino all'isola e riporta il bastone a riva
+Race Bruno to the ball across the lake	Gara con Bruno fino alla palla attraverso il lago
+Collect 5 rubber ducks in the water	Raccogli 5 paperelle di gomma nell'acqua
+Chase 3 ducks off the beach	Scaccia 3 anatre dalla spiaggia
+Sit calmly on the jetty next to the fishing bait for 10 seconds	Stai calmo sul molo vicino all'esca per 10 secondi
+Swim to the island against the current and bring the stick back	Nuota fino all'isola contro corrente e riporta il bastone
+Race Bruno through the waves	Gara con Bruno tra le onde
+Collect 6 ducks in the waves in 75 seconds	Raccogli 6 paperelle tra le onde in 75 secondi
+Chase 4 ducks off the beach	Scaccia 4 anatre dalla spiaggia
+Sit calmly on the jetty for 15 seconds	Stai calmo sul molo per 15 secondi
+The ice cream thief: lick the ice cream 4 times	Il ladro di gelato: lecca il gelato 4 volte
+The dog postman: deliver 3 letters to the right doors	Il cane postino: consegna 3 lettere alle porte giuste
+Sunday market: find your human in the crowd, 3 times	Mercato della domenica: trova il tuo umano nella folla, 3 volte
+Car wash day: get 100% muddy without being hosed	Giorno di autolavaggio: sporcati al 100% senza farti lavare
+The butcher job: steal a sausage and bring it back	Il colpo dal macellaio: ruba una salsiccia e riportala
+The rooftop cat: grab 5 sausages, keep out of her gaze	Il gatto sul tetto: prendi 5 salsicce, evita il suo sguardo
+Pigeon square: bark to the beat, scare 16 pigeons	Piazza dei piccioni: abbaia a ritmo, spaventa 16 piccioni
+The ice cream thief 2: two kids, 6 licks	Il ladro di gelato 2: due bambini, 6 leccate
+The dog postman 2: 5 letters, a quick look only	Il cane postino 2: 5 lettere, solo un'occhiata veloce
+The butcher job 2: two sausages, a sharper butcher	Il colpo dal macellaio 2: due salsicce, una macellaia più attenta
+Hide and seek: find 4 dogs	Nascondino: trova 4 cani
+Chase the squirrel 3 times	Insegui lo scoiattolo 3 volte
+Collect 8 pine cones in 60 seconds	Raccogli 8 pigne in 60 secondi
+Race Luna to the big oak	Gara con Luna fino alla grande quercia
+Fog! Find Bella's scarf by her paw prints and bring it back	Nebbia! Trova la sciarpa di Bella seguendo le sue impronte e riportala
+Hide and seek in the fog: find 5 dogs	Nascondino nella nebbia: trova 5 cani
+The squirrel's secret: dig up 3 buried nut stashes	Il segreto dello scoiattolo: dissotterra 3 scorte di noci
+Collect 9 mushrooms before the fog gets thicker	Raccogli 9 funghi prima che la nebbia si infittisca
+Race Luna home through the fog	Gara con Luna verso casa nella nebbia
+Collect 7 shells for the sandcastle	Raccogli 7 conchiglie per il castello di sabbia
+Race Max to the red flag in the sea	Gara con Max fino alla bandiera rossa in mare
+Run to the red flag in the sea before Max. Swimming is slower than running: choose your way. Go!	Arriva alla bandiera rossa in mare prima di Max. Nuotare è più lento che correre: scegli la strada. Via!
+Pirate treasure: dig up 3 chests	Tesoro dei pirati: dissotterra 3 forzieri
+Chase the cheeky gull 4 times	Insegui il gabbiano dispettoso 4 volte
+Lifeguard dog: Daisy is tired in the sea. Swim out with the ring	Cane bagnino: Daisy è stanca in mare. Nuota da lei con il salvagente
+Take the ring at the lifeguard tower (yellow circle) and swim to Daisy (green circle).	Prendi il salvagente alla torre del bagnino (cerchio giallo) e nuota da Daisy (cerchio verde).
+High tide: collect 5 shells between the waves	Alta marea: raccogli 5 conchiglie tra le onde
+The shells lie on the wet sand. A big wave comes in every few seconds: watch the white line. If it catches you, it washes you back to the start.	Le conchiglie sono sulla sabbia bagnata. Ogni pochi secondi arriva un'onda grande: guarda la linea bianca. Se ti prende, ti riporta all'inizio.
+Bring 3 ice creams to the umbrella, past the crabs	Porta 3 gelati all'ombrellone, passando i granchi
+Take an ice cream at the stand and bring it to the yellow umbrella. If a crab pinches you, you drop it. Jump over the crabs!	Prendi un gelato al chiosco e portalo all'ombrellone giallo. Se un granchio ti pizzica, lo fai cadere. Salta i granchi!
+Night treasure: dig up 4 chests by moonlight	Tesoro notturno: dissotterra 4 forzieri al chiaro di luna
+The picnic job: 2 sausages, while two people watch	Il colpo al picnic: 2 salsicce, mentre due persone guardano
+Take the sausage from the blue umbrella to the green circle. The owner walks on the beach and Grandma watches from her chair. If you walk into a yellow view, you go back to the start.	Prendi la salsiccia dall'ombrellone blu e portala al cerchio verde. Il padrone cammina sulla spiaggia e la nonna guarda dalla sedia. Se entri in uno sguardo giallo, torni all'inizio.
+The big swim: race Bruno to the flag against the current	La grande nuotata: gara con Bruno fino alla bandiera contro corrente
+Swim to the red flag before Bruno. The current pushes you to the right. Run on the sand for as long as you can!	Nuota fino alla bandiera rossa prima di Bruno. La corrente ti spinge a destra. Corri sulla sabbia più che puoi!
+Sweet Home	Casa dolce casa
+The Big Heist	Il grande colpo
+First Swim	Prima nuotata
+City Dog	Cane di città
+Rush Hour	Ora di punta
+Night City	Città di notte
+The Trail	Il sentiero
+Sunny Days	Giorni di sole
+High Tide	Alta marea
+The Yard	Il cortile
+Farm Hand	Aiutante alla fattoria
+Sheep and Foxes	Pecore e volpi
+First Snow	Prima neve
+The Storm	La tempesta
+Scene 1/4: Grandma's Freeze. Get to the back gate	Scena 1/4: Un due tre nonna! Arriva al cancello sul retro
+Scene 2/4: at night, swim to the island for the map. The fisherman has a torch	Scena 2/4: di notte, nuota all'isola per la mappa. Il pescatore ha una torcia
+Scene 3/4: the dog catcher! Grab 4 bus tickets before he grabs you	Scena 3/4: l'accalappiacani! Prendi 4 biglietti del bus prima che ti prenda
+Scene 4/4: cross the street and jump on the bus before it leaves	Scena 4/4: attraversa la strada e salta sul bus prima che parta
+Scene 1/4: it rains and you lost your human. Follow the scent, 2 times	Scena 1/4: piove e hai perso il tuo umano. Segui l'odore, 2 volte
+Scene 2/4: the dog catcher is back! Find 5 pieces of the map home	Scena 2/4: l'accalappiacani è tornato! Trova 5 pezzi della mappa di casa
+Scene 3/4: the big road at night, 5 lanes	Scena 3/4: la grande strada di notte, 5 corsie
+Scene 4/4: the way home goes through the dark forest. Find the scarf by the paw prints and bring it out	Scena 4/4: la via di casa passa per il bosco buio. Trova la sciarpa con le impronte e portala fuori
+The Great Escape	La grande fuga
+Grandma's Freeze → the night Lake → the dog catcher → the last bus, in one run	Un due tre nonna → il lago di notte → l'accalappiacani → l'ultimo bus, tutto di fila
+You escaped! 🚌	Sei scappato!
+You jumped on the last bus and rode all the way home. <b>Escape Artist!</b>	Sei saltato sull'ultimo bus fino a casa. <b>Re della fuga!</b>
+Lost in the City	Perso in città
+The scent in the rain → the dog catcher → the night road → the dark forest, in one run	L'odore nella pioggia → l'accalappiacani → la strada di notte → il bosco buio, tutto di fila
+You are home! 🏠	Sei a casa!
+Rain, the dog catcher, the big road, the dark forest: nothing could stop you. <b>City Survivor!</b>	Pioggia, accalappiacani, grande strada, bosco buio: niente ti ha fermato. <b>Sopravvissuto alla città!</b>
+bottles for recycling	bottiglie da riciclare
+Night:	Notte:
+Fog:	Nebbia:
+Snow:	Neve:
+Rain:	Pioggia:
+Collect {0} {1} in {2} seconds	Raccogli {0} {1} in {2} secondi
+Chase the {0} {1} times	Insegui: {0}, {1} volte
+Race {0} to the flag	Gara con {0} fino alla bandiera
+Today's course: {0} obstacles	Percorso di oggi: {0} ostacoli
+Bring {0} sheep into the pen	Porta {0} pecore nel recinto
+Guard the hens for {0} seconds	Proteggi le galline per {0} secondi
+Find the lost puppy	Trova il cucciolo perso
+Dig up {0} buried {1}	Dissotterra {0} {1}
+Stay calm next to the treats for {0} seconds	Stai calmo vicino ai premietti per {0} secondi
+Hide and seek: find {0} {1}	Nascondino: trova {0} {1}
+Cross {0} lanes of tractors	Attraversa {0} corsie di trattori
+Snowballs! Cross {0} lanes	Palle di neve! Attraversa {0} corsie
+Cross the street: {0} lanes	Attraversa la strada: {0} corsie
+Dig {0} holes without the owner seeing you	Scava {0} buche senza farti vedere dal padrone
+Bring the slipper to your dog house without being seen	Porta la ciabatta nella tua cuccia senza farti vedere
+The dog catcher is after you with his net! Pick up the 4 bus tickets and keep running. If he catches you, you go back to the start.	L'accalappiacani ti insegue con la rete! Prendi i 4 biglietti del bus e continua a correre. Se ti prende, torni all'inizio.
+Walk over them to pick them up. Stay out of the yellow views.	Passaci sopra per prenderli. Stai fuori dagli sguardi gialli.
+Walk over them to pick them up. The current pushes you while you swim.	Passaci sopra per prenderli. La corrente ti spinge mentre nuoti.
+They float in the water: swim to them.	Galleggiano nell'acqua: nuota fino a loro.
+Walk over them to pick them up.	Passaci sopra per prenderli.
+It is night. The current pushes you while you swim. The fisherman on the dock sweeps the lake with his torch: stay out of the yellow light, or you go back to the start.	È notte. La corrente ti spinge mentre nuoti. Il pescatore sul molo illumina il lago con la torcia: stai fuori dalla luce gialla, o torni all'inizio.
+and Grandma watches from her chair	e la nonna guarda dalla sedia
+The owner walks around the yard{0}. If you walk into a yellow view, you are seen and go back to the start. The green circle at the start is safe.	Il padrone gira per il cortile{0}. Se entri in uno sguardo giallo, ti vedono e torni all'inizio. Il cerchio verde di partenza è sicuro.
+The current pushes you while you swim.	La corrente ti spinge mentre nuoti.
+Pick up the paper at the yellow circle and take it to the green circle. If a cat touches you, you drop it. Jump over the cats!	Prendi il giornale nel cerchio giallo e portalo al cerchio verde. Se un gatto ti tocca, lo fai cadere. Salta i gatti!
+Tap Sniff to see Bella's paw prints. Follow them to the ball, then bring it back to the green circle. Jump over the logs.	Tocca Annusa per vedere le impronte di Bella. Seguile fino alla palla, poi riportala al cerchio verde. Salta i tronchi.
+Pick it up at the yellow circle, then take it to the green circle.	Prendilo nel cerchio giallo, poi portalo al cerchio verde.
+s of the owner and Grandma	del padrone e della nonna
+of the owner	del padrone
+Stand still on a hole until the green circle fills. Stay out of the yellow view{0}.	Stai fermo su una buca finché il cerchio verde si riempie. Stai fuori dallo sguardo giallo{0}.
+Run to the red flag before your rival. Go!	Corri alla bandiera rossa prima del tuo rivale. Via!
+Jump over the logs!	Salta i tronchi!
+Swimming is slower: swim the shortest way.	Nuotare è più lento: scegli la via più breve.
+Run after it until you catch it.	Rincorrilo finché lo prendi.
+They are hiding behind bushes. Walk around; Sniff shows them for a moment.	Si nascondono dietro i cespugli. Gira intorno; Annusa li mostra per un momento.
+Stay inside the green circle and keep away from the sausages. They slide towards you!	Resta nel cerchio verde e lontano dalle salsicce. Scivolano verso di te!
+Get to the green side without being hit. A hit sends you back.	Arriva al lato verde senza farti colpire. Un colpo ti rimanda indietro.
+The bus waits on the other side, but only for {0} seconds. Miss it and you wait for the next one (+8 s).	Il bus aspetta dall'altra parte, ma solo {0} secondi. Se lo perdi, aspetti il prossimo (+8 s).
+Grandma stands at the back gate. When she turns her back, RUN: hold your finger on the screen. When she starts to turn, let go and FREEZE. If she sees you move, you go back to the start. The owner walks in the yard too: stay out of his yellow view.	La nonna è al cancello sul retro. Quando si gira di spalle, CORRI: tieni il dito sullo schermo. Quando inizia a voltarsi, lascia e FERMO. Se ti vede muovere, torni all'inizio. Anche il padrone gira per il cortile: evita il suo sguardo giallo.
+It is night: it is dark, and the owner sees further but narrower.	È notte: è buio, e il padrone vede più lontano ma più stretto.
+Boss:	Boss:
+Daily mission	Missione del giorno
+🛟 Rescue Team	Squadra di soccorso
+👑 Level 30	Livello 30
+🤝 With a friend	Con un amico
+{0} · chapter {1}, mission {2} of 5	{0} · capitolo {1}, missione {2} di 5
+There is thick fog: you only see what is near.	C'è nebbia fitta: vedi solo le cose vicine.
+It rains: the ground is slippery, turn early.	Piove: il terreno scivola, gira prima.
+It snows: everybody runs slower.	Nevica: tutti corrono più piano.
+One run, 4 scenes. The clock keeps going: 3 stars under <b>{0} s</b> in total.	Una corsa, 4 scene. L'orologio non si ferma: 3 stelle sotto <b>{0} s</b> in totale.
+Win by 2 seconds or more for 3 stars.	Vinci con almeno 2 secondi di vantaggio per 3 stelle.
+⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.	se non perdi galline, ⭐⭐ se ne perdi una.
+Time limit: <b>{0} s</b>.	Tempo limite: <b>{0} s</b>.
+⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	sotto <b>{0} s</b>, ⭐⭐ sotto <b>{1} s</b>.{2}
+Something is buried here. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. When it says DIG, stand still until your dog has dug it up. Sniff shows the way for 2 seconds.	Qui c'è qualcosa di sepolto. Il cartello in alto dice quanto sei vicino: Freddo, Fresco, Tiepido, CALDISSIMO. Quando dice SCAVA, stai fermo finché il cane lo dissotterra. Annusa mostra la strada per 2 secondi.
+The kid holds an ice cream and talks to Mum. Sneak up and stand next to the kid to lick it. When the kid starts to turn (yellow), get BEHIND the kid or behind a bench. If the kid sees you, the kid cries and you start again from zero.	Il bambino ha un gelato e parla con la mamma. Avvicinati di nascosto e stai accanto a lui per leccare. Quando inizia a girarsi (giallo), vai DIETRO al bambino o dietro una panchina. Se ti vede, piange e ricominci da zero.
+Take the letter and remember the door number: it shows only for a moment. The signs at the gaps in the fences tell you which doors are behind them. Sniff = look at the letter again (+3 s). A wrong door does not count.	Prendi la lettera e ricorda il numero della porta: si vede solo un attimo. I cartelli ai varchi delle staccionate dicono quali porte ci sono dietro. Annusa = rivedi la lettera (+3 s). Una porta sbagliata non conta.
+Your human is hiding in the market crowd. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. Sniff shows the way for 2 seconds. Touch your human to find them.	Il tuo umano si nasconde tra la folla del mercato. Il cartello in alto dice quanto sei vicino: Freddo, Fresco, Tiepido, CALDISSIMO. Annusa mostra la strada per 2 secondi. Tocca il tuo umano per trovarlo.
+Your human is washing the car. Stand in the brown puddles to get muddy. When he looks around (yellow light), hide behind the car: if he sees you, he hoses you clean (−35%).	Il tuo umano lava l'auto. Stai nelle pozzanghere marroni per sporcarti. Quando si guarda intorno (luce gialla), nasconditi dietro l'auto: se ti vede, ti lava con la canna (−35%).
+The butcher chops meat with her back to the street. When she turns around, hide behind bins, boxes or the van: they block her view. Grab a sausage at the counter and bring it back to the green circle.	La macellaia taglia la carne di spalle alla strada. Quando si gira, nasconditi dietro bidoni, scatole o furgone: le coprono la vista. Prendi una salsiccia al banco e riportala al cerchio verde.
+A cat on the roof watches the street: her gaze is the yellow light on the ground. Under the awnings (dark shade) she cannot see you. Grab the sausages. If her light touches you outside the shade, you go back to the start.	Un gatto sul tetto sorveglia la strada: il suo sguardo è la luce gialla a terra. Sotto le tende (ombra scura) non ti vede. Prendi le salsicce. Se la luce ti tocca fuori dall'ombra, torni all'inizio.
+Pigeons everywhere! The dots slide to the circle: tap BARK when a dot is inside the circle. Every good bark scares a pigeon away. A miss breaks your combo.	Piccioni ovunque! I punti scivolano verso il cerchio: tocca ABBAIA quando un punto è nel cerchio. Ogni abbaio giusto spaventa un piccione. Un errore interrompe la serie.
+🟢 Go! Not looking	Vai! Non guarda
+🟡 Turning… hide!	Si gira… nasconditi!
+🔴 Looking!	Guarda!
+{0}/{1} licks	{0}/{1} leccate
+{0}/{1} letters	{0}/{1} lettere
+found {0}/{1}	trovati {0}/{1}
+{0}/{1} sausages	{0}/{1} salsicce
+{0}/{1} pigeons	{0}/{1} piccioni
+🐶 BARK!	ABBAIA!
+Good!	Bene!
+Combo {0}	Serie {0}
+· 2 pigeons!	2 piccioni!
+Miss! Wait for the circle	Mancato! Aspetta il cerchio
+Lick! {0}/{1}	Leccata! {0}/{1}
+Waaah! The kid saw you and cried. Start again from zero	Uaaa! Il bambino ti ha visto e ha pianto. Ricomincia da zero
+Delivered to No. {0}! {1}/{2}	Consegnata al No. {0}! {1}/{2}
+Wrong door! This is No. {0}	Porta sbagliata! Questo è il No. {0}
+✉️ Letter for No. {0}	Lettera per il No. {0}
+✉️ Letter for No. ??	Lettera per il No. ??
+🔥 HOT!	CALDISSIMO!
+🌡 Warm	Tiepido
+🙂 Cool	Fresco
+❄️ Cold	Freddo
+Found you!	Mi hai trovato!
+Found! {0}/{1}. Now your human hides again…	Trovato! {0}/{1}. Ora il tuo umano si nasconde di nuovo…
+🟢 He is washing the car	Sta lavando l'auto
+🟡 He looks up… hide!	Alza lo sguardo… nasconditi!
+🔴 He is looking around!	Si guarda intorno!
+Splash! He hosed you clean (−35%)	Splash! Ti ha lavato (−35%)
+🟢 She is chopping meat	Taglia la carne
+🟡 She is turning… hide!	Si gira… nasconditi!
+🔴 She is watching!	Guarda!
+The butcher saw you! Back to the start	La macellaia ti ha visto! Torna all'inizio
+Got a sausage! Now back to the green circle	Salsiccia presa! Ora torna al cerchio verde
+😎 In the shade: safe	All'ombra: al sicuro
+🐈 The cat is watching	Il gatto guarda
+Meeow! The cat saw you. Back to the start	Miaooo! Il gatto ti ha visto. Torna all'inizio
+Get ready… {0}	Preparati… {0}
+More pigeons landed! Keep barking	Sono arrivati altri piccioni! Continua ad abbaiare
+⭐ win the race	vinci la gara
+⭐⭐⭐ lose no hen	non perdere galline
+🤝 together	insieme
+⭐⭐⭐ under {0} s	sotto {0} s
+Mission stopped	Missione interrotta
+You look at the letter again (+3 s)	Riguardi la lettera (+3 s)
+Sniff sniff… there they are!	Snif snif… eccoli!
+Sniff sniff… Bella's paw prints!	Snif snif… le impronte di Bella!
+You need the Track skill to see paw prints	Ti serve l'abilità Pista per vedere le impronte
+Sniff sniff…	Snif snif…
+(they float in the water)	(galleggiano nell'acqua)
+Pick them up: {0}/{1}{2}	Prendili: {0}/{1}{2}
+Take the {0} to the green circle{1}	Porta al cerchio verde: {0}{1}
+Tap Sniff to see Bella's paw prints, then follow them	Tocca Annusa per vedere le impronte di Bella, poi seguile
+Get the {0} at the yellow circle{1}	Prendi nel cerchio giallo: {0}{1}
+Stand still on the hole until the circle fills · {0}/{1}	Stai fermo sulla buca finché il cerchio si riempie · {0}/{1}
+Run to the red flag first!	Arriva primo alla bandiera rossa!
+Catch the {0} · {1}/{2}	Prendi: {0} · {1}/{2}
+Found {0}/{1}. Go to the yellow circle!	Trovati {0}/{1}. Vai al cerchio giallo!
+Walk around the bushes. Tap Sniff to see where they hide · {0}/{1}	Gira intorno ai cespugli. Tocca Annusa per vedere dove si nascondono · {0}/{1}
+Jump over the bar	Salta la barra
+Run through the tunnel	Attraversa il tunnel
+Stand still on the yellow table	Stai fermo sul tavolo giallo
+Run between the poles	Corri tra i paletti
+Run through the gate	Passa per la porta
+Get behind the sheep and push it into the green pen · {0}/{1}	Vai dietro la pecora e spingila nel recinto verde · {0}/{1}
+The fox is coming! Run at it	Arriva la volpe! Corri verso di lei
+Wait near the hen house and look around	Aspetta vicino al pollaio e guardati intorno
+Go back to the {0}: it waits for you	Torna indietro: {0} ti aspetta
+Pick up the {0}	Prendi: {0}
+Sniff sniff… this way!	Snif snif… di qua!
+. Or look for the others first	. Oppure cerca prima gli altri
+Lead them to the green circle · {0}/{1}{2}	Portali al cerchio verde · {0}/{1}{2}
+Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO · salvi {0}/{1}. Annusa mostra la strada
+Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO → SCAVA · scavati {0}/{1}. Annusa mostra la strada
+Stay in the green circle, dodge the sausages · {0}/{1} s	Resta nel cerchio verde, evita le salsicce · {0}/{1} s
+Stand next to the kid to lick · {0}/{1}	Stai accanto al bambino per leccare · {0}/{1}
+Letter for No. {0}. Read the signs at the fences	Lettera per il No. {0}. Leggi i cartelli sulle staccionate
+Which door was it? Sniff = look again (+3 s)	Quale porta era? Annusa = guarda di nuovo (+3 s)
+Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO · trovati {0}/{1}. Annusa mostra la strada
+Stand in a puddle · mud {0}%	Stai in una pozzanghera · fango {0}%
+Bring the sausage to the green circle	Porta la salsiccia al cerchio verde
+Sneak to the counter, hide when she turns	Avvicinati al banco, nasconditi quando si gira
+Grab the sausages · {0}/{1}. Shade = safe	Prendi le salsicce · {0}/{1}. Ombra = al sicuro
+Tap BARK when a dot is in the circle · {0}/{1}	Tocca ABBAIA quando un punto è nel cerchio · {0}/{1}
+Grandma is not looking: hold your finger down and run!	La nonna non guarda: tieni il dito premuto e corri!
+She is turning… let go!	Si gira… lascia!
+FREEZE! Do not move	FERMO! Non muoverti
+Catch the bus! It leaves in {0} s	Prendi il bus! Parte tra {0} s
+Get to the green side without being hit. Wait for a gap!	Arriva al lato verde senza farti colpire. Aspetta un varco!
+The fence: this is the edge of the place	La staccionata: qui finisce il posto
+A log! Tap Jump to jump over it	Un tronco! Tocca Salta per superarlo
+{0} was faster.	{0} è stato più veloce.
+The fox took all the hens.	La volpe ha preso tutte le galline.
+Time is up.	Tempo scaduto.
+Not this time	Non stavolta
+Scene {0} of {1} done!	Scena {0} di {1} completata!
+Time so far: <b>{2} s</b>.	Tempo finora: <b>{2} s</b>.
++{0} points,	+{0} punti,
+<b>{0}+{1} bones</b>	<b>{0}+{1} ossi</b>
+Beat your best stars for more bones.	Migliora le tue stelle per avere più ossi.
+Total time: {2} s	Tempo totale: {2} s
+<b>All 15 stars in the {0}, chapter {1}! +100 bones</b>	<b>Tutte le 15 stelle: {0}, capitolo {1}! +100 ossi</b>
+· seen {0}×	visto {0}×
+· hit {0}×	colpito {0}×
+Next mission	Prossima missione
+Mission done!	Missione compiuta!
+Time: {2} s{3}{4}	Tempo: {2} s{3}{4}
+Open the Map: Train your dog	Apri la Mappa: Addestra il cane
+Bus back to the park	Bus di ritorno al parco
+🔒 To play here you need {1}.	Per giocare qui ti serve {1}.
+Stars <b>{1}/{2}</b> · Today {3}/{4} · Golden bones {5}/3. Faster = more stars.	Stelle <b>{1}/{2}</b> · Oggi {3}/{4} · Ossi d'oro {5}/3. Più veloce = più stelle.
+Chapter {0}{1}{2}	Capitolo {0}{1}{2}
+Opens at level {0}	Apre al livello {0}
+Coming soon	In arrivo
+Your dog is level {1}	Il tuo cane è al livello {1}
+Win the race	Vinci la gara
+Finish the mission before	Finisci prima la missione precedente
+Daily missions open at level 2	Le missioni del giorno aprono al livello 2
++20 points, +8 bones	+20 punti, +8 ossi
+Take the bus: walk around the	Prendi il bus: esplora
+! Golden bones are hidden here too. The bus stop takes you back.	! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
+🚌 The City! Golden bones are hidden here too. The bus stop takes you back.	La città! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
+🚌 Back in the park	Di nuovo al parco
+Boss: {0}	Boss: {0}
+Opens at level {1}	Apre al livello {1}
+. Needs:	. Serve:
+Boss: {2}	Boss: {2}
+Train your dog	Addestra il cane
+You have {0} bones.	Hai {0} ossi.
+· level {0} of {1}	livello {0} di {1}
+· opens at level {0}	apre al livello {0}
+· next level at dog level {0}	prossimo livello quando il cane è al livello {0}
+Learned: {0}{1}!	Imparato: {0}{1}!
+Golden bone {0}/3 in the {1}! +{2} bones	Osso d'oro {0}/3 · {1}! +{2} ossi
+Grandma saw you! Back to the start	La nonna ti ha visto! Torna all'inizio
+She saw you! Back to the start	Ti ha visto! Torna all'inizio
+The dog catcher got you! Back to the start	L'accalappiacani ti ha preso! Torna all'inizio
+Got it!	Preso!
+Delivered {0}/{1}	Consegnati {0}/{1}
+Done!	Fatto!
+A {0}! You dropped it. Go back for a new one	Oh no: {0}! È caduto. Torna a prenderne un altro
+Meh-eh!	Beee!
+Pinch!	Pizzico!
+Meow!	Miao!
+Splash! The wave washed you back to the start	Splash! L'onda ti ha riportato all'inizio
+Jump over it!	Saltalo!
+Sheep in the pen: {0}/{1}	Pecore nel recinto: {0}/{1}
+Woof! The fox runs away	Bau! La volpe scappa
+The fox took a hen!	La volpe ha preso una gallina!
+The {0} follows you! Do not run too far ahead	Ti segue: {0}! Non correre troppo avanti
+Wait! The {0} is tired. Go back to it	Aspetta! È stanco: {0}. Torna da lui
+Safe! {0}/{1}	Al sicuro! {0}/{1}
+😢 Waiting for you	Ti aspetta
+🔥 HOT	CALDISSIMO
+🌤 Warm	Tiepido
+💧 Cool	Fresco
+🐾 Lead the way	Guidali
+⛏️ DIG! Stand still	SCAVA! Stai fermo
+A nut stash!	Una scorta di noci!
+A giant potato!	Una patata gigante!
+A lost backpack!	Uno zaino perso!
+A treasure chest!	Un forziere!
+Dug! {0}/{1}	Scavato! {0}/{1}
+Caught! {0}/{1}	Preso! {0}/{1}
+Found {0}! {1}/{2}	Trovato: {0}! {1}/{2}
+Leave it! −3 seconds	Lascialo! −3 secondi
+🟢 RUN! Grandma is not looking	CORRI! La nonna non guarda
+🟡 She is turning…	Si gira…
+🔴 FREEZE!	FERMO!
+Grandma saw you move! Back to the start	La nonna ti ha visto muovere! Torna all'inizio
+The bus left without you! Here comes the next one (+8 s)	Il bus è partito senza di te! Ecco il prossimo (+8 s)
+A snowball! Back to the start	Una palla di neve! Torna all'inizio
+Beep! Back to the start	Biip! Torna all'inizio
+Run through the gates in order: the yellow ring shows the next one. Jump over the bars, run through the tunnels, and stand still for 1 second on a yellow table.	Passa le porte in ordine: l'anello giallo mostra la prossima. Salta le barre, attraversa i tunnel e stai fermo 1 secondo sul tavolo giallo.
+Sheep run away from you. Walk behind them and push them into the green pen. Go slowly around them: do not chase them away from it.	Le pecore scappano da te. Vai dietro di loro e spingile nel recinto verde. Girale intorno piano: non allontanarle.
+A fox wants the hens! Run at the fox to scare it away before it gets to the hen house. You have 3 hens.	Una volpe vuole le galline! Corri verso di lei per spaventarla prima che arrivi al pollaio. Hai 3 galline.
+The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. Sniff shows the way for 2 seconds. When you find somebody, lead them to the green circle. If you run too far ahead, they stop and wait for you.	Il cartello in alto dice quanto sei vicino: Freddo, Fresco, Tiepido, CALDISSIMO. Annusa mostra la strada per 2 secondi. Quando trovi qualcuno, portalo al cerchio verde. Se corri troppo avanti, si ferma e ti aspetta.
+Get to the green side. Big snowballs roll down: wait for a gap or jump. A hit sends you back.	Arriva al lato verde. Rotolano grandi palle di neve: aspetta un varco o salta. Un colpo ti rimanda indietro.
+Get to the green side. Tractors drive in the lanes: wait for a gap. A hit sends you back.	Arriva al lato verde. Sulle corsie passano trattori: aspetta un varco. Un colpo ti rimanda indietro.
+Your first course: 8 gates in order	Il tuo primo percorso: 8 porte in ordine
+Bars and tunnels	Barre e tunnel
+The slalom: 12 pairs of poles	Lo slalom: 12 coppie di paletti
+Beat Luna on the big course	Batti Luna sul grande percorso
+The course in the rain	Il percorso sotto la pioggia
+The night slalom	Lo slalom notturno
+The course in the snow	Il percorso nella neve
+Tables in the fog	Tavoli nella nebbia
+Beat Bruno, the yard champion	Batti Bruno, il campione del campo
+Collect 8 eggs in the grass	Raccogli 8 uova nell'erba
+Catch the runaway chicken 4 times	Prendi la gallina in fuga 4 volte
+Sheepdog school: 3 sheep into the pen	Scuola di cani pastore: 3 pecore nel recinto
+Bring 3 carrots from the field to the pony	Porta 3 carote dal campo al pony
+Cross the field between the tractors	Attraversa il campo tra i trattori
+Sheepdog exam: 5 sheep into the pen	Esame da cane pastore: 5 pecore nel recinto
+Guard the hen house for 35 seconds	Proteggi il pollaio per 35 secondi
+Night eggs: collect 8 while the farmer walks with a torch	Uova di notte: raccogline 8 mentre il contadino gira con la torcia
+Pick up the eggs. The farmer walks around with a torch: stay out of the yellow light, or you go back to the start.	Raccogli le uova. Il contadino gira con una torcia: stai fuori dalla luce gialla, o torni all'inizio.
+Race Max around the farm	Gara con Max intorno alla fattoria
+Dig up 4 giant potatoes	Dissotterra 4 patate giganti
+Six sheep in the rain	Sei pecore sotto la pioggia
+Two foxes at night: guard the hens for 40 seconds	Due volpi di notte: proteggi le galline per 40 secondi
+12 eggs before the snow covers them	12 uova prima che la neve le copra
+Tractors in the fog: 5 lanes	Trattori nella nebbia: 5 corsie
+Bring 3 lost lambs home	Riporta a casa 3 agnellini persi
+Collect 8 gloves the skiers lost	Raccogli 8 guanti persi dagli sciatori
+Race Bruno up to the red flag	Gara con Bruno fino alla bandiera rossa in alto
+Bring the warm blanket from the cabin to the hiker	Porta la coperta calda dalla baita all'escursionista
+Snowballs! Cross 4 lanes	Palle di neve! Attraversa 4 corsie
+Catch the snow hare 4 times	Prendi la lepre bianca 4 volte
+Avalanche dog: find 4 backpacks under the snow	Cane da valanga: trova 4 zaini sotto la neve
+The ski slalom: 11 gates	Lo slalom sugli sci: 11 porte
+Hot soup for the rescuers: 3 bowls, past the goats	Zuppa calda per i soccorritori: 3 ciotole, passando le capre
+Take the soup at the cabin (yellow circle) and bring it to the green circle. If a goat bumps you, you spill it. Jump over the goats!	Prendi la zuppa alla baita (cerchio giallo) e portala al cerchio verde. Se una capra ti urta, la rovesci. Salta le capre!
+The snowstorm: find 2 lost puppies	La bufera: trova 2 cuccioli persi
+Night race to the summit with Tyson	Gara notturna verso la cima con Tyson
+Snowballs in the fog: 5 lanes	Palle di neve nella nebbia: 5 corsie
+12 gloves in the storm	12 guanti nella tempesta
+The night slalom against Bruno	Lo slalom notturno contro Bruno
+Catch the snow hare 6 times	Prendi la lepre bianca 6 volte
+The great rescue: 3 puppies in a night storm	Il grande salvataggio: 3 cuccioli in una tempesta notturna
+Night heist: collect 8 toys while two people watch	Colpo notturno: raccogli 8 giochi mentre due persone guardano
+Two cakes for one dog	Due torte per un cane
+Dig 5 holes in the rain, two people watch	Scava 5 buche sotto la pioggia, due persone guardano
+Grandma's Freeze in the snow	Un due tre nonna nella neve
+The Legend's Heist: 4 sausages in the rain	Il colpo della leggenda: 4 salsicce sotto la pioggia
+Night swim: bring the stick past the fisherman's torch	Nuotata notturna: porta il bastone oltre la torcia del pescatore
+Race Bruno through the storm	Gara con Bruno nella tempesta
+Chase 6 ducks at night	Scaccia 6 anatre di notte
+Sit calmly in the snow for 20 seconds	Stai calmo nella neve per 20 secondi
+Night market: 6 licks of ice cream, two kids	Mercato notturno: 6 leccate di gelato, due bambini
+The night car wash: 100% muddy	L'autolavaggio notturno: sporco al 100%
+The night butcher: three sausages	La macelleria notturna: tre salsicce
+The rooftop cat by moonlight: 7 sausages	Il gatto sul tetto al chiaro di luna: 7 salsicce
+The last street: 5 lanes, night and rain	L'ultima strada: 5 corsie, notte e pioggia
+The scarf at midnight: follow the paw prints	La sciarpa a mezzanotte: segui le impronte
+Hide and seek at night: find 6 dogs	Nascondino di notte: trova 6 cani
+4 nut stashes under the snow	4 scorte di noci sotto la neve
+Collect 10 cones in the snow	Raccogli 10 pigne nella neve
+Race Luna, the queen of the forest	Gara con Luna, la regina del bosco
+Night tide: 7 shells between the waves	Marea notturna: 7 conchiglie tra le onde
+Storm swim against Bruno	Nuotata nella tempesta contro Bruno
+Swim to the red flag before Bruno. The current pushes you to the right.	Nuota fino alla bandiera rossa prima di Bruno. La corrente ti spinge a destra.
+4 ice creams in the rain, past the crabs	4 gelati sotto la pioggia, passando i granchi
+The pirate's last treasure: 5 chests in the fog	L'ultimo tesoro del pirata: 5 forzieri nella nebbia
+Two puppies lost on the beach at night	Due cuccioli persi in spiaggia di notte
+A puppy is lost in the foggy forest	Un cucciolo si è perso nel bosco nebbioso
+Two puppies in the rainy city	Due cuccioli nella città piovosa
+The puppy on the mountain, at night	Il cucciolo in montagna, di notte
+First walk: lead the puppy from the bus to the barn	Prima passeggiata: porta il cucciolo dal bus al fienile
+This puppy walks with you for the first time. Lead it to the green circle. It is slower than you: if you run too far ahead, it sits down and waits.	Il cucciolo cammina con te per la prima volta. Portalo al cerchio verde. È più lento di te: se corri troppo avanti, si siede e aspetta.
+Puppy class: lead 3 puppies past the lifeguard tower	Scuola cuccioli: porta 3 cuccioli oltre la torre del bagnino
+Lead all three puppies to the green circle. They are slower than you: if you run too far ahead, they sit down and wait.	Porta tutti e tre i cuccioli al cerchio verde. Sono più lenti di te: se corri troppo avanti, si siedono e aspettano.
+The Legend's Lap	Il giro della leggenda
+You did it all. Everybody came to see you. Run one lap of honour: gates, bars, the tunnel, and at the end stand still on the yellow table.	Ce l'hai fatta. Sono venuti tutti a vederti. Fai un giro d'onore: porte, barre, il tunnel, e alla fine stai fermo sul tavolo giallo.
+Stars {0}/{1}	Stelle {0}/{1}
+🚌 Where do we go?	Dove andiamo?
+Rescue Team	Squadra di soccorso
+With a friend	Con un amico
+. A friend who is level	. Un amico al livello
+can invite you earlier	può invitarti prima
+Up to 5 dogs, online.	Fino a 5 cani, online.
+Done today ✓	Fatto oggi
++40 points, +15 bones today	+40 punti, +15 ossi oggi
+Level 30	Livello 30
+Opens at level 30	Apre al livello 30
+You are a Staffy Family Legend	Sei una leggenda di Staffy Family
+The lap of honour: the golden collar waits	Il giro d'onore: il collare d'oro ti aspetta
+You are offline: a dog from the park helps you	Sei offline: ti aiuta un cane del parco
+Rescued! Mission done!	Salvati! Missione compiuta!
+Time: {2} s	Tempo: {2} s
+picked up {1}	raccolti {1}
+Together you did it! Mission done!	Insieme ce l'avete fatta! Missione compiuta!
+👑 Staffy Family Legend	Leggenda di Staffy Family
+Mission done! <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	Missione compiuta! <b>{0}</b> da piccolo cucciolo è diventato una leggenda. Il <b>collare d'oro</b> è tuo e il tuo nome è nella <b>Hall of Fame</b>.
++{0} bones	+{0} ossi
+Nobody yet. Will you be the first?	Ancora nessuno. Sarai tu il primo?
+Mission stars	Stelle delle missioni
+Golden bones	Ossi d'oro
+Puppies rescued	Cuccioli salvati
+Show titles	Titoli di esposizione
+Missions with a friend	Missioni con un amico
+👑 Hall of Fame	Hall of Fame
+The dogs that reached level 30 and are Staffy Family Legends.	I cani che hanno raggiunto il livello 30 e sono leggende di Staffy Family.
+Splash! Swimming	Splash! Nuoti
+You found the {0}! +20 points	Hai scoperto: {0}! +20 punti
+🏠 You start <b>at home</b> (the house with the red roof and the HOME sign at the south end of the park; the roof opens when you are inside). Feed your dog, take it out to pee, put it to bed, play with the toys.	Inizi <b>a casa</b> (la casa con il tetto rosso e il cartello CASA in fondo al parco; il tetto si apre quando sei dentro). Dai da mangiare al cane, portalo fuori a fare pipì, mettilo a letto, gioca con i giochi.
+🐾 The text at the bottom always says <b>what to do next</b>. A <b>golden trail</b> on the ground leads you there. Sniff makes it brighter.	Il testo in basso dice sempre <b>cosa fare dopo</b>. Una <b>scia d'oro</b> a terra ti porta lì. Annusa la rende più viva.
+🌳 The park is big. Walk into another dog to <b>Sniff, Play or Growl</b>.	Il parco è grande. Avvicinati a un altro cane per <b>annusare, giocare o ringhiare</b>.
+🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.	Nel parco: l'<b>arena sportiva</b> con corsa alla preda, traino e agility (da solo o con persone) e <b>Pioggia di ossi</b>. Allenano il cane per il ring.
+🏆 The <b>Show Ring</b> is the green arch at the far end: alone or with people in a waiting room.	Il <b>ring</b> è l'arco verde in fondo: da solo o con persone nella sala d'attesa.
+🐶 Tap your dog's name at the top for the <b>profile</b>: invites, shop, language.	Tocca il nome del cane in alto per il <b>profilo</b>: inviti, negozio, lingua.
+`;
