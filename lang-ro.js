@@ -300,8 +300,8 @@ Take the bus: walk around the {0}	Ia autobuzul și explorează: {0}
 become {0} first	devino întâi {0}
 You are at the {0}	Ești aici: {0}
 You are on the {0}	Ești aici: {0}
-{0} s · mud {1}%	{0} s · noroi {1}%
-mud {0}%	noroi {0}%
+{0} s · {1}/{2} splashes	{0} s · {1}/{2} stropiri
+{0}/{1} splashes	{0}/{1} stropiri
 {0} s	{0} s
 The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! Și aici sunt ascunse oase de aur. Stația te duce înapoi.
 Go!	Start!
@@ -449,6 +449,11 @@ Stop the game?	Oprești jocul?
 Stop this game first, then you can open something else.	Oprește mai întâi acest joc, apoi poți deschide altceva.
 Keep playing	Joacă mai departe
 Stopped	Oprit
+All muddy! Now run to the car	Ești plin de noroi! Acum fugi la mașină
+Splash! He hosed you clean. Find a puddle again	Pleosc! Te-a spălat cu furtunul. Găsește iar o baltă
+Splash! Mud on the car: {0}/{1}	Pleosc! Noroi pe mașină: {0}/{1}
+2. Run to the car and shake the mud on it	2. Fugi la mașină și scutură noroiul pe ea
+The ice cream is up high now: keep following · {0}/{1}	Înghețata e sus acum: mergi după copil · {0}/{1}
 North Macedonia	Macedonia de Nord
 Türkiye	Turcia
 Bosnia and Herzegovina	Bosnia și Herțegovina
@@ -1028,12 +1033,12 @@ Sit calmly on the jetty for 15 seconds	Stai liniștit pe ponton 15 secunde
 The ice cream thief: lick the ice cream 4 times	Hoțul de înghețată: linge înghețata de 4 ori
 The dog postman: deliver 3 letters to the right doors	Câinele poștaș: du 3 scrisori la ușile potrivite
 Sunday market: find your human in the crowd, 3 times	Piața de duminică: găsește-ți omul în mulțime, de 3 ori
-Car wash day: get 100% muddy without being hosed	Ziua spălatului mașinii: fii 100% murdar fără să te stropească
+Car wash day: splash mud on the clean car 4 times	Ziua spălatului mașinii: stropește mașina curată cu noroi de 4 ori
 The butcher job: steal a sausage and bring it back	Lovitura de la măcelărie: fură un cârnat și adu-l înapoi
 The rooftop cat: grab 5 sausages, keep out of her gaze	Pisica de pe acoperiș: ia 5 cârnați, ferește-te de privirea ei
 Pigeon square: bark to the beat, scare 16 pigeons	Piața porumbeilor: latră în ritm, sperie 16 porumbei
 The ice cream thief 2: two kids, 6 licks	Hoțul de înghețată 2: doi copii, 6 lingeri
-The dog postman 2: 5 letters, a quick look only	Câinele poștaș 2: 5 scrisori, doar o privire rapidă
+The dog postman 2: 5 letters	Câinele poștaș 2: 5 scrisori
 The butcher job 2: two sausages, a sharper butcher	Lovitura de la măcelărie 2: doi cârnați, o măcelăreasă mai atentă
 Hide and seek: find 4 dogs	De-a v-ați ascunselea: găsește 4 câini
 Chase the squirrel 3 times	Fugărește veverița de 3 ori
@@ -1150,10 +1155,10 @@ Win by 2 seconds or more for 3 stars.	Câștigă la 2 secunde sau mai mult pentr
 Time limit: <b>{0} s</b>.	Limită de timp: <b>{0} s</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	sub <b>{0} s</b>, ⭐⭐ sub <b>{1} s</b>.{2}
 Something is buried here. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. When it says DIG, stand still until your dog has dug it up. Sniff shows the way for 2 seconds.	Ceva e îngropat aici. Semnul de sus îți spune cât de aproape ești: Rece, Răcoros, Cald, FIERBINTE. Când scrie SAPĂ, stai nemișcat până câinele dezgroapă. Adulmecă arată drumul 2 secunde.
-The kid holds an ice cream and talks to Mum. Sneak up and stand next to the kid to lick it. When the kid starts to turn (yellow), get BEHIND the kid or behind a bench. If the kid sees you, the kid cries and you start again from zero.	Copilul ține o înghețată și vorbește cu mama. Strecoară-te și stai lângă copil ca să lingi. Când începe să se întoarcă (galben), treci ÎN SPATELE copilului sau după o bancă. Dacă te vede, plânge și o iei de la zero.
-Take the letter and remember the door number: it shows only for a moment. The signs at the gaps in the fences tell you which doors are behind them. Sniff = look at the letter again (+3 s). A wrong door does not count.	Ia scrisoarea și ține minte numărul ușii: se vede doar o clipă. Semnele de la deschizăturile din garduri îți spun ce uși sunt în spate. Adulmecă = vezi din nou scrisoarea (+3 s). O ușă greșită nu se pune.
+The kid walks around the market with an ice cream. Follow close behind and your dog licks it. After a lick the kid holds it up high for a while: keep following, or go to another kid. When the kid stops and turns (yellow), run to the other side, behind a bench or away from the yellow light. If the kid sees you, you lose 2 licks.	Copilul se plimbă prin piață cu o înghețată. Mergi aproape în spatele lui și câinele tău o linge. După o lingere o ține sus o vreme: mergi mai departe după el sau du-te la alt copil. Când se oprește și se întoarce (galben), fugi în partea cealaltă, după o bancă sau afară din lumina galbenă. Dacă te vede, pierzi 2 lingeri.
+Take the letter to the door with the same number. The number is always at the top and above your dog. The signs at the gaps in the fences tell you which doors are behind them. Sniff shows the way. A wrong door does not count.	Du scrisoarea la ușa cu același număr. Numărul se vede mereu sus și deasupra câinelui tău. Semnele de la deschiderile din garduri spun ce uși sunt în spatele lor. Adulmecă arată drumul. O ușă greșită nu se pune.
 Your human is hiding in the market crowd. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. Sniff shows the way for 2 seconds. Touch your human to find them.	Omul tău se ascunde în mulțimea din piață. Semnul de sus îți spune cât de aproape ești: Rece, Răcoros, Cald, FIERBINTE. Adulmecă arată drumul 2 secunde. Atinge-ți omul ca să-l găsești.
-Your human is washing the car. Stand in the brown puddles to get muddy. When he looks around (yellow light), hide behind the car: if he sees you, he hoses you clean (−35%).	Omul tău spală mașina. Stai în bălțile maro ca să te murdărești. Când se uită în jur (lumină galbenă), ascunde-te după mașină: dacă te vede, te stropește (−35%).
+Your human wants a clean car. You do not! 1. Stand in a brown puddle until your dog is all muddy. 2. Run to the car: your dog shakes and the mud flies on it. Then find a new puddle. If he sees you in his yellow light while you are muddy, he hoses you clean. Hide behind the car or run away from the light.	Omul tău vrea o mașină curată. Tu nu! 1. Stai într-o baltă maro până când câinele e plin de noroi. 2. Fugi la mașină: câinele se scutură și noroiul zboară pe ea. Apoi găsește altă baltă. Dacă te vede în lumina lui galbenă cât ești plin de noroi, te spală cu furtunul. Ascunde-te după mașină sau fugi din lumină.
 The butcher chops meat with her back to the street. When she turns around, hide behind bins, boxes or the van: they block her view. Grab a sausage at the counter and bring it back to the green circle.	Măcelăreasa taie carne cu spatele la stradă. Când se întoarce, ascunde-te după pubele, cutii sau dubă: îi blochează privirea. Ia un cârnat de pe tejghea și adu-l în cercul verde.
 A cat on the roof watches the street: her gaze is the yellow light on the ground. Under the awnings (dark shade) she cannot see you. Grab the sausages. If her light touches you outside the shade, you go back to the start.	O pisică de pe acoperiș supraveghează strada: privirea ei e lumina galbenă de pe jos. Sub copertine (umbra închisă) nu te vede. Ia cârnații. Dacă te atinge lumina în afara umbrei, te întorci la start.
 Pigeons everywhere! The dots slide to the circle: tap BARK when a dot is inside the circle. Every good bark scares a pigeon away. A miss breaks your combo.	Porumbei peste tot! Punctele alunecă spre cerc: apasă LATRĂ când un punct e în cerc. Fiecare lătrat bun sperie un porumbel. O greșeală rupe seria.
@@ -1171,7 +1176,7 @@ Combo {0}	Serie {0}
 · 2 pigeons!	2 porumbei!
 Miss! Wait for the circle	Ratat! Așteaptă cercul
 Lick! {0}/{1}	A lins! {0}/{1}
-Waaah! The kid saw you and cried. Start again from zero	Uaaa! Copilul te-a văzut și a plâns. Ia-o de la zero
+Waaah! The kid saw you: 2 licks less	Uaaa! Copilul te-a văzut: 2 lingeri mai puțin
 Delivered to No. {0}! {1}/{2}	Livrat la No. {0}! {1}/{2}
 Wrong door! This is No. {0}	Ușă greșită! Aici e No. {0}
 ✉️ Letter for No. {0}	Scrisoare pentru No. {0}
@@ -1232,11 +1237,11 @@ Lead them to the green circle · {0}/{1}{2}	Du-i în cercul verde · {0}/{1}{2}
 Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Urmează semnul: Rece → Cald → FIERBINTE · salvați {0}/{1}. Adulmecă arată drumul
 Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Urmează semnul: Rece → Cald → FIERBINTE → SAPĂ · dezgropate {0}/{1}. Adulmecă arată drumul
 Stay in the green circle, dodge the sausages · {0}/{1} s	Stai în cercul verde, ferește-te de cârnați · {0}/{1} s
-Stand next to the kid to lick · {0}/{1}	Stai lângă copil ca să lingi · {0}/{1}
+Follow close behind the kid and lick · {0}/{1}	Mergi aproape în spatele copilului și linge · {0}/{1}
 Letter for No. {0}. Read the signs at the fences	Scrisoare pentru No. {0}. Citește semnele de pe garduri
 Which door was it? Sniff = look again (+3 s)	Care ușă era? Adulmecă = vezi din nou (+3 s)
 Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Urmează semnul: Rece → Cald → FIERBINTE · găsit {0}/{1}. Adulmecă arată drumul
-Stand in a puddle · mud {0}%	Stai într-o baltă · noroi {0}%
+1. Get muddy: stand in the brown puddle · {0}%	1. Murdărește-te: stai în balta maro · {0}%
 Bring the sausage to the green circle	Du cârnatul în cercul verde
 Sneak to the counter, hide when she turns	Strecoară-te la tejghea, ascunde-te când se întoarce
 Grab the sausages · {0}/{1}. Shade = safe	Ia cârnații · {0}/{1}. Umbră = siguranță
@@ -1387,7 +1392,7 @@ Race Bruno through the storm	Întrece-te cu Bruno prin furtună
 Chase 6 ducks at night	Gonește 6 rațe noaptea
 Sit calmly in the snow for 20 seconds	Stai liniștit în zăpadă 20 de secunde
 Night market: 6 licks of ice cream, two kids	Piața de noapte: 6 lingeri de înghețată, doi copii
-The night car wash: 100% muddy	Spălătoria de noapte: 100% murdar
+The night car wash: splash the car 5 times	Spălătoria de noapte: stropește mașina de 5 ori
 The night butcher: three sausages	Măcelăria de noapte: trei cârnați
 The rooftop cat by moonlight: 7 sausages	Pisica de pe acoperiș la lumina lunii: 7 cârnați
 The last street: 5 lanes, night and rain	Ultima stradă: 5 benzi, noapte și ploaie
@@ -1448,4 +1453,58 @@ You found the {0}! +20 points	Loc nou descoperit: {0}! +20 puncte
 🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.	În parc: <b>Arena sportivă</b> cu cursă după momeală, tras de greutăți și agility (singur sau cu oameni) și <b>Ploaia de oase</b>. Ele îți antrenează câinele pentru ring.
 🏆 The <b>Show Ring</b> is the green arch at the far end: alone or with people in a waiting room.	<b>Ringul</b> e arcul verde din capăt: singur sau cu oameni din sala de așteptare.
 🐶 Tap your dog's name at the top for the <b>profile</b>: invites, shop, language.	Atinge numele câinelui de sus pentru <b>profil</b>: invitații, magazin, limbă.
+Follow the trail!	Urmează dâra!
+{0} in the park	{0} în parc
+{0} dogs	{0} câini
+1 dogs	1 câine
+UK	Regatul Unit
+1st place	Locul 1
+2nd place	Locul 2
+3rd place	Locul 3
+4th place	Locul 4
+5th place	Locul 5
+6th place	Locul 6
+too slow	prea încet
+too fast	prea repede
+good pace	ritm bun
+too excited	prea agitat
+bored	plictisit
+alert	atent
+Down and back	Dus și întors
+free place	loc liber
+a game	un joc
+the puppy	puiul
+Go on	Continuă
+{0} joined	{0} a intrat
+Show Ring in 5 min, join me!	Ring în 5 minute, veniți cu mine!
+My dog just won a growl-off	Câinele meu tocmai a câștigat la mârâit
+Good morning, park!	Bună dimineața, parcule!
+Where is the golden bone today?	Unde e osul de aur azi?
+Agility is so hard	Agility e așa de greu
+Haha yes!	Haha da!
+See you in the ring	Ne vedem în ring
+So cute!	Ce drăguț!
+What a smile!	Ce zâmbet!
+Wow!	Uau!
+Blocked and reported. Thank you!	Blocat și raportat. Mulțumim!
+Blocked, but the report was not sent.	Blocat, dar raportul nu s-a trimis.
+{0}'s handler	Conducătorul lui {0}
+Getting the park ready… {0}%	Pregătim parcul… {0}%
+2D game	Joc 2D
+{0} points to {1}.	{0} arată spre {1}.
+{0} mission: {1}	{0}, misiune: {1}
+stands four-square	stă drept și ferm
+but {0}	dar {0}
+{0} sent you a message	{0} ți-a trimis un mesaj
+{0} gave you a paw	{0} ți-a dat lăbuța
+{0} sniffs you: hello!	{0} te miroase: salut!
+{0} wants to play!	{0} vrea să se joace!
+{0} growls at you	{0} mârâie la tine
+{0} says: chase me!	{0} zice: fugi după mine!
+Who plays {0} with me?	Cine joacă {0} cu mine?
+{0} in the waiting room	{0} în sala de așteptare
+Strong head, steady on the table, correct bite, but {0}.	Cap puternic, liniștit pe masă, mușcătură corectă, dar {0}.
+{0} came to the park	{0} a venit în parc
+{0} invites you to {1}	{0} te invită la {1}
+Hello park, who wants to play?	Salut, parcule, cine vrea să se joace?
 `;

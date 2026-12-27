@@ -10,14 +10,17 @@ export function load(text){D=new Map();TP=[];for(const l of text.split('\n')){co
 const even=s=>(s.match(/<b>/g)||[]).length==(s.match(/<\/b>/g)||[]).length;
 // strict: a name or a number may not swallow a whole other sentence
 const BIG=/ · | → |[.!?…:] \S/;
-function find(k,loose){if(D.has(k))return D.get(k);for(const t of TP)if(k.includes(t.lit)){const m=t.re.exec(k);if(m&&m.slice(1).every(even)&&(loose||!m.slice(1).some(x=>BIG.test(x)))&&!(t.n<14&&m.slice(1).some(x=>x.length>60)))return t.v.replace(/\{(\d+)\}/g,(a,i)=>{const x=m[t.ids.indexOf(i)+1];return x==null?'':tr(x,1)})}if(!loose&&/[^.][.,]$/.test(k)){const r=find(k.slice(0,-1));if(r!=null)return r+k.slice(-1)}return null}
+// a match is good only when nothing English stays inside it; else look on and keep the best one
+const left=(q,k)=>{const W=k.match(/[A-Za-z]{3,}/g)||[],T=new Set(q.match(/[A-Za-z]{3,}/g)||[]);let n=0;for(const w of W)if(T.has(w))n+=/^[a-z]/.test(w)?3:1;return n};
+function find(k,loose){if(D.has(k))return D.get(k);let best=null,bn=1e9;for(const t of TP)if(k.includes(t.lit)){const m=t.re.exec(k);if(m&&m.slice(1).every(even)&&(loose||!m.slice(1).some(x=>BIG.test(x)))&&!(t.n<14&&m.slice(1).some(x=>x.length>60))){let n=0;const q=t.v.replace(/\{(\d+)\}/g,(a,i)=>{const x=m[t.ids.indexOf(i)+1];if(x==null)return'';const y=tr(x,1);n+=left(y,x);return y});if(!n)return q;if(n<bn){bn=n;best=q}}}if(best!=null&&(loose||bn<3))return best;if(!loose&&/[^.][.,]$/.test(k)){const r=find(k.slice(0,-1));if(r!=null)return r+k.slice(-1)}return null}
 const SPL=[/( · )/,/( → )/,/((?<=[.!?…])\s+)/,/(: )/,/(, )/];
 // a longer text = known pieces one after another: take the longest known piece each time
 function join(p){const o=[];let hit=false;for(let i=0;i<p.length;){let j=p.length-1,r=null;for(;j>i;j-=2){const s=p.slice(i,j+1).join('');if(even(s)&&(r=find(s))!=null)break}if(r==null){j=i;r=tr(p[i],1)}hit=hit||r!==p.slice(i,j+1).join('');o.push(r);if(j+1<p.length)o.push(p[j+1]);i=j+2}return hit?o.join(''):null}
 function cut(s,r){const p=s.split(r),o=[];let c='';for(let i=0;i<p.length;i+=2){c+=p[i];if(even(c)||i+2>p.length){o.push(c);if(i+1<p.length)o.push(p[i+1]);c=''}else c+=p[i+1]||''}return o}
 export function tr(s,cap){if(!D||typeof s!='string'||!/[A-Za-z]/.test(s)||s===NAME)return s;let r=C.get(s);if(r!==undefined)return r;const n=s.replace(/\s+/g,' '),[a,k,b]=strip(n);r=null;if(k&&k!==NAME){r=find(k);
-  if(r==null)for(const x of SPL){const p=cut(k,x);if(p.length<3)continue;r=join(p);if(r!=null)break}
-  if(r==null)r=find(k,1);
+  if(!D.has(k)&&(r==null||left(r,k)>2)){let bn=r==null?1e9:left(r,k);const T=q=>{if(q!=null){const n=left(q,k);if(n<bn){bn=n;r=q}}return bn<1};
+   for(const x of SPL){const p=cut(k,x);if(p.length>2&&T(join(p)))break}
+   if(bn)T(find(k,1))}
   if(r==null&&/^<b>[^<]*<\/b>$/.test(k)){const q=tr(k.slice(3,-4),1);if(q!==k.slice(3,-4))r='<b>'+q+'</b>'}}
  if(r==null&&!cap&&/[A-Za-z]{3}/.test(k)&&!/[\u0400-\u04ff]/.test(k))MISS.add(k);
  r=r==null?s:a+r+b;if(C.size>4000)C.clear();C.set(s,r);return r}

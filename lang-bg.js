@@ -303,8 +303,8 @@ Take the bus: walk around the {0}	Хвани автобуса и разглед�
 become {0} first	първо стани {0}
 You are at the {0}	Ти си тук: {0}
 You are on the {0}	Ти си тук: {0}
-{0} s · mud {1}%	{0} сек · кал {1}%
-mud {0}%	кал {0}%
+{0} s · {1}/{2} splashes	{0} сек · {1}/{2} пръскания
+{0}/{1} splashes	{0}/{1} пръскания
 {0} s	{0} сек
 The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! И тук има скрити златни кокали. Спирката те връща обратно.
 Go!	Старт!
@@ -1049,12 +1049,12 @@ Sit calmly on the jetty for 15 seconds	Стой спокойно на кея 15 
 The ice cream thief: lick the ice cream 4 times	Крадецът на сладолед: близни сладоледа 4 пъти
 The dog postman: deliver 3 letters to the right doors	Кучето пощальон: занеси 3 писма на правилните врати
 Sunday market: find your human in the crowd, 3 times	Неделен пазар: намери своя човек в тълпата 3 пъти
-Car wash day: get 100% muddy without being hosed	Ден за миене на колата: стани 100% кален, без да те измият
+Car wash day: splash mud on the clean car 4 times	Ден за миене на колата: изцапай чистата кола с кал 4 пъти
 The butcher job: steal a sausage and bring it back	Обир при месаря: открадни наденица и я донеси
 The rooftop cat: grab 5 sausages, keep out of her gaze	Котката на покрива: грабни 5 наденици, пази се от погледа ѝ
 Pigeon square: bark to the beat, scare 16 pigeons	Площадът с гълъбите: лай в ритъм и подплаши 16 гълъба
 The ice cream thief 2: two kids, 6 licks	Крадецът на сладолед 2: две деца, 6 близвания
-The dog postman 2: 5 letters, a quick look only	Кучето пощальон 2: 5 писма, само бърз поглед
+The dog postman 2: 5 letters	Кучето пощальон 2: 5 писма
 The butcher job 2: two sausages, a sharper butcher	Обир при месаря 2: две наденици, по-бдителна месарка
 Hide and seek: find 4 dogs	Криеница: намери 4 кучета
 Chase the squirrel 3 times	Гони катерицата 3 пъти
@@ -1171,10 +1171,10 @@ Win by 2 seconds or more for 3 stars.	Победи с 2 или повече се
 Time limit: <b>{0} s</b>.	Време: <b>{0} сек</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	под <b>{0} сек</b>, ⭐⭐ под <b>{1} сек</b>.{2}
 Something is buried here. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. When it says DIG, stand still until your dog has dug it up. Sniff shows the way for 2 seconds.	Тук има нещо заровено. Табелата горе казва колко близо си: Студено, Хладно, Топло, ГОРЕЩО. Когато пише КОПАЙ, стой неподвижно, докато кучето го изрови. Души показва пътя за 2 секунди.
-The kid holds an ice cream and talks to Mum. Sneak up and stand next to the kid to lick it. When the kid starts to turn (yellow), get BEHIND the kid or behind a bench. If the kid sees you, the kid cries and you start again from zero.	Детето държи сладолед и говори с мама. Промъкни се и застани до детето, за да близнеш. Когато започне да се обръща (жълто), мини ЗАД детето или зад пейка. Ако те види, се разплаква и започваш от нула.
-Take the letter and remember the door number: it shows only for a moment. The signs at the gaps in the fences tell you which doors are behind them. Sniff = look at the letter again (+3 s). A wrong door does not count.	Вземи писмото и запомни номера на вратата: показва се само за миг. Табелите до отворите в оградите казват кои врати са зад тях. Души = виж писмото пак (+3 сек). Грешна врата не се брои.
+The kid walks around the market with an ice cream. Follow close behind and your dog licks it. After a lick the kid holds it up high for a while: keep following, or go to another kid. When the kid stops and turns (yellow), run to the other side, behind a bench or away from the yellow light. If the kid sees you, you lose 2 licks.	Детето обикаля пазара със сладолед. Върви плътно зад него и кучето ближе. След близване детето вдига сладоледа високо за малко: продължи след него или иди при друго дете. Когато спре и се обръща (жълто), бягай от другата му страна, зад пейка или извън жълтата светлина. Ако те види, губиш 2 близвания.
+Take the letter to the door with the same number. The number is always at the top and above your dog. The signs at the gaps in the fences tell you which doors are behind them. Sniff shows the way. A wrong door does not count.	Занеси писмото на вратата със същия номер. Номерът се вижда през цялото време горе и над кучето. Табелите до отворите в оградите казват кои врати са зад тях. „Души“ показва пътя. Грешна врата не се брои.
 Your human is hiding in the market crowd. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. Sniff shows the way for 2 seconds. Touch your human to find them.	Твоят човек се крие в тълпата на пазара. Табелата горе казва колко близо си: Студено, Хладно, Топло, ГОРЕЩО. Души показва пътя за 2 секунди. Докосни човека си, за да го намериш.
-Your human is washing the car. Stand in the brown puddles to get muddy. When he looks around (yellow light), hide behind the car: if he sees you, he hoses you clean (−35%).	Твоят човек мие колата. Стой в кафявите локви, за да се изкаляш. Когато се огледа (жълта светлина), скрий се зад колата: ако те види, те измива (−35%).
+Your human wants a clean car. You do not! 1. Stand in a brown puddle until your dog is all muddy. 2. Run to the car: your dog shakes and the mud flies on it. Then find a new puddle. If he sees you in his yellow light while you are muddy, he hoses you clean. Hide behind the car or run away from the light.	Твоят човек иска чиста кола. Ти не искаш! 1. Стой в кафява локва, докато кучето стане цялото в кал. 2. Тичай до колата: кучето се отръсква и калта полита по нея. После намери нова локва. Ако те види в жълтата светлина, докато си в кал, ще те измие с маркуча. Скрий се зад колата или избягай от светлината.
 The butcher chops meat with her back to the street. When she turns around, hide behind bins, boxes or the van: they block her view. Grab a sausage at the counter and bring it back to the green circle.	Месарката кълца месо с гръб към улицата. Когато се обърне, скрий се зад кофи, кашони или буса: те ѝ пречат да те види. Грабни наденица от щанда и я донеси в зеления кръг.
 A cat on the roof watches the street: her gaze is the yellow light on the ground. Under the awnings (dark shade) she cannot see you. Grab the sausages. If her light touches you outside the shade, you go back to the start.	Котка на покрива следи улицата: погледът ѝ е жълтата светлина на земята. Под сенниците (тъмната сянка) не те вижда. Грабни надениците. Ако светлината те докосне извън сянката, се връщаш в началото.
 Pigeons everywhere! The dots slide to the circle: tap BARK when a dot is inside the circle. Every good bark scares a pigeon away. A miss breaks your combo.	Гълъби навсякъде! Точките се плъзгат към кръга: натисни ЛАЙ, когато точка е в кръга. Всеки добър лай подплашва гълъб. Грешка прекъсва серията.
@@ -1192,7 +1192,7 @@ Combo {0}	Серия {0}
 · 2 pigeons!	2 гълъба!
 Miss! Wait for the circle	Мимо! Изчакай кръга
 Lick! {0}/{1}	Близна! {0}/{1}
-Waaah! The kid saw you and cried. Start again from zero	Уааа! Детето те видя и се разплака. Започни от нула
+Waaah! The kid saw you: 2 licks less	Уааа! Детето те видя: 2 близвания по-малко
 Delivered to No. {0}! {1}/{2}	Доставено на No. {0}! {1}/{2}
 Wrong door! This is No. {0}	Грешна врата! Това е No. {0}
 ✉️ Letter for No. {0}	Писмо за No. {0}
@@ -1253,11 +1253,11 @@ Lead them to the green circle · {0}/{1}{2}	Заведи ги в зеления 
 Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Следвай табелата: Студено → Топло → ГОРЕЩО · спасени {0}/{1}. Души показва пътя
 Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Следвай табелата: Студено → Топло → ГОРЕЩО → КОПАЙ · изкопани {0}/{1}. Души показва пътя
 Stay in the green circle, dodge the sausages · {0}/{1} s	Стой в зеления кръг, пази се от надениците · {0}/{1} сек
-Stand next to the kid to lick · {0}/{1}	Застани до детето, за да близнеш · {0}/{1}
+Follow close behind the kid and lick · {0}/{1}	Върви плътно зад детето и ближи · {0}/{1}
 Letter for No. {0}. Read the signs at the fences	Писмо за No. {0}. Чети табелите по оградите
 Which door was it? Sniff = look again (+3 s)	Коя врата беше? Души = виж пак (+3 сек)
 Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Следвай табелата: Студено → Топло → ГОРЕЩО · намерени {0}/{1}. Души показва пътя
-Stand in a puddle · mud {0}%	Стой в локва · кал {0}%
+1. Get muddy: stand in the brown puddle · {0}%	1. Изкаляй се: стой в кафявата локва · {0}%
 Bring the sausage to the green circle	Занеси наденицата в зеления кръг
 Sneak to the counter, hide when she turns	Промъкни се до щанда, крий се, когато се обръща
 Grab the sausages · {0}/{1}. Shade = safe	Грабни надениците · {0}/{1}. Сянка = безопасно
@@ -1408,7 +1408,7 @@ Race Bruno through the storm	Надпревара с Bruno през бурята
 Chase 6 ducks at night	Гони 6 патици през нощта
 Sit calmly in the snow for 20 seconds	Стой спокойно в снега 20 секунди
 Night market: 6 licks of ice cream, two kids	Нощен пазар: 6 близвания сладолед, две деца
-The night car wash: 100% muddy	Нощната автомивка: 100% кален
+The night car wash: splash the car 5 times	Нощната автомивка: изцапай колата 5 пъти
 The night butcher: three sausages	Нощната месарница: три наденици
 The rooftop cat by moonlight: 7 sausages	Котката на покрива на лунна светлина: 7 наденици
 The last street: 5 lanes, night and rain	Последната улица: 5 платна, нощ и дъжд
@@ -1473,4 +1473,63 @@ Stop the game?	Да спра ли играта?
 Stop this game first, then you can open something else.	Първо спри тази игра и после отвори друго.
 Keep playing	Продължи играта
 Stopped	Спряно
+All muddy! Now run to the car	Целият си в кал! Сега тичай до колата
+Splash! He hosed you clean. Find a puddle again	Пляс! Изми те с маркуча. Намери пак локва
+Splash! Mud on the car: {0}/{1}	Пляс! Кал по колата: {0}/{1}
+2. Run to the car and shake the mud on it	2. Тичай до колата и я изпръскай с кал
+The ice cream is up high now: keep following · {0}/{1}	Сладоледът е вдигнат високо: върви след детето · {0}/{1}
+Follow the trail!	Следвай следата!
+{0} in the park	{0} в парка
+{0} dogs	{0} кучета
+1 dogs	1 куче
+UK	Великобритания
+1st place	1-во място
+2nd place	2-ро място
+3rd place	3-то място
+4th place	4-то място
+5th place	5-о място
+6th place	6-о място
+too slow	много бавно
+too fast	много бързо
+good pace	добро темпо
+too excited	превъзбудено
+bored	отегчено
+alert	нащрек
+Down and back	Напред и обратно
+free place	свободно място
+a game	игра
+the puppy	кутрето
+Go on	Продължи
+{0} joined	{0} се включи
+Show Ring in 5 min, join me!	Ринг след 5 мин, елате с мен!
+My dog just won a growl-off	Кучето ми току-що спечели ръмженето
+Good morning, park!	Добро утро, парк!
+Where is the golden bone today?	Къде е златният кокал днес?
+Agility is so hard	Аджилити е толкова трудно
+Haha yes!	Хаха, да!
+See you in the ring	Ще се видим на ринга
+So cute!	Колко е сладко!
+What a smile!	Каква усмивка!
+Wow!	Уау!
+Blocked and reported. Thank you!	Блокиран и докладван. Благодарим!
+Blocked, but the report was not sent.	Блокиран, но докладът не се изпрати.
+{0}'s handler	Водачът на {0}
+Getting the park ready… {0}%	Паркът се приготвя… {0}%
+2D game	2D игра
+{0} points to {1}.	{0} посочва {1}.
+{0} mission: {1}	{0}, мисия: {1}
+stands four-square	стои стабилно и изправено
+but {0}	но {0}
+{0} sent you a message	{0} ти изпрати съобщение
+{0} gave you a paw	{0} ти даде лапа
+{0} sniffs you: hello!	{0} те подуши: здравей!
+{0} wants to play!	{0} иска да играе!
+{0} growls at you	{0} ти ръмжи
+{0} says: chase me!	{0} казва: гони ме!
+Who plays {0} with me?	Кой ще играе {0} с мен?
+{0} in the waiting room	{0} в чакалнята
+Strong head, steady on the table, correct bite, but {0}.	Силна глава, спокойно на масата, правилна захапка, но {0}.
+{0} came to the park	{0} дойде в парка
+{0} invites you to {1}	{0} те кани на {1}
+Hello park, who wants to play?	Здравей, парк, кой иска да играе?
 `;

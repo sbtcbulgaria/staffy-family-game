@@ -300,8 +300,8 @@ Take the bus: walk around the {0}	Prendi il bus ed esplora: {0}
 become {0} first	prima diventa {0}
 You are at the {0}	Sei qui: {0}
 You are on the {0}	Sei qui: {0}
-{0} s · mud {1}%	{0} s · fango {1}%
-mud {0}%	fango {0}%
+{0} s · {1}/{2} splashes	{0} s · {1}/{2} schizzi
+{0}/{1} splashes	{0}/{1} schizzi
 {0} s	{0} s
 The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
 Go!	Via!
@@ -449,6 +449,11 @@ Stop the game?	Fermare il gioco?
 Stop this game first, then you can open something else.	Prima ferma questo gioco, poi puoi aprire altro.
 Keep playing	Continua a giocare
 Stopped	Fermato
+All muddy! Now run to the car	Tutto infangato! Ora corri all'auto
+Splash! He hosed you clean. Find a puddle again	Splash! Ti ha lavato con la canna. Trova di nuovo una pozzanghera
+Splash! Mud on the car: {0}/{1}	Splash! Fango sull'auto: {0}/{1}
+2. Run to the car and shake the mud on it	2. Corri all'auto e scrollale addosso il fango
+The ice cream is up high now: keep following · {0}/{1}	Ora il gelato è in alto: continua a seguirlo · {0}/{1}
 North Macedonia	Macedonia del Nord
 Türkiye	Turchia
 Bosnia and Herzegovina	Bosnia ed Erzegovina
@@ -1028,12 +1033,12 @@ Sit calmly on the jetty for 15 seconds	Stai calmo sul molo per 15 secondi
 The ice cream thief: lick the ice cream 4 times	Il ladro di gelato: lecca il gelato 4 volte
 The dog postman: deliver 3 letters to the right doors	Il cane postino: consegna 3 lettere alle porte giuste
 Sunday market: find your human in the crowd, 3 times	Mercato della domenica: trova il tuo umano nella folla, 3 volte
-Car wash day: get 100% muddy without being hosed	Giorno di autolavaggio: sporcati al 100% senza farti lavare
+Car wash day: splash mud on the clean car 4 times	Giorno di autolavaggio: schizza di fango l'auto pulita 4 volte
 The butcher job: steal a sausage and bring it back	Il colpo dal macellaio: ruba una salsiccia e riportala
 The rooftop cat: grab 5 sausages, keep out of her gaze	Il gatto sul tetto: prendi 5 salsicce, evita il suo sguardo
 Pigeon square: bark to the beat, scare 16 pigeons	Piazza dei piccioni: abbaia a ritmo, spaventa 16 piccioni
 The ice cream thief 2: two kids, 6 licks	Il ladro di gelato 2: due bambini, 6 leccate
-The dog postman 2: 5 letters, a quick look only	Il cane postino 2: 5 lettere, solo un'occhiata veloce
+The dog postman 2: 5 letters	Il cane postino 2: 5 lettere
 The butcher job 2: two sausages, a sharper butcher	Il colpo dal macellaio 2: due salsicce, una macellaia più attenta
 Hide and seek: find 4 dogs	Nascondino: trova 4 cani
 Chase the squirrel 3 times	Insegui lo scoiattolo 3 volte
@@ -1150,10 +1155,10 @@ Win by 2 seconds or more for 3 stars.	Vinci con almeno 2 secondi di vantaggio pe
 Time limit: <b>{0} s</b>.	Tempo limite: <b>{0} s</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	sotto <b>{0} s</b>, ⭐⭐ sotto <b>{1} s</b>.{2}
 Something is buried here. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. When it says DIG, stand still until your dog has dug it up. Sniff shows the way for 2 seconds.	Qui c'è qualcosa di sepolto. Il cartello in alto dice quanto sei vicino: Freddo, Fresco, Tiepido, CALDISSIMO. Quando dice SCAVA, stai fermo finché il cane lo dissotterra. Annusa mostra la strada per 2 secondi.
-The kid holds an ice cream and talks to Mum. Sneak up and stand next to the kid to lick it. When the kid starts to turn (yellow), get BEHIND the kid or behind a bench. If the kid sees you, the kid cries and you start again from zero.	Il bambino ha un gelato e parla con la mamma. Avvicinati di nascosto e stai accanto a lui per leccare. Quando inizia a girarsi (giallo), vai DIETRO al bambino o dietro una panchina. Se ti vede, piange e ricominci da zero.
-Take the letter and remember the door number: it shows only for a moment. The signs at the gaps in the fences tell you which doors are behind them. Sniff = look at the letter again (+3 s). A wrong door does not count.	Prendi la lettera e ricorda il numero della porta: si vede solo un attimo. I cartelli ai varchi delle staccionate dicono quali porte ci sono dietro. Annusa = rivedi la lettera (+3 s). Una porta sbagliata non conta.
+The kid walks around the market with an ice cream. Follow close behind and your dog licks it. After a lick the kid holds it up high for a while: keep following, or go to another kid. When the kid stops and turns (yellow), run to the other side, behind a bench or away from the yellow light. If the kid sees you, you lose 2 licks.	Il bambino gira per il mercato con un gelato. Seguilo da vicino e il tuo cane lo lecca. Dopo una leccata lo tiene in alto per un po': continua a seguirlo o vai da un altro bambino. Quando si ferma e si gira (giallo), corri dall'altra parte, dietro una panchina o fuori dalla luce gialla. Se ti vede, perdi 2 leccate.
+Take the letter to the door with the same number. The number is always at the top and above your dog. The signs at the gaps in the fences tell you which doors are behind them. Sniff shows the way. A wrong door does not count.	Porta la lettera alla porta con lo stesso numero. Il numero si vede sempre in alto e sopra il tuo cane. I cartelli ai varchi delle recinzioni dicono quali porte ci sono dietro. Annusa mostra la strada. Una porta sbagliata non conta.
 Your human is hiding in the market crowd. The sign at the top tells you how close you are: Cold, Cool, Warm, HOT. Sniff shows the way for 2 seconds. Touch your human to find them.	Il tuo umano si nasconde tra la folla del mercato. Il cartello in alto dice quanto sei vicino: Freddo, Fresco, Tiepido, CALDISSIMO. Annusa mostra la strada per 2 secondi. Tocca il tuo umano per trovarlo.
-Your human is washing the car. Stand in the brown puddles to get muddy. When he looks around (yellow light), hide behind the car: if he sees you, he hoses you clean (−35%).	Il tuo umano lava l'auto. Stai nelle pozzanghere marroni per sporcarti. Quando si guarda intorno (luce gialla), nasconditi dietro l'auto: se ti vede, ti lava con la canna (−35%).
+Your human wants a clean car. You do not! 1. Stand in a brown puddle until your dog is all muddy. 2. Run to the car: your dog shakes and the mud flies on it. Then find a new puddle. If he sees you in his yellow light while you are muddy, he hoses you clean. Hide behind the car or run away from the light.	Il tuo umano vuole l'auto pulita. Tu no! 1. Stai in una pozzanghera marrone finché il cane è tutto infangato. 2. Corri all'auto: il cane si scrolla e il fango ci vola sopra. Poi trova un'altra pozzanghera. Se ti vede nella sua luce gialla mentre sei infangato, ti lava con la canna. Nasconditi dietro l'auto o scappa dalla luce.
 The butcher chops meat with her back to the street. When she turns around, hide behind bins, boxes or the van: they block her view. Grab a sausage at the counter and bring it back to the green circle.	La macellaia taglia la carne di spalle alla strada. Quando si gira, nasconditi dietro bidoni, scatole o furgone: le coprono la vista. Prendi una salsiccia al banco e riportala al cerchio verde.
 A cat on the roof watches the street: her gaze is the yellow light on the ground. Under the awnings (dark shade) she cannot see you. Grab the sausages. If her light touches you outside the shade, you go back to the start.	Un gatto sul tetto sorveglia la strada: il suo sguardo è la luce gialla a terra. Sotto le tende (ombra scura) non ti vede. Prendi le salsicce. Se la luce ti tocca fuori dall'ombra, torni all'inizio.
 Pigeons everywhere! The dots slide to the circle: tap BARK when a dot is inside the circle. Every good bark scares a pigeon away. A miss breaks your combo.	Piccioni ovunque! I punti scivolano verso il cerchio: tocca ABBAIA quando un punto è nel cerchio. Ogni abbaio giusto spaventa un piccione. Un errore interrompe la serie.
@@ -1171,7 +1176,7 @@ Combo {0}	Serie {0}
 · 2 pigeons!	2 piccioni!
 Miss! Wait for the circle	Mancato! Aspetta il cerchio
 Lick! {0}/{1}	Leccata! {0}/{1}
-Waaah! The kid saw you and cried. Start again from zero	Uaaa! Il bambino ti ha visto e ha pianto. Ricomincia da zero
+Waaah! The kid saw you: 2 licks less	Uaaa! Il bambino ti ha visto: 2 leccate in meno
 Delivered to No. {0}! {1}/{2}	Consegnata al No. {0}! {1}/{2}
 Wrong door! This is No. {0}	Porta sbagliata! Questo è il No. {0}
 ✉️ Letter for No. {0}	Lettera per il No. {0}
@@ -1232,11 +1237,11 @@ Lead them to the green circle · {0}/{1}{2}	Portali al cerchio verde · {0}/{1}{
 Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO · salvi {0}/{1}. Annusa mostra la strada
 Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO → SCAVA · scavati {0}/{1}. Annusa mostra la strada
 Stay in the green circle, dodge the sausages · {0}/{1} s	Resta nel cerchio verde, evita le salsicce · {0}/{1} s
-Stand next to the kid to lick · {0}/{1}	Stai accanto al bambino per leccare · {0}/{1}
+Follow close behind the kid and lick · {0}/{1}	Segui il bambino da vicino e lecca · {0}/{1}
 Letter for No. {0}. Read the signs at the fences	Lettera per il No. {0}. Leggi i cartelli sulle staccionate
 Which door was it? Sniff = look again (+3 s)	Quale porta era? Annusa = guarda di nuovo (+3 s)
 Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO · trovati {0}/{1}. Annusa mostra la strada
-Stand in a puddle · mud {0}%	Stai in una pozzanghera · fango {0}%
+1. Get muddy: stand in the brown puddle · {0}%	1. Infangati: stai nella pozzanghera marrone · {0}%
 Bring the sausage to the green circle	Porta la salsiccia al cerchio verde
 Sneak to the counter, hide when she turns	Avvicinati al banco, nasconditi quando si gira
 Grab the sausages · {0}/{1}. Shade = safe	Prendi le salsicce · {0}/{1}. Ombra = al sicuro
@@ -1387,7 +1392,7 @@ Race Bruno through the storm	Gara con Bruno nella tempesta
 Chase 6 ducks at night	Scaccia 6 anatre di notte
 Sit calmly in the snow for 20 seconds	Stai calmo nella neve per 20 secondi
 Night market: 6 licks of ice cream, two kids	Mercato notturno: 6 leccate di gelato, due bambini
-The night car wash: 100% muddy	L'autolavaggio notturno: sporco al 100%
+The night car wash: splash the car 5 times	L'autolavaggio notturno: schizza l'auto 5 volte
 The night butcher: three sausages	La macelleria notturna: tre salsicce
 The rooftop cat by moonlight: 7 sausages	Il gatto sul tetto al chiaro di luna: 7 salsicce
 The last street: 5 lanes, night and rain	L'ultima strada: 5 corsie, notte e pioggia
@@ -1448,4 +1453,58 @@ You found the {0}! +20 points	Hai scoperto: {0}! +20 punti
 🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.	Nel parco: l'<b>arena sportiva</b> con corsa alla preda, traino e agility (da solo o con persone) e <b>Pioggia di ossi</b>. Allenano il cane per il ring.
 🏆 The <b>Show Ring</b> is the green arch at the far end: alone or with people in a waiting room.	Il <b>ring</b> è l'arco verde in fondo: da solo o con persone nella sala d'attesa.
 🐶 Tap your dog's name at the top for the <b>profile</b>: invites, shop, language.	Tocca il nome del cane in alto per il <b>profilo</b>: inviti, negozio, lingua.
+Follow the trail!	Segui la traccia!
+{0} in the park	{0} nel parco
+{0} dogs	{0} cani
+1 dogs	1 cane
+UK	Regno Unito
+1st place	1º posto
+2nd place	2º posto
+3rd place	3º posto
+4th place	4º posto
+5th place	5º posto
+6th place	6º posto
+too slow	troppo lento
+too fast	troppo veloce
+good pace	buon passo
+too excited	troppo eccitato
+bored	annoiato
+alert	attento
+Down and back	Avanti e indietro
+free place	posto libero
+a game	un gioco
+the puppy	il cucciolo
+Go on	Avanti
+{0} joined	{0} si è unito
+Show Ring in 5 min, join me!	Ring tra 5 minuti, venite con me!
+My dog just won a growl-off	Il mio cane ha appena vinto la sfida di ringhi
+Good morning, park!	Buongiorno, parco!
+Where is the golden bone today?	Dov'è l'osso d'oro oggi?
+Agility is so hard	L'agility è così difficile
+Haha yes!	Haha sì!
+See you in the ring	Ci vediamo nel ring
+So cute!	Che carino!
+What a smile!	Che sorriso!
+Wow!	Wow!
+Blocked and reported. Thank you!	Bloccato e segnalato. Grazie!
+Blocked, but the report was not sent.	Bloccato, ma la segnalazione non è partita.
+{0}'s handler	Il conduttore di {0}
+Getting the park ready… {0}%	Preparo il parco… {0}%
+2D game	Gioco 2D
+{0} points to {1}.	{0} indica {1}.
+{0} mission: {1}	{0}, missione: {1}
+stands four-square	sta ben piantato
+but {0}	ma {0}
+{0} sent you a message	{0} ti ha mandato un messaggio
+{0} gave you a paw	{0} ti ha dato la zampa
+{0} sniffs you: hello!	{0} ti annusa: ciao!
+{0} wants to play!	{0} vuole giocare!
+{0} growls at you	{0} ti ringhia
+{0} says: chase me!	{0} dice: rincorrimi!
+Who plays {0} with me?	Chi gioca a {0} con me?
+{0} in the waiting room	{0} nella sala d'attesa
+Strong head, steady on the table, correct bite, but {0}.	Testa forte, tranquillo sul tavolo, morso corretto, ma {0}.
+{0} came to the park	{0} è arrivato al parco
+{0} invites you to {1}	{0} ti invita a {1}
+Hello park, who wants to play?	Ciao parco, chi vuole giocare?
 `;
