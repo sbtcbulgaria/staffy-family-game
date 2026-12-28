@@ -1562,6 +1562,15 @@ First add the game to your Home Screen (Share → Add to Home Screen) and open i
 Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Телефонът ти не позволява известия за тази игра. Включи ги от настройките на телефона
 Shall we call you?	Да те викаме ли?
 When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Когато в парка има хора, телефонът може да ти казва, за да дойдеш и да играете заедно. Най-много веднъж на 4 часа и никога нощем. Можеш да го спреш по всяко време: Меню → Още → Известия.
+Flying Island	Летящият остров
+Lost Temple	Изгубеният храм
+Fly through the golden rings, faster and faster	Летиш през златните пръстени, все по-бързо
+Run while the temple falls down behind you	Бягаш, докато храмът се руши зад теб
+Fly up	Излети
+👑 For Champions	👑 За шампиони
+Only for Champions	Само за шампиони
+Only for Champions. Win Best in Show at the World Show, and it opens for you.	Само за шампиони. Спечели Best in Show на Световното изложение и ще се отвори за теб.
+Loading…	Зарежда…
 Yes, call me	Да, викайте ме
 No, thank you	Не, благодаря
 Judge: Mr. Ivanov	Съдия: Г-н Иванов

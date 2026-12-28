@@ -1537,6 +1537,15 @@ First add the game to your Home Screen (Share → Add to Home Screen) and open i
 Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Telefonul tău nu permite notificări pentru acest joc. Activează-le din setările telefonului
 Shall we call you?	Să te chemăm?
 When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Când sunt oameni în parc, telefonul te poate anunța, ca să vii și să vă jucați împreună. Cel mult o dată la 4 ore, niciodată noaptea. Poți opri oricând: Meniu → Mai mult → Notificări.
+Flying Island	Insula zburătoare
+Lost Temple	Templul pierdut
+Fly through the golden rings, faster and faster	Zbori prin inelele de aur, tot mai repede
+Run while the temple falls down behind you	Fugi în timp ce templul se prăbușește în urma ta
+Fly up	Zboară
+👑 For Champions	👑 Pentru campioni
+Only for Champions	Doar pentru campioni
+Only for Champions. Win Best in Show at the World Show, and it opens for you.	Doar pentru campioni. Câștigă Best in Show la World Show și se va deschide pentru tine.
+Loading…	Se încarcă…
 Yes, call me	Da, chemați-mă
 No, thank you	Nu, mulțumesc
 Judge: Mr. Ivanov	Arbitru: Dl Ivanov

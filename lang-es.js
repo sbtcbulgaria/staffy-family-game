@@ -1536,6 +1536,15 @@ First add the game to your Home Screen (Share → Add to Home Screen) and open i
 Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Tu teléfono no permite notificaciones para este juego. Actívalas en los ajustes del teléfono
 Shall we call you?	¿Te avisamos?
 When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Cuando hay gente en el parque, el teléfono puede avisarte para que vengas y juguéis juntos. Como mucho una vez cada 4 horas, nunca de noche. Puedes pararlo cuando quieras: Menú → Más → Notificaciones.
+Flying Island	La isla voladora
+Lost Temple	El templo perdido
+Fly through the golden rings, faster and faster	Vuela por los anillos de oro, cada vez más rápido
+Run while the temple falls down behind you	Corre mientras el templo se derrumba detrás de ti
+Fly up	Sube volando
+👑 For Champions	👑 Para campeones
+Only for Champions	Solo para campeones
+Only for Champions. Win Best in Show at the World Show, and it opens for you.	Solo para campeones. Gana el Best in Show en el World Show y se abrirá para ti.
+Loading…	Cargando…
 Yes, call me	Sí, avisadme
 No, thank you	No, gracias
 Judge: Mr. Ivanov	Juez: Sr. Ivanov
