@@ -32,6 +32,7 @@ button{font-family:inherit}
 .iv{pointer-events:auto;background:#fff;border:3px solid #1f9d55;border-radius:18px;padding:11px 12px;box-shadow:0 10px 30px rgba(20,40,25,.35);animation:iv .3s}@keyframes iv{from{transform:translateY(-30px);opacity:0}}.iv b{display:block;font-size:16px;line-height:1.3}.iv p{font-size:13px;line-height:1.35;color:#4b5b50;margin:3px 0 0}.iv div{display:flex;gap:8px;margin-top:9px}.iv button{flex:1;min-height:48px;border:0;border-radius:13px;font-weight:700;font-size:16px;background:#1f9d55;color:#fff}.iv button.no{background:#fbe3df;color:#b23322}
 #emb{position:absolute;inset:0;z-index:45;display:none;background:#fff}#emb.on{display:block}#embf{width:100%;height:100%;border:0;display:block}
 #mini{position:absolute;right:10px;top:74px;width:112px;height:112px;border-radius:50%;box-shadow:0 4px 16px rgba(0,0,0,.22);border:3px solid #fff;z-index:2;background:#cfeabf;cursor:pointer}
+#pkb{position:absolute;right:10px;top:194px;min-width:112px;min-height:44px;z-index:2;display:none;border:0;border-radius:14px;padding:8px 10px;background:#1f9d55;color:#fff;font:inherit;font-size:14px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.22)}#pkb.on{display:block}.play #pkb,.mis #pkb,.mk-on #pkb{display:none}
 .play #mini{display:none}
 .li.off{opacity:.5}
 .mg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 4px}.mg button{border:1px solid #d6e2da;background:#f6fbf7;border-radius:18px;padding:16px 8px;color:#1b2a20}.mg i{display:block;font-style:normal;font-size:34px;line-height:1.1}.mg b{display:block;font-size:17px;margin-top:4px}.mg small{color:#5d6d62;font-size:12px}
@@ -71,7 +72,7 @@ button{font-family:inherit}
 #tapme{position:absolute;right:8px;bottom:100%;margin-bottom:8px;background:#1b2a20;color:#fff;font:700 13px Rubik,sans-serif;border-radius:12px;padding:7px 10px;white-space:nowrap;display:none}#tapme:after{content:'';position:absolute;right:30px;top:100%;border:7px solid transparent;border-top-color:#1b2a20}
 #act.pulse{animation:pulse 1.2s infinite}@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 0 8px rgba(31,157,85,.25)}}
 #fx{position:absolute;left:0;right:0;top:90px;z-index:3;text-align:center;pointer-events:none}
-#app:not(.mis):not(.play) #fx{top:196px}
+#app:not(.mis):not(.play) #fx{top:196px}#app.away:not(.mis):not(.play) #fx{top:248px}
 #fx span{line-height:1.35;display:inline-block;background:#1b2a20;color:#fff;font-weight:700;font-size:14px;border-radius:12px;padding:8px 14px;opacity:0;transition:opacity .25s;max-width:86%}
 #fx span.on{opacity:1}
 #glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 70% at 12% 0%,rgba(255,226,150,.34),rgba(255,226,150,0) 60%),radial-gradient(130% 95% at 50% 48%,rgba(0,0,0,0) 62%,rgba(16,44,34,.2) 100%)}
@@ -128,7 +129,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='28.12-3',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='28.12-4',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
@@ -157,7 +158,7 @@ show(.02);addEventListener('error',function(e){if(e.message&&!done)LOAD.fail(e.m
  <div id="fx"><span id="fxs"></span></div>
  <div id="needs"><div class="card" data-n="food">🍖<small>Food</small><i><b></b></i></div><div class="card" data-n="water">💧<small>Water</small><i><b></b></i></div><div class="card" data-n="pee">🌳<small>Pee</small><i><b></b></i></div><div class="card" data-n="sleep">💤<small>Sleep</small><i><b></b></i></div><div class="card" data-n="fun">🎾<small>Fun</small><i><b></b></i></div></div>
  <div id="garrow">➤</div><div id="stick" aria-label="Joystick"><i></i></div>
- <canvas id="mini" width="240" height="240" title="Map"></canvas><div id="acts"><button id="cam" title="Take a photo of your dog" aria-label="Take a photo of your dog">📷</button><button id="jump">Jump</button><button id="act">Sniff</button><div id="tapme"></div></div>
+ <canvas id="mini" width="240" height="240" title="Map"></canvas><button id="pkb">🌳 To the park</button><div id="acts"><button id="cam" title="Take a photo of your dog" aria-label="Take a photo of your dog">📷</button><button id="jump">Jump</button><button id="act">Sniff</button><div id="tapme"></div></div>
  <div id="mhud" class="card"><div class="t"><b id="mh1"></b><small id="mh2"></small></div><button id="mhq">Stop</button></div>
  <button id="gx">Stop</button>
  <div id="goal" class="card"><div style="font-size:22px">🐾</div><div class="gt"><b id="gt">…</b><small id="gs">Tap Sniff to see the golden trail</small></div></div>
@@ -479,8 +480,13 @@ const SPOTS={};
  mesh(new THREE.CylinderGeometry(.08,.1,.2,12),M('#f5b301',{flatShading:false}),6.85,.65,-23.4);put('Red_Poppies',6.85,-23.4,{y:.72,s:.65});
 }
 const inHouse=(x,z)=>x>H.x0&&x<H.x1&&z>H.z0&&z<H.z1;
-const roof=new THREE.Group();scene.add(roof);{const rm=M('#c0583a');for(const s of[-1,1]){const r=box(16.8,.3,6.2,rm,0,0,0,roof);r.position.set(0,3.1,-19+s*2.55);r.rotation.x=s*.62}box(16.4,1.9,.2,'#f6efe4',0,1.95,-14.05,roof);box(16.4,1.9,.2,'#f6efe4',0,1.95,-23.95,roof);
- const dr=box(1.8,2.2,.12,'#8a5a2e',0,1.1,-13.9,roof);dr.material.color.set('#8a5a2e');for(const x of[-4.5,4.5])box(1.6,1.1,.1,'#bfe0f2',x,1.7,-13.9,roof)}
+// closed from all sides when you are outside, hidden when you go in. Windows and door stand in front of the wall (the same depth would flicker)
+const roof=new THREE.Group();scene.add(roof);{const rm=M('#c0583a'),wc='#f6efe4',A=.4;for(const s of[-1,1]){const r=box(17,.3,5.9,rm,0,3.85,-19+s*2.7,roof);r.rotation.x=s*A}box(17.1,.22,.5,rm,0,5.05,-19,roof);
+ box(16.3,1.36,.3,wc,0,1.98,-14,roof);box(16.3,2.06,.3,wc,0,1.63,-24,roof);for(const x of[-1.15,1.15])box(.5,1.3,.28,wc,x,.65,-14,roof);
+ for(const s of[-1,1]){const m=box(.3,1,9.7,wc,s*8,0,-19,roof),g=m.geometry=new THREE.BoxGeometry(.3,1,9.7,1,1,2),p=g.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,p.getY(i)<0?1.3:4.82-Math.abs(p.getZ(i))*.4228);g.computeVertexNormals();g.computeBoundingSphere()}
+ box(1.8,2.2,.2,'#8a5a2e',0,1.1,-13.86,roof);mesh(new THREE.SphereGeometry(.07,10,8),M('#e9c46a',{flatShading:false,roughness:.35}),.65,1.05,-13.72,roof);
+ const wm=new THREE.MeshStandardMaterial({roughness:.35,map:cvTex(128,128,g=>{g.fillStyle='#fbf8f1';g.fillRect(0,0,128,128);const k=g.createLinearGradient(0,0,128,128);k.addColorStop(0,'#d5ecf7');k.addColorStop(.5,'#8fbdd6');k.addColorStop(1,'#6f9fbb');g.fillStyle=k;g.fillRect(11,11,106,106);g.fillStyle='rgba(255,255,255,.35)';g.beginPath();g.moveTo(20,70);g.lineTo(62,14);g.lineTo(82,14);g.lineTo(20,96);g.fill();g.fillStyle='#fbf8f1';g.fillRect(60,8,8,112);g.fillRect(8,58,112,8)})});
+ const win=(x,z,r)=>{const m=box(1.7,1.25,.2,wm,x,1.85,z,roof);m.rotation.y=r};for(const x of[-4.6,4.6]){win(x,-13.84,0);win(x,-24.16,Math.PI)}for(const s of[-1,1])for(const z of[-21.2,-16.8])win(s*8.24,z,s*Math.PI/2)}
 
 // SHOW RING: arena at (0,30) radius 7, entrance south
 const RC={x:0,z:30,r:7};let ringGate;
@@ -647,8 +653,8 @@ function nearTree(p,unmarked){let b=null,bd=1e9;const D=daily();trees.forEach((t
 let goHome=false;
 function goal(){const N=ST.need,p=me.root.position,D=daily();
  if(MS&&MS.go)return misGoal();
- if(Math.abs(p.x)>60&&zoneAt(p.x)!='city'){const z=zoneAt(p.x);return{t:'You are '+PN[z],s:'Tap Bus at the bus stop: missions, or the ride back to the park',x:BUS[z].x,z:BUS[z].z-.6}}
- if(p.x>60)return{t:'You are in the City',s:'Tap Bus at the bus stop: missions, or the ride back to the park',x:CITYBUS.x,z:CITYBUS.z-.6};
+ if(Math.abs(p.x)>60&&zoneAt(p.x)!='city'){const z=zoneAt(p.x);return{t:'You are '+PN[z],s:'Tap Bus at the bus stop for missions. The green button takes you to the park',x:BUS[z].x,z:BUS[z].z-.6}}
+ if(p.x>60)return{t:'You are in the City',s:'Tap Bus at the bus stop for missions. The green button takes you to the park',x:CITYBUS.x,z:CITYBUS.z-.6};
  if(goHome){if(inHouse(p.x,p.z))goHome=false;else return{t:'Go home',s:'Your house is at the south end of the park, under the HOME sign',x:0,z:-16.5}}
  if(N.pee<30){const t=nearTree(p);return{t:`${NAME} needs to pee!`,s:'Take your dog outside to a tree',x:t.x,z:t.z+0.9}}
  if(N.water<30)return{t:`${NAME} is thirsty`,s:'Go to the blue water bowl in the kitchen',x:SPOTS.bowl.x-1.1,z:SPOTS.bowl.z+.8};
@@ -786,7 +792,7 @@ function gate(then){if(!PLAYING.includes(mode))return false;
  $('#gs-y').onclick=()=>{stopGame();then()};return true}
 // a second finger makes no click on phones: the buttons that must always work listen for it too
 const tap2=(el,fn)=>{el.addEventListener('click',fn);el.addEventListener('pointerdown',e=>{if(!e.isPrimary)fn(e)})};
-$('#sheet').addEventListener('click',e=>{if((e.target.id=='sheet'&&!sheetModal)||e.target.closest('[data-x]'))closeSheet()});
+$('#sheet').addEventListener('click',e=>{if(e.target.closest('[data-park]')){toPark();return}if((e.target.id=='sheet'&&!sheetModal)||e.target.closest('[data-x]'))closeSheet()});
 /* ================= BARKLINE CHAT ================= */
 const CHATLINES=['Anyone at the Sports Arena?','Who wants a lure race?','Show Ring in 5 min, join me! :win:','My dog just won a growl-off :grr:','Good morning, park! :happy:','Where is the golden bone today? :bone:','Agility is so hard :lol:',':sleep:','Anyone up for weight pull?',':love:'];
 const REPLIES=['Haha yes! :lol:','I\'m in!','Meet you at the arena',':happy:','Good dog! :love:','See you in the ring :win:','On my way',':wow:'];
@@ -1608,7 +1614,7 @@ function drawMap(g,W,H,o){// o:{cx,cz,sc,fx,fz,labels}: centre, pixels per metre
 const miniC=$('#mini'),miniG=miniC.getContext('2d');let miniT=0;
 function drawMini(){const f=new THREE.Vector3();cam.getWorldDirection(f);const l=Math.hypot(f.x,f.z)||1;const p=me.root.position;
  miniG.save();miniG.clearRect(0,0,240,240);miniG.beginPath();miniG.arc(120,120,120,0,7);miniG.clip();drawMap(miniG,240,240,{cx:p.x,cz:p.z,sc:4.2,fx:f.x/l,fz:f.z/l});miniG.restore()}
-function openBigMap(){sheet(`<h2>Map</h2><p style="font-size:12px">⭐ is where to go now · the yellow arrow is ${NAME}. Tap a place below to play.</p><canvas class="bigmap" id="bigmap" width="720" height="756"></canvas><div id="mlist"></div><button class="btn alt" data-x>Close</button>`);
+function openBigMap(){sheet(`<h2>Map</h2><p style="font-size:12px">⭐ is where to go now · the yellow arrow is ${NAME}. Tap a place below to play.</p>${parkRow()}<canvas class="bigmap" id="bigmap" width="720" height="756"></canvas><div id="mlist"></div><button class="btn alt" data-x>Close</button>`);
  const c=$('#bigmap'),g=c.getContext('2d');g.scale(2,2);drawMap(g,360,378,{cx:0,cz:6.5,sc:4.9,fx:0,fz:1,labels:1});
  $('#mlist').innerHTML=M2D.map(m=>{const id=m.id,rq=id=='bone'?(olv()<m.lv?'level '+m.lv:''):placeReq(id),ok=!rq;return`<div class="li ${ok?'':'off'}"><div class="n">${{bone:'🦴',home:'🏡',lake:'🌊',city:'🚌',forest:'🌲',beach:'🏖️',agi:'🤸',farm:'🚜',mount:'🏔️'}[id]}</div><div class="t">${m.n}<small>${!ok?'Needs '+rq:id=='bone'?m.d:`Stars ${areaStars(id)}/${storyMax(id)} · Today ${dailyDone(id)}/${dailyN()} · Golden bones ${(ST.found[id]||[]).length}/3`}</small></div><button data-m2="${id}">${ok?'Play':'Info'}</button></div>`}).join('')+bossRow()+skillRows();
  $('#sin').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.m2){const id=b.dataset.m2;if(id=='bone'){closeSheet();open2D('bone')}else openMis(id)}else if(b.dataset.resc!=null){const r=RESC[+b.dataset.resc];misStart(r.area,r.M,'r',+b.dataset.resc)}else if(b.dataset.coop){closeSheet();openCoop(b.dataset.coop)}else if(b.dataset.lap!=null)misStart('agi',LAPM,'l',0);else if(b.dataset.boss!=null){BI=+b.dataset.boss;bossT=0;misStart(BSC()[0].area,BSC()[0].M,'b',0)}else if(b.dataset.sk){buySkill(b.dataset.sk);openBigMap()}}}
@@ -1711,7 +1717,7 @@ setInterval(()=>{if(!document.hidden)chatSeen()},30000);document.addEventListene
 async function netStart(){if(LIVE.on||!NET.me.member)return;LIVE.on=true;try{await cloud();await netProfile()}catch(e){LIVE.on=false;setTimeout(netStart,15000);return}LOG.send=NET.live.log;LOG.flush();
  ST.chat.unread=Object.values(ST.dmw||{}).reduce((n,d)=>n+(d.un||0),0);badge();
  const join=()=>{if(LIVE.out)LIVE.out();LIVE.out=NET.live.enter(myPos,up=>{LIVE.up=up;LIVE.last=''})};join();
- document.addEventListener('visibilitychange',()=>{if(document.hidden){LIVE.up=false;if(LIVE.out)LIVE.out();LIVE.out=null;NET.live.leave()}else{join();NET.note.here(LNG)}});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){LIVE.up=false;if(LIVE.out)LIVE.out();LIVE.out=null;NET.live.leave();NET.note.bye()}else{join();NET.note.here(LNG)}});
  setInterval(()=>{if(!LIVE.up)return;const p=myPos();if(p!=LIVE.last){LIVE.last=p;NET.live.pos(p)}},400);
  NET.note.here(LNG);noteAsk();NET.room.clock();invLoad();NET.live.dogs(netAdd,netMove,netGone);
  NET.live.listen(null,a=>{const from=chatFrom();a=a.filter(m=>m.t>=from);const first=!LIVE.seen;LIVE.msgs.park=a;if(first){LIVE.seen=new Set(a.map(m=>m.id));netMsgs(null);return}
@@ -2533,7 +2539,7 @@ function seen(){const p=me.root.position;if(Math.hypot(p.x-MS.start.x,p.z-MS.sta
 function steer(o,dx,dz,sp,dt,noWater){const B=ABOX(MS.id),L=Math.hypot(dx,dz)||1;dx/=L;dz/=L;for(const a of[0,.5,-.5,1,-1,1.6,-1.6,2.4,-2.4]){const c=Math.cos(a),s=Math.sin(a),vx=dx*c-dz*s,vz=dx*s+dz*c,nx=o.x+vx*sp*dt,nz=o.z+vz*sp*dt;if(nx<B.x0+.5||nx>B.x1-.5||nz<B.z0+.5||nz>B.z1-.5)continue;if(solidAt(nx,nz,.3,false))continue;if(noWater&&(inLake(nx,nz)||inSea(nx,nz)))continue;o.x=nx;o.z=nz;return Math.atan2(vx,vz)}return null}
 function carry(item){MS.carry=item;if(MS.carryM){me.head.remove(MS.carryM);MS.carryM=null}if(item){const m=itemMesh(item);m.scale.setScalar(.75);m.position.set(0,-.3,.45);me.head.add(m);MS.carryM=m}lastG='';goalUI()}
 function misFinish(win){if(!MS||MS.done)return;MS.done=true;setTimeout(()=>SND.play(win?'win':'lose'),win?250:450);const M_=MS.M,m={...MS};misClear();
- if(!win){setTimeout(()=>{sheet(`<h2>Not this time</h2><p>${M_.n}</p><p>${m.rv?`${m.rv.name} was faster.`:M_.type=='guard'?'The fox took all the hens.':'Time is up.'} Try again!</p><button class="btn" id="mr-again">Try again</button><button class="btn alt" id="mr-mis">Missions</button><button class="btn alt" data-x>Close</button>`,true);
+ if(!win){setTimeout(()=>{sheet(`<h2>Not this time</h2><p>${M_.n}</p><p>${m.rv?`${m.rv.name} was faster.`:M_.type=='guard'?'The fox took all the hens.':'Time is up.'} Try again!</p><button class="btn" id="mr-again">Try again</button><button class="btn alt" id="mr-mis">Missions</button>${parkRow().replace('class="btn"','class="btn alt"')}<button class="btn alt" data-x>Close</button>`,true);
   $('#mr-again').onclick=()=>{if(m.kind=='b'){bossT=0;misStart(BSC()[0].area,BSC()[0].M,'b',0)}else misStart(m.id,m.M0,m.kind,m.idx)};$('#mr-mis').onclick=()=>m.kind=='s'||m.kind=='d'?openMis(m.id):openBigMap();if(m.kind=='c')$('#mr-again').onclick=()=>openCoop(m.co.k)},500);return}
  let stars;if(m.kind=='b')stars=0;else if(M_.type=='race'){const rem=Math.hypot(m.dst.x-m.rv.x,m.dst.z-m.rv.z)/(5.6*SPD()*.9);stars=rem>.5?3:2}else stars=m.t<=M_.t3?3:m.t<=M_.t2?2:1;
  stars=M_.type=='guard'?Math.max(1,3-m.hits):Math.max(1,stars-Math.floor((m.spotted+m.hits)/2));
@@ -2551,24 +2557,27 @@ function misFinish(win){if(!MS||MS.done)return;MS.done=true;setTimeout(()=>SND.p
  ST.need.fun=Math.min(100,ST.need.fun+15);if(pts||bn)award(pts,bn);gain({bond:1});save();
  const next=m.kind=='s'&&m.idx%5<4&&STORY[id][m.idx+1]&&chOpen(id,Math.floor((m.idx+1)/5))?m.idx+1:null;
  setTimeout(()=>{sheet(`<h2>Mission done!</h2><p>${M_.n}</p><div style="font-size:36px;color:#b88400;text-align:center;letter-spacing:4px">${starG(stars,m.kind=='s'&&isLeg(id,m.idx))}</div><p>Time: ${Math.round(m.t)} s${m.spotted?` · seen ${m.spotted}×`:''}${m.hits?` · hit ${m.hits}×`:''}</p>${pts||bn?`<p><b>${pts?`+${pts} points, `:''}+${bn} bones</b></p>`:'<p>Beat your best stars for more bones.</p>'}${extra}
-  ${next!=null?'<button class="btn" id="mr-next">Next mission</button>':''}<button class="btn ${next!=null?'alt':''}" id="mr-mis">Missions</button><button class="btn alt" id="mr-again">Try again</button><button class="btn alt" data-x>Close</button>`,true);
+  ${next!=null?'<button class="btn" id="mr-next">Next mission</button>':''}<button class="btn ${next!=null?'alt':''}" id="mr-mis">Missions</button><button class="btn alt" id="mr-again">Try again</button>${parkRow().replace('class="btn"','class="btn alt"')}<button class="btn alt" data-x>Close</button>`,true);
   if(next!=null)$('#mr-next').onclick=()=>misStart(id,STORY[id][next],'s',next);$('#mr-mis').onclick=()=>openMis(id);$('#mr-again').onclick=()=>misStart(id,m.M0,m.kind,m.idx)},600)}
 function openMis(id){const A=AR[id],rq=placeReq(id),p=me.root.position;
- if(rq){sheet(`<h2>${A.n}</h2><p>🔒 To play here you need ${rq}.</p>${!SKL('swim')&&(id=='lake'||id=='beach')||!SKL('track')&&id=='forest'?'<button class="btn" id="mi-map">Open the Map: Train your dog</button>':''}${Math.abs(p.x)>60?'<button class="btn" id="mi-back">Bus back to the park</button>':''}<button class="btn alt" data-x>Close</button>`);const b=$('#mi-map');if(b)b.onclick=openBigMap;const bb=$('#mi-back');if(bb)bb.onclick=busBack;return}
+ if(rq){sheet(`<h2>${A.n}</h2><p>🔒 To play here you need ${rq}.</p>${!SKL('swim')&&(id=='lake'||id=='beach')||!SKL('track')&&id=='forest'?'<button class="btn" id="mi-map">Open the Map: Train your dog</button>':''}${parkRow()}<button class="btn alt" data-x>Close</button>`);const b=$('#mi-map');if(b)b.onclick=openBigMap;return}
  ST.m2d=ST.m2d||{};if(!ST.m2d[id]){ST.m2d[id]=1;save()}
  const ms=msOf(id),dm=dmOf(id),L=STORY[id],D=dailyMissions(id),f=(ST.found[id]||[]).length;
- let h=`<h2>${A.n}: missions</h2><p style="font-size:13px">Stars <b>${areaStars(id)}/${storyMax(id)}</b> · Today ${dailyDone(id)}/${dailyN()} · Golden bones ${f}/3. Faster = more stars.</p>`;
+ let h=`<h2>${A.n}: missions</h2><p style="font-size:13px">Stars <b>${areaStars(id)}/${storyMax(id)}</b> · Today ${dailyDone(id)}/${dailyN()} · Golden bones ${f}/3. Faster = more stars.</p>`+parkRow();
  for(let c=0;c<CHLV[id].length;c++){h+=`<h3 style="margin:14px 0 0">Chapter ${c+1}${': '+CHN[id][c]}${CHLV[id][c]>=27?' 🌟':''}</h3>`;
   if(c*5>=L.length){h+=`<div class="li off"><div class="n">🔒</div><div class="t">Opens at level ${CHLV[id][c]}<small>Coming soon</small></div></div>`;continue}
   if(!chOpen(id,c)){h+=`<div class="li off"><div class="n">🔒</div><div class="t">Opens at level ${CHLV[id][c]}<small>Your dog is level ${lv()}</small></div></div>`;continue}
   h+=L.slice(c*5,c*5+5).map((M_,j)=>{const i=c*5+j,open=j==0||ms[i-1],st=ms[i]||0;return`<div class="li ${open?'':'off'} ${st?'done':''}"><div class="n">${st?'✓':i+1}</div><div class="t">${M_.n}<small>${st?`<span style="color:#b88400">${starG(st,isLeg(id,i))}</span>`:open?(M_.type=='race'?'Win the race':M_.type=='guard'?'Lose no hen for ⭐⭐⭐':`⭐⭐⭐ under ${sc3(id,M_.t3)} s`):'Finish the mission before'}</small></div>${open?`<button data-s="${i}">${st?'Again':'Play'}</button>`:''}</div>`}).join('')}
  h+=`<h3 style="margin:16px 0 0">Today</h3>`+(D.length?'':`<div class="li off"><div class="n">☀</div><div class="t">Daily missions open at level 2</div></div>`)+D.map((M_,i)=>{const st=dm[i]||0;return`<div class="li ${st?'done':''}"><div class="n">${st?'✓':'☀'}</div><div class="t">${M_.n}<small>${st?`<span style="color:#b88400">${starStr(st)}</span>`:'+20 points, +8 bones'}</small></div><button data-d="${i}">${st?'Again':'Play'}</button></div>`}).join('');
- if(id=='city'||BUS[id])h+=Math.abs(p.x)>60?'<button class="btn alt" id="mi-back" style="margin-top:12px">Bus back to the park</button>':'<button class="btn alt" id="mi-city" style="margin-top:12px">Take the bus: walk around the '+AR[id].n+'</button>';
+ if((id=='city'||BUS[id])&&Math.abs(p.x)<=60)h+='<button class="btn alt" id="mi-city" style="margin-top:12px">Take the bus: walk around the '+AR[id].n+'</button>';
  h+='<button class="btn alt" data-x>Close</button>';sheet(h);
- const b1=$('#mi-back');if(b1)b1.onclick=busBack;const b2=$('#mi-city');if(b2)b2.onclick=()=>busGo(id);
+ const b2=$('#mi-city');if(b2)b2.onclick=()=>busGo(id);
  $('#sin').onclick=e=>{const b=e.target.closest('button[data-s],button[data-d]');if(!b)return;if(b.dataset.s!=null)misStart(id,L[+b.dataset.s],'s',+b.dataset.s);else misStart(id,D[+b.dataset.d],'d',+b.dataset.d)}}
-function busGo(id){closeSheet();if(BUS[id]){const b=BUS[id];me.root.position.set(b.x-1,0,b.z-1.6);target=null;SNAP=1;faceTo(b.x-6,b.z-10);fx('🚌 The '+AR[id].n+'! Golden bones are hidden here too. The bus stop takes you back.',3200);return}me.root.position.set(CITYBUS.x,0,CITYBUS.z-1.2);target=null;SNAP=1;faceTo(CITYBUS.x,CITYBUS.z-8);fx('🚌 The City! Golden bones are hidden here too. The bus stop takes you back.',3200)}
-function busBack(){const bz=zoneAt(me.root.position.x)=='city'?-7.3:-2.9;closeSheet();me.root.position.set(15,0,bz);target=null;SNAP=1;fx('🚌 Back in the park',1800)}
+function busGo(id){closeSheet();if(BUS[id]){const b=BUS[id];me.root.position.set(b.x-1,0,b.z-1.6);target=null;SNAP=1;faceTo(b.x-6,b.z-10);fx('🚌 The '+AR[id].n+'! Golden bones are hidden here too. The green button takes you back.',3200);return}me.root.position.set(CITYBUS.x,0,CITYBUS.z-1.2);target=null;SNAP=1;faceTo(CITYBUS.x,CITYBUS.z-8);fx('🚌 The City! Golden bones are hidden here too. The green button takes you back.',3200)}
+// straight to the park from every other place. A running game has to be stopped first: the button is not there while you play
+const away=()=>zoneAt(me.root.position.x)!='park',parkRow=()=>away()?'<button class="btn" data-park="1" style="margin:4px 0 10px">🌳 Back to the park</button>':'';
+function toPark(){if(mode!='walk'||!away())return;closeSheet();halt();const q=freeAt({x:0,z:3});me.root.position.set(q.x,0,q.z);me.vy=0;me.act=null;goHome=false;SNAP=1;lastG='';goalUI();fx('🌳 Back in the park',1800)}
+tap2($('#pkb'),()=>{if(!sheetOn())toPark()});setInterval(()=>{const b=$('#pkb'),v=mode=='walk'&&away();if(b._v!==v){b._v=v;b.classList.toggle('on',v);$('#app').classList.toggle('away',v)}},250);
 function bossRow(){return BOSSES.map((b,i)=>{const L=olv(),st=ST[b.key];if(L<b.lv)return`<div class="li off"><div class="n">★</div><div class="t">Boss: ${b.n}<small>Opens at level ${b.lv}</small></div></div>`;const ok=b.need.every(placeOpen);return`<div class="li ${st?'done':''}"><div class="n">${st?'✓':'★'}</div><div class="t">Boss: ${b.n}<small>${st?`<span style="color:#b88400">${starStr(st)}</span> · `:''}${b.d}${ok?'':'. Needs: '+b.need.filter(k=>!placeOpen(k)).map(k=>AR[k].n).join(', ')}</small></div>${ok?`<button data-boss="${i}">${st?'Again':'Play'}</button>`:''}</div>`}).join('')+specRows()}
 function skillRows(){return`<h3 style="margin:16px 0 0">Train your dog</h3><p style="font-size:13px">You have ${ST.bones} bones.</p>`+SKILLS.map(x=>{const l=RSK(x.k),full=l>=x.max,pr=skillPrice(x),need=SKLV[x.k],capd=!full&&l>=skillCap(x),locked=need&&olv()<need;
  return`<div class="li ${locked?'off':''} ${full?'done':''}"><div class="n">${x.max>1?l:full?'✓':'-'}</div><div class="t">${x.n}${x.max>1?` · level ${l} of ${x.max}`:''}<small>${x.d}${locked?` · opens at level ${need}`:capd?` · next level at dog level ${x.k=='fetch'&&lv()<4?4:16}`:''}</small></div>${full||locked||capd?'':`<button data-sk="${x.k}" ${ST.bones<pr?'disabled style="opacity:.4"':''}>${pr} 🦴</button>`}</div>`}).join('')}
@@ -2747,7 +2756,7 @@ STORY.forest.push(
  {n:'Race Luna, the queen of the forest',type:'race',to:[.86,.1],rival:'Luna',rain:1,sp:1.1});
 STORY.beach.push(
  {n:'Night tide: 7 shells between the waves',type:'collect',item:'shell',k:7,surf:1,night:1,t3:60,t2:110,how:'The shells lie on the wet sand. A big wave comes in every few seconds: watch the white line. If it catches you, it washes you back to the start.'},
- {n:'Storm swim against Bruno',type:'race',to:[.12,.08],rival:'Bruno',current:38,rain:1,sp:1.03,how:'Swim to the red flag before Bruno. The current pushes you to the right.'},
+ {n:'Storm swim against Bruno',type:'race',to:[.12,.08],rival:'Bruno',current:38,rain:1,sp:.88,how:'Swim to the red flag before Bruno. The current pushes you to the right. Run on the sand for as long as you can!'},
  {n:'4 ice creams in the rain, past the crabs',type:'deliver',from:[.12,.8],to:[.86,.72],item:'icecream',k:4,cats:4,mob:'crab',rain:1,t3:90,t2:165,how:'Take an ice cream at the stand and bring it to the yellow umbrella. If a crab pinches you, you drop it. Jump over the crabs!'},
  {n:'The pirate\'s last treasure: 5 chests in the fog',type:'treasure',k:5,fog:1,t3:85,t2:160},
  {n:'Two puppies lost on the beach at night',type:'rescue',k:2,night:1,t3:55,t2:105});
@@ -2783,7 +2792,7 @@ function specFinish(m,stars){const id=m.id;let pts=0,bn=0,h='',again=()=>misStar
  else if(m.kind=='c'){const C=m.co,n=x=>{let c=0;while(x){c+=x&1;x>>=1}return c};if(!coDone(C.k)){if(!ST.co||ST.co.day!=DAY())ST.co={day:DAY()};ST.co[C.k]=1;pts=40;bn=15}else pts=5;ST.coN=(ST.coN||0)+1;again=()=>openCoop(C.k);h=`<h2>Together you did it! Mission done!</h2><p>${m.M.n}</p>${[{n:NAME+' (you)',m:C.mask},...C.mates].map(q=>`<div class="li done"><div class="n">🐾</div><div class="t">${q.n}<small>picked up ${n(q.m)}</small></div></div>`).join('')}<p>Time: ${Math.round(m.t)} s</p>`}
  else{const first=!ST.legend;ST.legend=ST.legend||Date.now();if(first){pts=100;bn=200;const c='#ffc21a';if(!ST.owned.includes('collar'+c))ST.owned.push('collar'+c);ST.wear.collar=c;wearUI()}confetti();h=`<h2>👑 Staffy Family Legend</h2><p>Mission done! <b>${NAME}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.</p>`}
  ST.need.fun=Math.min(100,ST.need.fun+15);if(pts||bn)award(pts,bn);gain({bond:2});save();
- setTimeout(()=>{sheet(`${h}${pts||bn?`<p><b>${pts?`+${pts} points`:''}${pts&&bn?', ':''}${bn?`+${bn} bones`:''}</b></p>`:''}${m.kind=='l'?'<button class="btn" id="mr-hof">Hall of Fame</button>':'<button class="btn" id="mr-mis">Map</button>'}<button class="btn alt" id="mr-again">Again</button><button class="btn alt" data-x>Close</button>`,true);const a=$('#mr-hof'),b=$('#mr-mis');if(a)a.onclick=openHall;if(b)b.onclick=openBigMap;$('#mr-again').onclick=()=>{closeSheet();again()}},600)}
+ setTimeout(()=>{sheet(`${h}${pts||bn?`<p><b>${pts?`+${pts} points`:''}${pts&&bn?', ':''}${bn?`+${bn} bones`:''}</b></p>`:''}${m.kind=='l'?'<button class="btn" id="mr-hof">Hall of Fame</button>':'<button class="btn" id="mr-mis">Map</button>'}<button class="btn alt" id="mr-again">Again</button>${parkRow().replace('class="btn"','class="btn alt"')}<button class="btn alt" data-x>Close</button>`,true);const a=$('#mr-hof'),b=$('#mr-mis');if(a)a.onclick=openHall;if(b)b.onclick=openBigMap;$('#mr-again').onclick=()=>{closeSheet();again()}},600)}
 function confetti(){const N=220,g=new THREE.InstancedMesh(new THREE.PlaneGeometry(.16,.1),new THREE.MeshBasicMaterial({side:THREE.DoubleSide}),N),q=me.root.position,L=[...Array(N)].map(()=>({x:q.x+(Math.random()-.5)*12,y:4+Math.random()*7,z:q.z+(Math.random()-.5)*12,a:Math.random()*6,v:1.2+Math.random()})),d=new THREE.Object3D(),c=new THREE.Color();L.forEach((_,i)=>g.setColorAt(i,c.set(['#f5b301','#e05a47','#2f6fd6','#1f9d55','#ffffff'][i%5])));g.frustumCulled=false;scene.add(g);const t0=performance.now();(function f(){const s=(performance.now()-t0)/1000;L.forEach((o,i)=>{d.position.set(o.x+Math.sin(s*2+o.a)*.4,Math.max(.03,o.y-s*o.v*1.6),o.z);d.rotation.set(s*3+o.a,o.a,s*2);d.updateMatrix();g.setMatrixAt(i,d.matrix)});g.instanceMatrix.needsUpdate=true;if(s<8)requestAnimationFrame(f);else{scene.remove(g);g.geometry.dispose()}})()}
 async function openHall(){const st=Object.keys(STORY).reduce((a,id)=>a+areaStars(id),0),mx=Object.values(STORY).reduce((a,l)=>a+l.length*3,0),gb=Object.values(ST.found).reduce((a,l)=>a+l.length,0),R_=Object.keys(ST.resc||{}).length;let L=null;if(LIVE.on)try{const D=await NET.live.allDogs()||{};L=Object.entries(D).filter(([u])=>u!=NET.me.uid).map(([u,d])=>dogInfo(d)).filter(d=>d&&d.p>=LVPTS[29]).sort((a,b)=>b.p-a.p).map(d=>({n:d.n,c:d.c,p:d.p}))}catch(e){}
  if(ST.legend)(L=L||[]).unshift({n:NAME,c:MYC,p:ST.pts,me:1});

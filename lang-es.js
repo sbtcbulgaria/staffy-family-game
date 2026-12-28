@@ -303,7 +303,7 @@ You are on the {0}	Estás aquí: {0}
 {0} s · {1}/{2} splashes	{0} s · {1}/{2} salpicaduras
 {0}/{1} splashes	{0}/{1} salpicaduras
 {0} s	{0} s
-The {0}! Golden bones are hidden here too. The bus stop takes you back.	¡{0}! Aquí también hay huesos de oro escondidos. La parada te lleva de vuelta.
+The {0}! Golden bones are hidden here too. The green button takes you back.	¡{0}! Aquí también hay huesos de oro escondidos. El botón verde te lleva de vuelta.
 Go!	¡Ya!
 {0} friend	{0} amigo
 missions	misiones
@@ -527,7 +527,7 @@ BONE DROP	LLUVIA DE HUESOS
 YARD · TOYS	PATIO · JUGUETES
 FOREST TRAIL	SENDERO DEL BOSQUE
 You are	Estás
-Tap Bus at the bus stop: missions, or the ride back to the park	Toca Bus en la parada: misiones o la vuelta al parque
+Tap Bus at the bus stop for missions. The green button takes you to the park	Toca Bus en la parada para las misiones. El botón verde te lleva al parque
 You are in the City	Estás en la ciudad
 Go home	Ir a casa
 Your house is at the south end of the park, under the HOME sign	Tu casa está en el extremo sur del parque, bajo el cartel CASA
@@ -1281,8 +1281,8 @@ Finish the mission before	Termina la misión anterior
 Daily missions open at level 2	Las misiones diarias se abren en el nivel 2
 +20 points, +8 bones	+20 puntos, +8 huesos
 Take the bus: walk around the	Toma el autobús y pasea por
-! Golden bones are hidden here too. The bus stop takes you back.	! Aquí también hay huesos de oro escondidos. La parada te lleva de vuelta.
-🚌 The City! Golden bones are hidden here too. The bus stop takes you back.	¡La ciudad! Aquí también hay huesos de oro escondidos. La parada te lleva de vuelta.
+! Golden bones are hidden here too. The green button takes you back.	! Aquí también hay huesos de oro escondidos. El botón verde te lleva de vuelta.
+🚌 The City! Golden bones are hidden here too. The green button takes you back.	¡La ciudad! Aquí también hay huesos de oro escondidos. El botón verde te lleva de vuelta.
 🚌 Back in the park	De vuelta en el parque
 Boss: {0}	Jefe: {0}
 Opens at level {1}	Se abre en el nivel {1}

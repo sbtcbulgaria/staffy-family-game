@@ -306,7 +306,7 @@ You are on the {0}	Ти си тук: {0}
 {0} s · {1}/{2} splashes	{0} сек · {1}/{2} пръскания
 {0}/{1} splashes	{0}/{1} пръскания
 {0} s	{0} сек
-The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! И тук има скрити златни кокали. Спирката те връща обратно.
+The {0}! Golden bones are hidden here too. The green button takes you back.	{0}! И тук има скрити златни кокали. Зеленият бутон те връща обратно.
 Go!	Старт!
 {0} friend	{0} приятел
 missions	мисии
@@ -518,7 +518,7 @@ BONE DROP	ДЪЖД ОТ КОКАЛИ
 YARD · TOYS	ДВОР · ИГРАЧКИ
 FOREST TRAIL	ГОРСКА ПЪТЕКА
 You are	Ти си
-Tap Bus at the bus stop: missions, or the ride back to the park	Натисни Автобус на спирката: мисии или път обратно към парка
+Tap Bus at the bus stop for missions. The green button takes you to the park	Натисни Автобус на спирката за мисии. Зеленият бутон те връща в парка
 You are in the City	Ти си в града
 Go home	Прибери се вкъщи
 Your house is at the south end of the park, under the HOME sign	Къщата ти е в долния край на парка, под табелата ДОМ
@@ -1298,8 +1298,8 @@ Finish the mission before	Първо завърши предишната мис�
 Daily missions open at level 2	Мисиите за деня отварят на ниво 2
 +20 points, +8 bones	+20 точки, +8 кокала
 Take the bus: walk around the	Хвани автобуса: разходи се из
-! Golden bones are hidden here too. The bus stop takes you back.	! И тук има скрити златни кокали. Спирката те връща обратно.
-🚌 The City! Golden bones are hidden here too. The bus stop takes you back.	Градът! И тук има скрити златни кокали. Спирката те връща обратно.
+! Golden bones are hidden here too. The green button takes you back.	! И тук има скрити златни кокали. Зеленият бутон те връща обратно.
+🚌 The City! Golden bones are hidden here too. The green button takes you back.	Градът! И тук има скрити златни кокали. Зеленият бутон те връща обратно.
 🚌 Back in the park	Обратно в парка
 Boss: {0}	Бос: {0}
 Opens at level {1}	Отваря на ниво {1}

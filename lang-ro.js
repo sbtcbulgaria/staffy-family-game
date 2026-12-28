@@ -303,7 +303,7 @@ You are on the {0}	Ești aici: {0}
 {0} s · {1}/{2} splashes	{0} s · {1}/{2} stropiri
 {0}/{1} splashes	{0}/{1} stropiri
 {0} s	{0} s
-The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! Și aici sunt ascunse oase de aur. Stația te duce înapoi.
+The {0}! Golden bones are hidden here too. The green button takes you back.	{0}! Și aici sunt ascunse oase de aur. Butonul verde te duce înapoi.
 Go!	Start!
 {0} friend	{0} prieten
 missions	misiuni
@@ -527,7 +527,7 @@ BONE DROP	PLOAIA DE OASE
 YARD · TOYS	CURTE · JUCĂRII
 FOREST TRAIL	POTECA PĂDURII
 You are	Ești
-Tap Bus at the bus stop: missions, or the ride back to the park	Apasă Autobuz în stație: misiuni sau drumul înapoi în parc
+Tap Bus at the bus stop for missions. The green button takes you to the park	Apasă Autobuz în stație pentru misiuni. Butonul verde te duce în parc
 You are in the City	Ești în oraș
 Go home	Du-te acasă
 Your house is at the south end of the park, under the HOME sign	Casa ta e la capătul de sud al parcului, sub semnul ACASĂ
@@ -1282,8 +1282,8 @@ Finish the mission before	Termină întâi misiunea dinainte
 Daily missions open at level 2	Misiunile zilnice se deschid la nivelul 2
 +20 points, +8 bones	+20 puncte, +8 oase
 Take the bus: walk around the	Ia autobuzul: plimbă-te prin
-! Golden bones are hidden here too. The bus stop takes you back.	! Și aici sunt ascunse oase de aur. Stația te duce înapoi.
-🚌 The City! Golden bones are hidden here too. The bus stop takes you back.	Orașul! Și aici sunt ascunse oase de aur. Stația te duce înapoi.
+! Golden bones are hidden here too. The green button takes you back.	! Și aici sunt ascunse oase de aur. Butonul verde te duce înapoi.
+🚌 The City! Golden bones are hidden here too. The green button takes you back.	Orașul! Și aici sunt ascunse oase de aur. Butonul verde te duce înapoi.
 🚌 Back in the park	Înapoi în parc
 Boss: {0}	Boss: {0}
 Opens at level {1}	Se deschide la nivelul {1}

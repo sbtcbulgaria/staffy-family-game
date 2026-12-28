@@ -303,7 +303,7 @@ You are on the {0}	Sei qui: {0}
 {0} s · {1}/{2} splashes	{0} s · {1}/{2} schizzi
 {0}/{1} splashes	{0}/{1} schizzi
 {0} s	{0} s
-The {0}! Golden bones are hidden here too. The bus stop takes you back.	{0}! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
+The {0}! Golden bones are hidden here too. The green button takes you back.	{0}! Anche qui sono nascosti ossi d'oro. Il pulsante verde ti riporta indietro.
 Go!	Via!
 {0} friend	{0} amico
 missions	missioni
@@ -527,7 +527,7 @@ BONE DROP	PIOGGIA DI OSSI
 YARD · TOYS	CORTILE · GIOCHI
 FOREST TRAIL	SENTIERO DEL BOSCO
 You are	Sei
-Tap Bus at the bus stop: missions, or the ride back to the park	Tocca Bus alla fermata: missioni o ritorno al parco
+Tap Bus at the bus stop for missions. The green button takes you to the park	Tocca Bus alla fermata per le missioni. Il pulsante verde ti porta al parco
 You are in the City	Sei in città
 Go home	Vai a casa
 Your house is at the south end of the park, under the HOME sign	La tua casa è in fondo al parco, sotto il cartello CASA
@@ -1282,8 +1282,8 @@ Finish the mission before	Finisci prima la missione precedente
 Daily missions open at level 2	Le missioni del giorno aprono al livello 2
 +20 points, +8 bones	+20 punti, +8 ossi
 Take the bus: walk around the	Prendi il bus: esplora
-! Golden bones are hidden here too. The bus stop takes you back.	! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
-🚌 The City! Golden bones are hidden here too. The bus stop takes you back.	La città! Anche qui sono nascosti ossi d'oro. La fermata ti riporta indietro.
+! Golden bones are hidden here too. The green button takes you back.	! Anche qui sono nascosti ossi d'oro. Il pulsante verde ti riporta indietro.
+🚌 The City! Golden bones are hidden here too. The green button takes you back.	La città! Anche qui sono nascosti ossi d'oro. Il pulsante verde ti riporta indietro.
 🚌 Back in the park	Di nuovo al parco
 Boss: {0}	Boss: {0}
 Opens at level {1}	Apre al livello {1}
