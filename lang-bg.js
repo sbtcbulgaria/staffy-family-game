@@ -1681,4 +1681,103 @@ Chase the fox {0} times	Гони лисицата {0} пъти
 Catch the fox · {0}/{1}	Хвани лисицата · {0}/{1}
 Hi!	Хей!
 The fisherman saw you! Back to the start	Рибарят те видя! Обратно в началото
+Grooming: burrs	Подготовка: бодили
+Your dog ran through the bushes! Burrs are stuck in the coat. Take them out before the class, then make the coat shine.	Кучето ти е тичало през храстите! В козината има бодили. Извади ги преди класа, после направи козината лъскава.
+Drag every burr away from your dog. Then rub your dog in circles until it shines.	Издърпай всеки бодил настрани от кучето. После търкай кучето в кръг, докато заблести.
+Grooming: the right way	Подготовка: правилната посока
+The coat lies flat only when the brush goes the right way. The judge sees every hair.	Козината ляга гладко само когато четката върви в правилната посока. Съдията вижда всеки косъм.
+Swipe in the direction of the arrow. Be quick: the arrow does not wait long.	Плъзни пръст по посоката на стрелката. Бързай: стрелката не чака дълго.
+Stacking: in pairs	Стойка: по двойки
+An experienced handler sets two legs at once: first the front pair, then the back pair.	Опитният водач нагласява два крака наведнъж: първо предните, после задните.
+Two markers move. Tap Set pair when both are in the green.	Движат се два знака. Натисни „Нагласи двата“, когато и двата са в зеленото.
+Stacking: slippery grass	Стойка: хлъзгава трева
+The grass is wet and the legs slide apart. Keep your dog standing square until the judge has passed.	Тревата е мокра и краката се плъзгат. Дръж кучето в правилна стойка, докато съдията мине.
+Tap a leg when it turns orange. Do not touch a leg that stands well: your dog gets restless.	Натисни крака, когато стане оранжев. Не пипай крак, който стои добре: кучето се изнервя.
+Table exam: hold still	Преглед на маса: стой мирно
+This judge takes the time that is needed. Your dog has to stand still during every check.	Този съдия не бърза. Кучето ти трябва да стои мирно при всяка проверка.
+Press and hold Calm while the circle fills. Let go when it reaches the green line.	Задръж бутона, докато кръгът се пълни. Пусни го, когато стигне зелената черта.
+Table exam: what comes next	Преглед на маса: какво следва
+The judge touches your dog in a certain order. A good handler remembers it and gets the dog ready.	Съдията пипа кучето в определен ред. Добрият водач го помни и подготвя кучето.
+Watch where the judge touches your dog. Then tap the same places in the same order.	Гледай къде съдията пипа кучето. После натисни същите места в същия ред.
+Group gait: change of pace	Обща обиколка: смяна на темпото
+The judge wants to see every pace: slow, trot and fast.	Съдията иска да види всяко темпо: бавно, тръс и бързо.
+The green moves when the judge calls a new pace. Follow it with the button.	Зеленото се мести, когато съдията поиска ново темпо. Следвай го с бутона.
+Group gait: stop and go	Обща обиколка: спри и тръгни
+The judge raises a hand and the whole class has to stop at once.	Съдията вдига ръка и целият клас трябва веднага да спре.
+Hold the button to trot in the green. When you see STOP let go at once, and wait for GO.	Дръж бутона, за да тичаш в зеленото. Щом видиш СТОП, пусни веднага и чакай ТРЪГВАЙ.
+Individual movement: from memory	Самостоятелно движение: по памет
+The judge shows the way only once. After that you go alone.	Съдията показва пътя само веднъж. После тръгвате сами.
+Remember the numbers. When they disappear, lead your dog from cone to cone in the same order.	Запомни числата. Когато изчезнат, води кучето от конус до конус в същия ред.
+Individual movement: big figures	Самостоятелно движение: големи фигури
+This judge wants more than a triangle: a circle, a figure eight, a zigzag. The pace changes on the way.	Този съдия иска повече от триъгълник: кръг, осмица, зигзаг. Темпото се сменя по пътя.
+Put your finger on the ring and follow the yellow dot. It goes faster and slower.	Сложи пръст на ринга и следвай жълтата точка. Тя върви ту по-бързо, ту по-бавно.
+Final line-up: the right moment	Финална редица: точният момент
+Your dog can look its best only for a short time. Save its strength for the judge.	Кучето може да изглежда най-добре само за кратко. Пази му силите за съдията.
+Hold Show when the judge comes to your dog. Let go when the judge moves on, so that your dog can rest.	Задръж „Покажи“, когато съдията дойде при кучето ти. Пусни, когато отмине, за да си почине кучето.
+Final line-up: friend or trouble	Финална редица: приятел или пречка
+The crowd is loud. Some things make your dog happy, others upset it.	Публиката е шумна. Едни неща радват кучето, други го изнервят.
+Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.	Натискай само това, което изнервя кучето: 🐈 🎈 📢. Не пипай 👏 ❤️ 📷.
+Tap only what upsets your dog	Натискай само това, което изнервя кучето
+Ring book	Книга на ринга
+Ring book · {0} of 54 ★	Книга на ринга · {0} от 54 ★
+Stars: <b>{0} of 54</b>. Every new star gives 3 bones. Other shows have other games.	Звезди: <b>{0} от 54</b>. Всяка нова звезда дава 3 кокала. В другите изложби има други игри.
+not played yet	още не е играна
+best result: {0}	най-добър резултат: {0}
+Back to the shows	Назад към изложбите
+New stars: +{0} 🦴	Нови звезди: +{0} 🦴
+New	Ново
+Set pair	Нагласи двата
+Hold: calm	Задръж: спокойно
+Hold: show	Задръж: покажи
+All out!	Всички са извадени!
+1 of 2 · Drag the burrs away from your dog	1 от 2 · Издърпай бодилите от кучето
+2 of 2 · Rub your dog in circles	2 от 2 · Търкай кучето в кръг
+Shine {0}% · {1} s	Блясък {0}% · {1} сек
+Burrs left: {0} · {1} s	Остават бодили: {0} · {1} сек
+Smooth!	Гладко!
+Wrong way	Грешна посока
+Brush the way of the arrow	Четкай по посоката на стрелката
+Perfect pair!	Чудесна двойка!
+Front pair · {0} of {1}	Предни крака · {0} от {1}
+Back pair · {0} of {1}	Задни крака · {0} от {1}
+Both markers in the green	И двата знака в зеленото
+It stood well! Your dog is restless	Стоеше си добре! Кучето се изнерви
+Keep all four legs in place	Дръж и четирите крака на място
+{0} s · score {1}	{0} сек · резултат {1}
+{0} s · right {1} of {2}	{0} сек · верни {1} от {2}
+Let go in the green	Пусни в зеленото
+Press and hold	Натисни и дръж
+Right!	Точно!
+No, it was: {0}	Не, беше: {0}
+Head	Глава
+Belly	Корем
+Too slow	Твърде бавно
+Watch the judge	Гледай съдията
+Now you: the same order	Сега ти: в същия ред
+Round {0} of 3 · {1} of {2}	Рунд {0} от 3 · {1} от {2}
+Slow!	Бавно!
+Fast!	Бързо!
+Trot!	Тръс!
+The judge wants: slow	Съдията иска: бавно
+The judge wants: fast	Съдията иска: бързо
+The judge wants: trot	Съдията иска: тръс
+STOP!	СТОП!
+STOP: let go and wait	СТОП: пусни и чакай
+Not this one	Не е този
+Remember the order	Запомни реда
+Lead your dog in the same order	Води кучето в същия ред
+The judge shows you the numbers again	Съдията пак ти показва числата
+Cones {0} of {1} · {2} s	Конуси {0} от {1} · {2} сек
+Circle	Кръг
+Figure eight	Осмица
+Zigzag	Зигзаг
+Square	Квадрат
+strength of your dog	сили на кучето
+Your dog is tired, let it rest	Кучето е уморено, остави го да почине
+Beautiful! The judge is looking	Прекрасно! Съдията гледа
+👁 The judge is here: hold!	👁 Съдията е тук: дръж!
+The judge is not here: let go	Съдията не е тук: пусни
+Rest until the judge comes	Почивай, докато дойде съдията
+That was a friend!	Това беше приятел!
+Topline	Гръб
 `;

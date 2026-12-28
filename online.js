@@ -84,8 +84,8 @@ export const room={WAIT:60000,MAX:5,max:g=>/^ring-/.test(g)?3+ +g[5]:5,now:()=>D
  leave(id){if(keepId==id)unkeep();F.onDisconnect(rp(id,'pl/'+me.uid)).cancel().catch(()=>{});return F.remove(rp(id,'pl/'+me.uid)).catch(()=>{})},
  invite:(to,n,id,g)=>slow(F.set(F.push(at('ev/'+to)),{u:me.uid,n,k:'race',r:id,g,t:F.serverTimestamp()}))};
 
-/* ---- notifications "somebody is in the park". Off until both are filled in (tools/push-server/README.md) ---- */
-export const PUSH={url:'',key:''};
+/* ---- notifications "somebody is in the park". Off when they are empty (tools/push-server/README.md) ---- */
+export const PUSH={url:'https://staffy-push.staffy-family.workers.dev',key:'BOS9Fma73JHWnpNU6HscAEC6EklXKj5rnG5-inIVodlF4nBKe19VWI1nWc_5qS0misLpiQXT_uUjsvhqZhuDqbU'};
 const NK='staffy3d-note',nCall=async(p,o={})=>{const r=await slow(fetch(PUSH.url+p,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({token:await auth.currentUser.getIdToken(),...o})}));if(!r.ok)throw{code:'net'}};
 const nLang=async l=>{try{await(await caches.open('sf-lang')).put('./__lang',new Response(l))}catch(e){}};
 export const note={on:()=>ON&&!!(PUSH.url&&PUSH.key),is:()=>localStorage.getItem(NK)==me.uid&&'Notification'in window&&Notification.permission=='granted',can:()=>'PushManager'in window&&'Notification'in window&&Notification.permission!='denied',

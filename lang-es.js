@@ -1655,4 +1655,103 @@ Chase the fox {0} times	Persigue al zorro {0} veces
 Catch the fox · {0}/{1}	Atrapa al zorro · {0}/{1}
 Hi!	¡Hola!
 The fisherman saw you! Back to the start	¡El pescador te vio! Vuelta al principio
+Grooming: burrs	Arreglo: cardos
+Your dog ran through the bushes! Burrs are stuck in the coat. Take them out before the class, then make the coat shine.	¡Tu perro corrió entre los arbustos! Tiene cardos en el pelo. Quítalos antes de la clase y luego haz brillar el pelo.
+Drag every burr away from your dog. Then rub your dog in circles until it shines.	Arrastra cada cardo lejos de tu perro. Luego frótalo en círculos hasta que brille.
+Grooming: the right way	Arreglo: la dirección correcta
+The coat lies flat only when the brush goes the right way. The judge sees every hair.	El pelo queda liso solo si el cepillo va en la dirección correcta. El juez ve cada pelo.
+Swipe in the direction of the arrow. Be quick: the arrow does not wait long.	Desliza en la dirección de la flecha. Date prisa: la flecha no espera mucho.
+Stacking: in pairs	Posado: por pares
+An experienced handler sets two legs at once: first the front pair, then the back pair.	Un guía con experiencia coloca dos patas a la vez: primero las delanteras y luego las traseras.
+Two markers move. Tap Set pair when both are in the green.	Se mueven dos marcas. Toca Colocar par cuando las dos estén en verde.
+Stacking: slippery grass	Posado: hierba resbaladiza
+The grass is wet and the legs slide apart. Keep your dog standing square until the judge has passed.	La hierba está mojada y las patas resbalan. Mantén a tu perro bien plantado hasta que pase el juez.
+Tap a leg when it turns orange. Do not touch a leg that stands well: your dog gets restless.	Toca una pata cuando se ponga naranja. No toques una pata que está bien: tu perro se inquieta.
+Table exam: hold still	Examen en la mesa: quieto
+This judge takes the time that is needed. Your dog has to stand still during every check.	Este juez se toma su tiempo. Tu perro debe estar quieto en cada revisión.
+Press and hold Calm while the circle fills. Let go when it reaches the green line.	Mantén pulsado el botón mientras se llena el círculo. Suéltalo cuando llegue a la línea verde.
+Table exam: what comes next	Examen en la mesa: qué viene después
+The judge touches your dog in a certain order. A good handler remembers it and gets the dog ready.	El juez toca a tu perro en cierto orden. Un buen guía lo recuerda y prepara al perro.
+Watch where the judge touches your dog. Then tap the same places in the same order.	Mira dónde toca el juez a tu perro. Luego toca los mismos sitios en el mismo orden.
+Group gait: change of pace	Vuelta en grupo: cambio de ritmo
+The judge wants to see every pace: slow, trot and fast.	El juez quiere ver cada ritmo: lento, trote y rápido.
+The green moves when the judge calls a new pace. Follow it with the button.	El verde se mueve cuando el juez pide otro ritmo. Síguelo con el botón.
+Group gait: stop and go	Vuelta en grupo: parar y seguir
+The judge raises a hand and the whole class has to stop at once.	El juez levanta la mano y toda la clase debe parar enseguida.
+Hold the button to trot in the green. When you see STOP let go at once, and wait for GO.	Mantén pulsado para trotar en el verde. Cuando veas ALTO suelta enseguida y espera YA.
+Individual movement: from memory	Movimiento individual: de memoria
+The judge shows the way only once. After that you go alone.	El juez enseña el camino una sola vez. Después vais solos.
+Remember the numbers. When they disappear, lead your dog from cone to cone in the same order.	Recuerda los números. Cuando desaparezcan, lleva a tu perro de cono en cono en el mismo orden.
+Individual movement: big figures	Movimiento individual: figuras grandes
+This judge wants more than a triangle: a circle, a figure eight, a zigzag. The pace changes on the way.	Este juez quiere más que un triángulo: un círculo, un ocho, un zigzag. El ritmo cambia por el camino.
+Put your finger on the ring and follow the yellow dot. It goes faster and slower.	Pon el dedo en el ring y sigue el punto amarillo. Va más rápido y más lento.
+Final line-up: the right moment	Fila final: el momento justo
+Your dog can look its best only for a short time. Save its strength for the judge.	Tu perro solo puede lucir perfecto un rato corto. Guarda sus fuerzas para el juez.
+Hold Show when the judge comes to your dog. Let go when the judge moves on, so that your dog can rest.	Mantén Mostrar cuando el juez llegue a tu perro. Suelta cuando se vaya, para que descanse.
+Final line-up: friend or trouble	Fila final: amigo o molestia
+The crowd is loud. Some things make your dog happy, others upset it.	El público hace ruido. Unas cosas alegran a tu perro y otras lo molestan.
+Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.	Toca solo lo que molesta a tu perro: 🐈 🎈 📢. No toques 👏 ❤️ 📷.
+Tap only what upsets your dog	Toca solo lo que molesta a tu perro
+Ring book	Libro del ring
+Ring book · {0} of 54 ★	Libro del ring · {0} de 54 ★
+Stars: <b>{0} of 54</b>. Every new star gives 3 bones. Other shows have other games.	Estrellas: <b>{0} de 54</b>. Cada estrella nueva da 3 huesos. Otras exposiciones tienen otros juegos.
+not played yet	aún sin jugar
+best result: {0}	mejor resultado: {0}
+Back to the shows	Volver a las exposiciones
+New stars: +{0} 🦴	Estrellas nuevas: +{0} 🦴
+New	Nuevo
+Set pair	Colocar par
+Hold: calm	Mantén: calma
+Hold: show	Mantén: mostrar
+All out!	¡Todos fuera!
+1 of 2 · Drag the burrs away from your dog	1 de 2 · Arrastra los cardos lejos del perro
+2 of 2 · Rub your dog in circles	2 de 2 · Frota a tu perro en círculos
+Shine {0}% · {1} s	Brillo {0}% · {1} s
+Burrs left: {0} · {1} s	Cardos restantes: {0} · {1} s
+Smooth!	¡Suave!
+Wrong way	Dirección equivocada
+Brush the way of the arrow	Cepilla en la dirección de la flecha
+Perfect pair!	¡Par perfecto!
+Front pair · {0} of {1}	Par delantero · {0} de {1}
+Back pair · {0} of {1}	Par trasero · {0} de {1}
+Both markers in the green	Las dos marcas en el verde
+It stood well! Your dog is restless	¡Estaba bien! Tu perro se inquieta
+Keep all four legs in place	Mantén las cuatro patas en su sitio
+{0} s · score {1}	{0} s · resultado {1}
+{0} s · right {1} of {2}	{0} s · aciertos {1} de {2}
+Let go in the green	Suelta en el verde
+Press and hold	Pulsa y mantén
+Right!	¡Correcto!
+No, it was: {0}	No, era: {0}
+Head	Cabeza
+Belly	Barriga
+Too slow	Demasiado lento
+Watch the judge	Mira al juez
+Now you: the same order	Ahora tú: el mismo orden
+Round {0} of 3 · {1} of {2}	Ronda {0} de 3 · {1} de {2}
+Slow!	¡Lento!
+Fast!	¡Rápido!
+Trot!	¡Trote!
+The judge wants: slow	El juez quiere: lento
+The judge wants: fast	El juez quiere: rápido
+The judge wants: trot	El juez quiere: trote
+STOP!	¡ALTO!
+STOP: let go and wait	ALTO: suelta y espera
+Not this one	Este no
+Remember the order	Recuerda el orden
+Lead your dog in the same order	Lleva a tu perro en el mismo orden
+The judge shows you the numbers again	El juez te enseña otra vez los números
+Cones {0} of {1} · {2} s	Conos {0} de {1} · {2} s
+Circle	Círculo
+Figure eight	Ocho
+Zigzag	Zigzag
+Square	Cuadrado
+strength of your dog	fuerzas de tu perro
+Your dog is tired, let it rest	Tu perro está cansado, déjalo descansar
+Beautiful! The judge is looking	¡Precioso! El juez está mirando
+👁 The judge is here: hold!	👁 El juez está aquí: ¡mantén!
+The judge is not here: let go	El juez no está aquí: suelta
+Rest until the judge comes	Descansa hasta que llegue el juez
+That was a friend!	¡Ese era un amigo!
+Topline	Lomo
 `;

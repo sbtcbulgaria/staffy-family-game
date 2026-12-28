@@ -96,6 +96,7 @@ button{font-family:inherit}
 .li button{border:0;border-radius:10px;padding:8px 12px;font-weight:700;background:#1f9d55;color:#fff}
 #meter{height:16px;border-radius:8px;background:#f2f5f2;position:relative;overflow:hidden;margin:8px 0}
 #meter .z{position:absolute;top:0;bottom:0;background:#bfe8cd}#meter.big{height:26px;border-radius:13px;border:2px solid #1b2a20}#meter.big .z{background:#7fd39b}#meter.big .m{width:10px;border-radius:5px;background:#e05a47;box-shadow:0 0 0 2px #fff}.mlab{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#5d6d62;margin-top:-4px}.mlab b{color:#17804a}
+.legb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.legb button{border:2px solid #d6e2da;background:#fff;border-radius:13px;padding:8px 8px 10px;min-height:56px;font-weight:700;font-size:13px;color:#1b2a20;touch-action:none}.legb i{display:block;height:9px;border-radius:5px;background:#eef2ef;overflow:hidden;margin-top:6px}.legb i b{display:block;height:100%;width:0}
 #meter .m{position:absolute;top:-2px;bottom:-2px;width:6px;border-radius:3px;background:#1b2a20}
 .nv{display:flex;gap:8px;font-size:12px;font-weight:700}.nv div{flex:1}.nv i{display:block;height:7px;border-radius:4px;background:#f2f5f2;margin-top:3px;overflow:hidden}.nv i b{display:block;height:100%;background:#e05a47}
 #tgr{position:relative;height:34px;border-radius:17px;margin:8px 0;background:linear-gradient(90deg,#bfe8cd 12%,#f2f5f2 12% 49%,#1b2a20 49% 51%,#f2f5f2 51% 88%,#ffd2ca 88%)}#tgr i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-style:normal;font-size:26px}
@@ -127,7 +128,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='28.12-1',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='28.12-3',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
@@ -614,7 +615,7 @@ function animDog(d,dt,moving,run,t){
  if(d.sk)skPose(d)}
 
 const me=makeDog(LOOK,FEM);scene.add(me.root);me.root.position.set(2,0,-16.5);
-if(location.search.includes('test'))window.__t={lvup:()=>award(LVPTS[lv()]-ST.pts),miss:()=>LX.missing(),sheet:h=>sheet(h),fx:t=>fx(t),guide:()=>guide(),q:{get:()=>({qi,off:qS.off,pr:R.getPixelRatio(),sh:sun.castShadow?sun.shadow.mapSize.x:0}),step:ms=>qStep(ms),mode:m=>{ST.qm=m;qMode()}},snd:SND,tug:{start:i=>startTug(bots[i||0]),st:()=>TG&&{v:TG.v,s:TG.go>0?'wait':TG.st,done:!!TG.done},card:i=>dogCard(bots[i||0])},ui:{ring:()=>openRingSheet(),play:k=>openPlay(k),chat:()=>openChat(),map:()=>openBigMap(),mode:()=>mode,lv:()=>lv(),titles:()=>ST.titles,champ:()=>!!ST.champ,run:()=>RUN},tp:(x,z)=>{target=null;me.root.position.set(x,0,z)},race:()=>{if(!RC2)return null;const p=RC2.list.find(q=>q.me),o=RC2.obs[p.oi];return{g:RC2.g,go:RC2.go,t:RC2.t,m:RC2.m,lp:RC2.lp,x:p.x,z:p.z,y:p.y,v:p.v,close:p.close,got:RC2.got,clean:RC2.clean,nobs:RC2.obs.length,next:o?{x:OBX(o),t:o.t}:null,tgt:RC2.tgt&&[RC2.tgt.x,RC2.tgt.z],fin:p.fin}},rg:()=>RG?Object.assign({id:RG.id,t:RG.t,fin:RG.fin,ml:(document.querySelector('#meter .m')||{style:{}}).style.left,nm:[...document.querySelectorAll('#meter')].map(e=>(e.parentElement.id||e.parentElement.className)+':'+e.getBoundingClientRect().width+':'+e.querySelector('.m').getBoundingClientRect().x).join(';'),meY:me.root.position.y,feet:(()=>{const b=new THREE.Box3().setFromObject(me.body);return+b.min.y.toFixed(2)})()},STAGE[RG.id].probe?STAGE[RG.id].probe(RG):{}):null,stageWin:v=>{if(RG&&!RG.fin)stageDone(v||95)},crown:()=>!!me.crown,lureTo:()=>{if(RC2&&RC2.lp)RC2.tgt=new THREE.Vector3(RC2.lp.x,0,RC2.lp.z)},st:()=>ST,meet:()=>startMeet(bots[0]),ctx:()=>CX.k,goal:()=>goal(),
+if(location.search.includes('test'))window.__t={lvup:()=>award(LVPTS[lv()]-ST.pts),miss:()=>LX.missing(),sheet:h=>sheet(h),fx:t=>fx(t),guide:()=>guide(),q:{get:()=>({qi,off:qS.off,pr:R.getPixelRatio(),sh:sun.castShadow?sun.shadow.mapSize.x:0}),step:ms=>qStep(ms),mode:m=>{ST.qm=m;qMode()}},snd:SND,tug:{start:i=>startTug(bots[i||0]),st:()=>TG&&{v:TG.v,s:TG.go>0?'wait':TG.st,done:!!TG.done},card:i=>dogCard(bots[i||0])},ui:{ring:()=>openRingSheet(),play:k=>openPlay(k),chat:()=>openChat(),map:()=>openBigMap(),mode:()=>mode,lv:()=>lv(),titles:()=>ST.titles,champ:()=>!!ST.champ,run:()=>RUN},tp:(x,z)=>{target=null;me.root.position.set(x,0,z)},race:()=>{if(!RC2)return null;const p=RC2.list.find(q=>q.me),o=RC2.obs[p.oi];return{g:RC2.g,go:RC2.go,t:RC2.t,m:RC2.m,lp:RC2.lp,x:p.x,z:p.z,y:p.y,v:p.v,close:p.close,got:RC2.got,clean:RC2.clean,nobs:RC2.obs.length,next:o?{x:OBX(o),t:o.t}:null,tgt:RC2.tgt&&[RC2.tgt.x,RC2.tgt.z],fin:p.fin}},ringTry:(id,v,t)=>{RUN={t:t||0,s:0,vs:ST6.map(()=>v).join(''),r:0,i:ST6.indexOf(id),sc:Array(ST6.indexOf(id)).fill(80),ev:null,opp:mkOpp(0,TIERS[t||0].size-1,t||0)};closeSheet();stageIntro()},ringProbe:()=>RG&&!RG.fin&&RG.S.probe(RG),rg:()=>RG?Object.assign({id:RG.id,t:RG.t,fin:RG.fin,ml:(document.querySelector('#meter .m')||{style:{}}).style.left,nm:[...document.querySelectorAll('#meter')].map(e=>(e.parentElement.id||e.parentElement.className)+':'+e.getBoundingClientRect().width+':'+((e.querySelector('.m')||e).getBoundingClientRect().x)).join(';'),meY:me.root.position.y,feet:(()=>{const b=new THREE.Box3().setFromObject(me.body);return+b.min.y.toFixed(2)})()},RG.S.probe?RG.S.probe(RG):{}):null,stageWin:v=>{if(RG&&!RG.fin)stageDone(v||95)},crown:()=>!!me.crown,lureTo:()=>{if(RC2&&RC2.lp)RC2.tgt=new THREE.Vector3(RC2.lp.x,0,RC2.lp.z)},st:()=>ST,meet:()=>startMeet(bots[0]),ctx:()=>CX.k,goal:()=>goal(),
  scr:i=>{const b=bots[i];b.idle=9;b.tx=b.root.position.x;b.tz=b.root.position.z;const v=b.root.position.clone();v.y=.4;v.project(cam);const r=cv.getBoundingClientRect();return[r.left+(v.x+1)/2*r.width,r.top+(1-v.y)/2*r.height]},
  botAt:(i,x,z)=>{const b=bots[i];b.root.position.set(x,0,z);b.tx=x;b.tz=z;b.idle=99},
  treeOp:()=>{const t=CX.t;return t?t.mats[0].opacity:null},tree:i=>[trees[i].x,trees[i].z],ntrees:()=>trees.length,
@@ -1052,6 +1053,27 @@ const STG={
  gait:['Group gait','The class goes round the ring together, anticlockwise, dog on your left. The judge wants a steady, even trot and a safe gap to the dog in front.','cond','Hold the button to trot faster, let go to slow down. Keep the marker in the green, above all when the judge is watching you.'],
  pattern:['Individual movement','Each dog moves alone. The judge asks for a pattern (down and back, triangle or L) to see how your dog moves coming, going and from the side.','cond','Put your finger on the ring and lead your dog after the yellow dot along the line.'],
  line:['Final line-up','The whole class stands in a line and the judge walks along it one last time before placing the dogs. Your dog has to stand alert and look keen.','focus','Tap Bait to keep your dog alert (not too often, or it jumps). Tap anything that distracts it.']};
+// every ring game has three versions, played in a different way: [name, what happens, how to play]. Version 0 is STG itself
+const STV={
+ groom1:['Grooming: burrs','Your dog ran through the bushes! Burrs are stuck in the coat. Take them out before the class, then make the coat shine.','Drag every burr away from your dog. Then rub your dog in circles until it shines.'],
+ groom2:['Grooming: the right way','The coat lies flat only when the brush goes the right way. The judge sees every hair.','Swipe in the direction of the arrow. Be quick: the arrow does not wait long.'],
+ stack1:['Stacking: in pairs','An experienced handler sets two legs at once: first the front pair, then the back pair.','Two markers move. Tap Set pair when both are in the green.'],
+ stack2:['Stacking: slippery grass','The grass is wet and the legs slide apart. Keep your dog standing square until the judge has passed.','Tap a leg when it turns orange. Do not touch a leg that stands well: your dog gets restless.'],
+ table1:['Table exam: hold still','This judge takes the time that is needed. Your dog has to stand still during every check.','Press and hold Calm while the circle fills. Let go when it reaches the green line.'],
+ table2:['Table exam: what comes next','The judge touches your dog in a certain order. A good handler remembers it and gets the dog ready.','Watch where the judge touches your dog. Then tap the same places in the same order.'],
+ gait1:['Group gait: change of pace','The judge wants to see every pace: slow, trot and fast.','The green moves when the judge calls a new pace. Follow it with the button.'],
+ gait2:['Group gait: stop and go','The judge raises a hand and the whole class has to stop at once.','Hold the button to trot in the green. When you see STOP let go at once, and wait for GO.'],
+ pattern1:['Individual movement: from memory','The judge shows the way only once. After that you go alone.','Remember the numbers. When they disappear, lead your dog from cone to cone in the same order.'],
+ pattern2:['Individual movement: big figures','This judge wants more than a triangle: a circle, a figure eight, a zigzag. The pace changes on the way.','Put your finger on the ring and follow the yellow dot. It goes faster and slower.'],
+ line1:['Final line-up: the right moment','Your dog can look its best only for a short time. Save its strength for the judge.','Hold Show when the judge comes to your dog. Let go when the judge moves on, so that your dog can rest.'],
+ line2:['Final line-up: friend or trouble','The crowd is loud. Some things make your dog happy, others upset it.','Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.']};
+const stT=(id,v)=>v?STV[id+v]:[STG[id][0],STG[id][1],STG[id][3]],ST6=['groom','gait','stack','table','pattern','line'];
+// which version is played at which show, in the order of ST6; the later rounds take the next versions
+const PLAN=[['000000','101010','020101'],['212121','120212','201022','112101'],['222212']];
+function verOf(id){const p=RUN.vs||(PLAN[RUN.t]||[])[RUN.s]||'000000',r=RUN.r;return((+p[ST6.indexOf(id)]||0)+(id=='gait'?[0,1,0,2][r]:id=='line'?[0,1,0,2][r]:r?1:0))%3}
+// the ring book: up to three stars for each of the 18 games
+const starsOf=v=>v>=95?3:v>=80?2:v>=60?1:0,bookN=()=>Object.values(ST.rb||{}).reduce((a,b)=>a+starsOf(b),0),stars3=n=>'★'.repeat(n)+'☆'.repeat(3-n);
+function ringBook(){const B=ST.rb||{};sheet('<h2>Ring book</h2><p>Stars: <b>'+bookN()+' of 54</b>. Every new star gives 3 bones. Other shows have other games.</p>'+ST6.map(id=>[0,1,2].map(v=>{const b=B[id+v],n=starsOf(b||0);return'<div class="li '+(n==3?'done':b==null?'off':'')+'"><div class="n">'+(b==null?'?':n)+'</div><div class="t">'+stT(id,v)[0]+'<small>'+(b==null?'not played yet':'best result: '+b)+'</small></div><b style="color:#b88400;letter-spacing:2px">'+stars3(n)+'</b></div>'}).join('')).join('')+'<button class="btn" id="rb-b">← Back to the shows</button><button class="btn alt" data-x>Close</button>');$('#rb-b').onclick=()=>{closeSheet();openRingSheet()}}
 // the order of a real class: grooming before the ring, go round together, stand in a row, table exam, individual movement, final line-up
 const ROUNDS=[{n:'Class',st:['groom','gait','stack','table','pattern','line'],m:1},{n:'Best of Sex',st:['gait','line'],m:1.5},{n:'Best of Breed',st:['stack','line'],m:2},{n:'Best in Show',st:['gait','line'],m:3}];
 const EVENTS=[{id:'rain',n:'Rain this morning',d:'More mud on the coat.'},{id:'cat',n:'A cat in the crowd',d:'More distractions in the line-up.'},{id:'nerv',n:'Nervous before the ring',d:'The table exam is faster.'},{id:'cheer',n:'The crowd loves you',d:'+5 to every round.'}];
@@ -1126,14 +1148,16 @@ function openRingSheet(){if(mode!='walk')return;
  let h=`<h2>Show Ring</h2>`;
  if(olv()<RINGLV[0])h+=`<p>The ring opens at level <b>${RINGLV[0]}</b>. You are level ${lv()}.</p>`;
  else{h+=statBars()+`<p style="font-size:12px">Your dog's stats count 40% of every round. Condition: Sports Arena · Coat: grooming · Focus: Bone Drop · Bond: playing with dogs.</p>`;
+  h+=`<button class="btn alt" data-book="1">📖 Ring book · ${bookN()} of 54 ★</button>`;
   TIERS.forEach((T,t)=>{const open=(t==0||OPENALL||ST.titles[t-1])&&olv()>=RINGLV[t],w=tierWins(t);
    h+=`<h3 style="margin-top:12px">${T.n} <small style="font-weight:500;color:#5d6d62">${ST.titles[t]?'✓ '+T.title:!open?(olv()<RINGLV[t]?'opens at level '+RINGLV[t]:'become '+TIERS[t-1].title+' first'):t==2?'win Best in Show → Champion':`${w}/${T.need} ${T.unit} → ${T.title}`}</small></h3>`;
    if(open)h+=T.shows.map(([n,j],s)=>{const id=t+'-'+s,won=ST.car.won[id],cur=RUN&&RUN.t==t&&RUN.s==s;
     return`<div class="li ${won?'done':''}"><div class="n">${won?'✓':s+1}</div><div class="t">${n}<small>Judge ${JUDGES[j].n} · ${STATN[JUDGES[j].like]} counts double${cur?` · <b style="color:#17804a">checkpoint: ${rname(RUN.r)}, stage ${RUN.i+1}</b>`:''}</small></div>${cur?`<button data-c="1">Continue</button><button data-k="${t},${s}" style="margin-left:4px">Over</button>`:`<button data-k="${t},${s}">${won?'Again':'Enter'}</button>`}</div>`}).join('')});
   if(ST.champ)h+=`<p><b>You are a Champion.</b> Every game still earns points for the rankings and your team.</p>`}
  h+=`<button class="btn alt" data-x>Close</button>`;sheet(h);
- $('#sin').onclick=e=>{if(e.target.closest('[data-c]')){closeSheet();stageIntro();return}const b=e.target.closest('[data-k]');if(b){const[t,s]=b.dataset.k.split(',').map(Number);newShow(t,s)}}}
-function newShow(t,s){RUN={t,s,r:0,i:0,sc:[],ev:Math.random()<.5?pk(EVENTS).id:null,opp:mkOpp(0,TIERS[t].size-1,t)};saveRun();showIntro()}
+ $('#sin').onclick=e=>{if(e.target.closest('[data-book]')){ringBook();return}if(e.target.closest('[data-c]')){closeSheet();stageIntro();return}const b=e.target.closest('[data-k]');if(b){const[t,s]=b.dataset.k.split(',').map(Number);newShow(t,s)}}}
+// a show that is already won gets a new mix of games every time
+function newShow(t,s){RUN={t,s,vs:ST.car.won[t+'-'+s]?ST6.map(()=>rI(0,2)).join(''):null,r:0,i:0,sc:[],ev:Math.random()<.5?pk(EVENTS).id:null,opp:mkOpp(0,TIERS[t].size-1,t)};saveRun();showIntro()}
 function showIntro(){const{T,n,J}=showOf(RUN),E=EVENTS.find(e=>e.id==RUN.ev),R=rival();
  sheet(`<h2>${n}</h2><p>${T.n} · ${RUN.opp.length+1} dogs in your class</p>
  <div class="li"><div class="n">⚖️</div><div class="t">Judge: ${J.n}<small>${J.d}. ${STATN[J.like]} counts double.</small></div></div>
@@ -1143,9 +1167,9 @@ function showIntro(){const{T,n,J}=showOf(RUN),E=EVENTS.find(e=>e.id==RUN.ev),R=r
  <button class="btn" id="ri-go">Start with dogs from the park</button><button class="btn" id="ri-ppl">Wait for people online (lobby)</button><button class="btn alt" data-x>Later</button>`,true);
  $('#ri-go').onclick=()=>{closeSheet();stageIntro()};
  $('#ri-ppl').onclick=()=>{closeSheet();PK='ring';openLobby()}}
-function ringPeople(L){const ppl=L.filter(p=>!p.me);RUN.opp=mkOpp(0,TIERS[RUN.t].size-1,RUN.t,ppl);RUN.people=ppl.map(p=>p.n);saveRun();stageIntro()}
-function stageIntro(prev){if(!RUN)return;const R=ROUNDS[RUN.r],id=R.st[RUN.i],[n,d,,how]=STG[id];
- sheet(`<h2>${rname(RUN.r)} · stage ${RUN.i+1} of ${R.st.length}</h2>${prev!=null?`<p>Previous stage: <b>${prev}/100</b> · ✓ Checkpoint saved</p>`:''}${RUN.i==0&&RUN.r>0?`<p>${RUN.opp.length+1} dogs in this round.</p>`:''}<h3>${n}</h3><p>${d}</p><p style="background:#e8f6ee;border-radius:12px;padding:10px 12px;color:#17804a;font-weight:700">👉 ${how}</p><button class="btn" id="st-go">Start</button><button class="btn alt" id="st-later">Later</button>`,true);
+function ringPeople(L){RUN.vs=null;const ppl=L.filter(p=>!p.me);RUN.opp=mkOpp(0,TIERS[RUN.t].size-1,RUN.t,ppl);RUN.people=ppl.map(p=>p.n);saveRun();stageIntro()}
+function stageIntro(prev){if(!RUN)return;const R=ROUNDS[RUN.r],id=R.st[RUN.i],v=verOf(id),[n,d,how]=stT(id,v),nw=!(ST.rb&&ST.rb[id+v]!=null);
+ sheet(`<h2>${rname(RUN.r)} · stage ${RUN.i+1} of ${R.st.length}</h2>${prev!=null?`<p>Previous stage: <b>${prev}/100</b> · ✓ Checkpoint saved</p><p style="color:#b88400;font-weight:700"><span style="letter-spacing:3px">${stars3(starsOf(prev))}</span>${RUN.ns?` <span>New stars: +${RUN.ns*3} 🦴</span>`:''}</p>`:''}${RUN.i==0&&RUN.r>0?`<p>${RUN.opp.length+1} dogs in this round.</p>`:''}<h3>${n}${nw?' <span style="background:#f5b301;color:#1b2a20;border-radius:8px;padding:2px 8px;font-size:12px;vertical-align:2px">New</span>':''}</h3><p>${d}</p><p style="background:#e8f6ee;border-radius:12px;padding:10px 12px;color:#17804a;font-weight:700">👉 ${how}</p><button class="btn" id="st-go">Start</button><button class="btn alt" id="st-later">Later</button>`,true);
  $('#st-go').onclick=()=>{closeSheet();runStage(id)};$('#st-later').onclick=()=>{roomNow='';closeSheet();ringExit()};guardBtns()}
 function guardBtns(){const bs=[...document.querySelectorAll('#sin button')];bs.forEach(b=>b.disabled=true);setTimeout(()=>bs.forEach(b=>b.disabled=false),700)}
 
@@ -1167,15 +1191,15 @@ function runStage(id){if(!RUN)return;mode='ring3';me.act=null;me.body.rotation.s
  if(!myH){myH=makePerson(HAND);scene.add(myH.root)}myH.root.visible=true;
  if(!judge){judge=makePerson(JUDGE);scene.add(judge.root)}judge.root.visible=true;
  const opp=RUN.opp.map((o,i)=>{const d=makeDog(o.L,!!o.fem);scene.add(d.root);const h=makePerson(o.H);ringG.add(h.root);return Object.assign({},o,{d,h})});
- RG={id,t:0,opp,fin:false,k:RUN.t};rovSize();rov.classList.add('on');
+ {const v=verOf(id);RG={id,v,S:STAGE[id+(v||'')],t:0,opp,fin:false,k:RUN.t}}rovSize();rov.classList.add('on');
  // back row: the other dogs wait with their handlers
  const backRow=()=>opp.forEach((o,i)=>{const x=-3.2+i*(6.4/Math.max(1,opp.length-1||1));placeDog(o.d,x,RC.z+3.6,Math.PI/2);o.h.root.position.set(x-.2,0,RC.z+4.5);o.h.root.rotation.y=Math.PI});
  judge.root.position.set(2.6,0,RC.z+1.2);judge.root.rotation.y=-Math.PI/2;
- const S=STAGE[id];backRow();$('#sbox').innerHTML='';$('#sp').textContent=STG[id][1];S.init(RG);
- $('#st').textContent=`${rname(RUN.r)} · ${STG[id][0]}`;$('#stap').textContent=S.btn||'Tap';$('#stap').style.display=S.btn===null?'none':'';$('#showp').classList.add('on')}
+ const S=RG.S;backRow();$('#sbox').innerHTML='';$('#sp').textContent=stT(id,RG.v)[1];S.init(RG);
+ $('#st').textContent=`${rname(RUN.r)} · ${stT(id,RG.v)[0]}`;$('#stap').textContent=S.btn||'Tap';$('#stap').style.display=S.btn===null?'none':'';$('#showp').classList.add('on')}
 function stageDone(score){if(!RG||RG.fin)return;RG.fin=true;score=Math.max(0,Math.min(100,Math.round(score)));if(RG.extra){RG.extra.forEach(o=>scene.remove(o));scrap(...RG.extra);RG.extra=null}
  const g0=RG;setTimeout(()=>{if(RG!==g0)return;rov.classList.remove('on');rg.clearRect(0,0,innerWidth,innerHeight);$('#showp').classList.remove('on');$('#stap').style.display='';
-  const R=ROUNDS[RUN.r];if(R.st[RUN.i]=='groom')gain({coat:1});RUN.sc.push(score);RUN.i++;
+  const R=ROUNDS[RUN.r];if(R.st[RUN.i]=='groom')gain({coat:1});{const B=ST.rb=ST.rb||{},k=g0.id+g0.v,n=Math.max(0,starsOf(score)-starsOf(B[k]||0));B[k]=Math.max(B[k]||0,score);RUN.ns=n;if(n)award(0,n*3)}RUN.sc.push(score);RUN.i++;
   if(RUN.i<R.st.length){saveRun();stageIntro(score)}else roundResult()},700)}
 function myRoundScore(){const R=ROUNDS[RUN.r],J=showOf(RUN).J;let a=0,w=0;RUN.sc.forEach((s,i)=>{const k=STG[R.st[i]][2]==J.like?2:1;a+=s*k;w+=k});
  let sa=0,sw=0;Object.keys(STATN).forEach(k=>{const m=k==J.like?2:1;sa+=ST.stat[k]*m;sw+=m});
@@ -1216,11 +1240,11 @@ crownOn();
 function ringTidy(){ringClear();if(RG&&RG.extra){RG.extra.forEach(o=>scene.remove(o));scrap(...RG.extra)}me.root.position.y=0;legPose(me);RG=null}
 function ringExit(){roomNow='';ringTidy();rov.classList.remove('on');$('#showp').classList.remove('on');if(myH)myH.root.visible=false;if(judge)judge.root.visible=false;backBots();me.act=null;me.root.position.set(RIN.x,0,ROUT.z-1);me.yaw=Math.PI;mode='walk';lastG='';goalUI()}
 // a tap on the screen or on the button goes to the stage
-rov.addEventListener('pointerdown',e=>{if(!RG||RG.fin)return;const S=STAGE[RG.id];RG.ptr=true;S.down&&S.down(RG,e.clientX,e.clientY)});
-rov.addEventListener('pointermove',e=>{if(!RG||RG.fin||!RG.ptr)return;const S=STAGE[RG.id];S.move&&S.move(RG,e.clientX,e.clientY)});
-addEventListener('pointerup',()=>{if(!RG)return;RG.ptr=false;const S=STAGE[RG.id];S.up&&S.up(RG)});
-$('#stap').addEventListener('pointerdown',e=>{if(!RG||RG.fin)return;e.preventDefault();const S=STAGE[RG.id];S.tap&&S.tap(RG)});
-for(const ev of['pointerup','pointercancel','pointerleave'])$('#stap').addEventListener(ev,()=>{if(!RG||RG.fin)return;const S=STAGE[RG.id];S.rel&&S.rel(RG)});
+rov.addEventListener('pointerdown',e=>{if(!RG||RG.fin)return;const S=RG.S;RG.ptr=true;S.down&&S.down(RG,e.clientX,e.clientY)});
+rov.addEventListener('pointermove',e=>{if(!RG||RG.fin||!RG.ptr)return;const S=RG.S;S.move&&S.move(RG,e.clientX,e.clientY)});
+addEventListener('pointerup',()=>{if(!RG)return;RG.ptr=false;const S=RG.S;S.up&&S.up(RG)});
+$('#stap').addEventListener('pointerdown',e=>{if(!RG||RG.fin)return;e.preventDefault();const S=RG.S;S.tap&&S.tap(RG)});
+for(const ev of['pointerup','pointercancel','pointerleave'])$('#stap').addEventListener(ev,()=>{if(!RG||RG.fin)return;const S=RG.S;S.rel&&S.rel(RG)});
 function ringCam(px,py,pz,lx,ly,lz){RG.cam=[px,py,pz,lx,ly,lz]}
 // camera far enough that halfW metres fit across the screen, whatever the phone
 function fitCam(cx,cy,cz,halfW,ang){const hf=2*Math.atan(Math.tan(cam.fov*Math.PI/360)*Math.max(.3,cam.aspect));const d=halfW/Math.tan(hf/2)*1.1;ringCam(cx,cy+d*Math.sin(ang),cz-d*Math.cos(ang),cx,cy,cz)}
@@ -1278,40 +1302,41 @@ const STAGE={
    const w=new THREE.Vector3();me.head.getWorldPosition(w);const[x,y]=scr(w),R=26,p=G.tt/G.spd,r=Math.max(3,R*(3-2*p));
    if(G.i<G.N){rg.lineWidth=5;rg.strokeStyle='#1f9d55';rg.beginPath();rg.arc(x,y-40,R,0,7);rg.stroke();rg.lineWidth=3;rg.strokeStyle='#fff';rg.beginPath();rg.arc(x,y-40,r,0,7);rg.stroke()}
    $('#sbox').textContent=`Check ${Math.min(G.i+1,G.N)} of ${G.N}`;if(G.i<G.N){txtC('The judge checks: '+G.names[G.i],innerWidth/2,innerHeight*.2,17,'#1b2a20');txtC('Tap Calm when the circles meet',innerWidth/2,innerHeight*.2+26,13,'#3d4d42')}}},
- gait:{btn:'Hold to trot',init(G){const k=G.k;G.dur=14;G.half=[.12,.1,.08][k];G.pace=.5;G.inz=0;G.tot=0;G.drift=2.2;G.ml=0;G.wnext=2.2;G.watch=0;G.hold=false;G.pull=0;const n=G.opp.length;G.gap=n?1/(n+1):0;G.p=-n*G.gap;G.lead=0;
-  fitCam(0,0,RC.z+.4,6,1.05);$('#sbox').innerHTML='<div id="meter" class="big"><div class="z"></div><div class="m"></div></div><div class="mlab"><span>too slow</span><b>good pace</b><span>too fast</span></div>';const z=$('#sbox .z');z.style.left=((.55-G.half)*100)+'%';z.style.width=(G.half*200)+'%';
-  judge.root.position.set(0,0,RC.z)},
-  probe(G){return{pace:G.pace,half:G.half,watch:G.watch>0,hold:G.hold}},
+ gait:{btn:'Hold to trot',init(G){const k=G.k;G.dur=14;G.c=.55;G.msgs=0;G.half=[.12,.1,.08][k];G.pace=.5;G.inz=0;G.tot=0;G.drift=2.2;G.ml=0;G.wnext=2.2;G.watch=0;G.hold=false;G.pull=0;const n=G.opp.length;G.gap=n?1/(n+1):0;G.p=-n*G.gap;G.lead=0;
+  fitCam(0,0,RC.z+.4,6,1.05);$('#sbox').innerHTML='<div id="meter" class="big"><div class="z"></div><div class="m"></div></div><div class="mlab"><span>too slow</span><b>good pace</b><span>too fast</span></div>';const z=$('#sbox .z');z.style.left=((G.c-G.half)*100)+'%';z.style.width=(G.half*200)+'%';
+  judge.root.position.set(0,0,RC.z);this.first&&this.first(G)},
+  probe(G){return{c:G.c,pace:G.pace,half:G.half,watch:G.watch>0,hold:G.hold}},
   tap(G){G.hold=true},rel(G){G.hold=false},
   at(p){const a=p*Math.PI*2;return[RC.x+Math.sin(a)*4.6,RC.z-Math.cos(a)*4.6,a]},
-  step(G,dt,t){G.t+=dt;G.pace=Math.max(0,Math.min(1,G.pace+(G.hold?.42:-.3)*dt+G.pull*dt));G.drift-=dt;G.ml-=dt;G.wnext-=dt;if(G.watch>0)G.watch-=dt;
+  step(G,dt,t){G.t+=dt;this.pre&&this.pre(G,dt);const stop=G.c==0,grace=G.grace>0;if(grace)G.grace-=dt;if(stop){G.drift=2;G.pull=0;G.wnext=Math.max(G.wnext,1);G.watch=0;if(!G.hold)G.pace=Math.max(0,G.pace-.8*dt)}G.pace=Math.max(0,Math.min(1,G.pace+(G.hold?.42:-.3)*dt+G.pull*dt));G.drift-=dt;G.ml-=dt;G.wnext-=dt;if(G.watch>0)G.watch-=dt;
    if(G.drift<=0){G.drift=rnd2(1.8,3.2);G.pull=pk([.22,-.22]);G.pt=.9;G.msg=G.pull>0?'Your dog pulls ahead!':'Your dog stops to sniff…';G.ml=1.1}
    if(G.pt>0){G.pt-=dt;if(G.pt<=0)G.pull=0}
    if(G.wnext<=0){G.wnext=rnd2(2.6,4.2);G.watch=1.8}
-   const per=1/24;let close=false;G.p+=dt*(.35+G.pace*1.7)*per;
-   const n=G.opp.length;if(n){G.lead+=dt*(.35+.55*1.7)*per;const ahead=G.lead-(n-1)*G.gap;if(ahead-G.p<G.gap*.45){G.p=ahead-G.gap*.45;close=true;if(G.ml<=0){G.msg='Too close to the dog in front!';G.ml=.6}}}
-   const w=G.watch>0?2:1,ok=Math.abs(G.pace-.55)<=G.half&&!close;G.tot+=dt*w;if(ok)G.inz+=dt*w;
-   const put=(d,h,p,run)=>{const[x,z,a]=this.at(p);placeDog(d,x,z,a+Math.PI/2);animDog(d,dt,true,run,t);if(h){h.root.position.set(RC.x+Math.sin(a)*5.4,0,RC.z-Math.cos(a)*5.4);h.root.rotation.y=a+Math.PI/2;animPerson(h,dt,true)}};
+   const per=1/24;let close=false;if(!(stop&&G.pace<.06))G.p+=dt*(.35+G.pace*1.7)*per;
+   const n=G.opp.length;if(n){if(!stop)G.lead+=dt*(.35+G.c*1.7)*per;const ahead=G.lead-(n-1)*G.gap;if(ahead-G.p<G.gap*.45){G.p=ahead-G.gap*.45;close=true;if(G.ml<=0){G.msg='Too close to the dog in front!';G.ml=.6}}}
+   const w=G.watch>0?2:1,ok=(stop?G.pace<.12:Math.abs(G.pace-G.c)<=G.half&&!close);if(!grace){G.tot+=dt*w;if(ok)G.inz+=dt*w}
+   const put=(d,h,p,run)=>{const[x,z,a]=this.at(p);placeDog(d,x,z,a+Math.PI/2);animDog(d,dt,!(stop&&(d!=me||G.pace<.06)),run,t);if(h){h.root.position.set(RC.x+Math.sin(a)*5.4,0,RC.z-Math.cos(a)*5.4);h.root.rotation.y=a+Math.PI/2;animPerson(h,dt,!(stop&&(d!=me||G.pace<.06)))}};
    put(me,myH,G.p,G.pace>.78);G.opp.forEach((o,j)=>put(o.d,o.h,G.lead-j*G.gap,false));judge.root.rotation.y=G.watch>0?-G.p*Math.PI*2:-G.t*.4;
    const m=$('#sbox .m');if(m)m.style.left=`calc(${G.pace*100}% - 5px)`;
    $('#sp').textContent=`${Math.ceil(G.dur-G.t)} s · on pace ${Math.round(G.inz/Math.max(G.tot,.01)*100)}%`;
    if(G.watch>0){txtC('👁 The judge is watching you!',innerWidth/2,innerHeight*.2,18,'#b88400');const jw=judge.root.position.clone();jw.y=2.3;const[jx,jy]=scr(jw);txtC('👁',jx,jy,26,'#1b2a20')}
+   else if(this.say)this.say(G,ok);
    else txtC(ok?'Good pace, keep it':G.pace<.55?'Too slow: hold the button':'Too fast: let go',innerWidth/2,innerHeight*.2,16,ok?'#17804a':'#e05a47');
    if(G.ml>0)txtC(G.msg,innerWidth/2,innerHeight*.2+28,15,'#b88400');
    if(G.t>=G.dur)stageDone(G.inz/G.tot*100)}},
  pattern:{btn:null,init(G){const k=G.k,P={'Triangle':[[-1.8,-2.6],[1.8,-2.6],[0,2.6],[-1.8,-2.6]],'Down and back':[[0,-2.8],[0,2.8],[0,-2.8]],'L-pattern':[[-1.8,-2.6],[1.8,-2.6],[1.8,2.6],[1.8,-2.6],[-1.8,-2.6]]};
-  G.name=pk(Object.keys(P));G.pat=P[G.name].map(([x,z])=>new THREE.Vector3(RC.x+x,0,RC.z+z));G.cum=[0];for(let i=1;i<G.pat.length;i++)G.cum.push(G.cum[i-1]+G.pat[i].distanceTo(G.pat[i-1]));G.L=G.cum[G.cum.length-1];
+  if(this.figs)for(const k in P)delete P[k],Object.assign(P,this.figs());G.name=pk(Object.keys(P));G.pat=P[G.name].map(([x,z])=>new THREE.Vector3(RC.x+x,0,RC.z+z));G.cum=[0];for(let i=1;i<G.pat.length;i++)G.cum.push(G.cum[i-1]+G.pat[i].distanceTo(G.pat[i-1]));G.L=G.cum[G.cum.length-1];
   G.s=-1;G.sp=[1.5,1.8,2.1][k];G.sum=0;G.n=0;G.tg=null;G.dp=G.pat[0].clone();G.dyaw=0;
   placeDog(me,G.dp.x,G.dp.z,0);myH.root.position.set(G.dp.x-.6,0,G.dp.z);judge.root.position.set(RC.x+3.6,0,RC.z+3.4);judge.root.rotation.y=-Math.PI*.75;
   fitCam(0,0,RC.z+.2,3.1,1.25);$('#sp').textContent=`Judge ${showOf(RUN).J.n}: “${G.name}, please.”`},
   probe(G){const g=this.at(G,Math.max(0,G.s));return{s:G.s,L:G.L,ghost:scr(g.p),dog:scr(G.dp),score:G.n?G.sum/G.n:0}},
   at(G,s){let i=1;while(i<G.cum.length-1&&G.cum[i]<s)i++;const a=G.pat[i-1],b=G.pat[i],f=Math.min(1,Math.max(0,(s-G.cum[i-1])/((G.cum[i]-G.cum[i-1])||1)));return{p:a.clone().lerp(b,f),d:b.clone().sub(a).normalize()}},
   down(G,x,y){const q=groundAt(x,y);if(q){G.tg=q;if(G.s<0)G.s=0}},move(G,x,y){const q=groundAt(x,y);if(q)G.tg=q},up(G){G.tg=null},
-  step(G,dt,t){G.t+=dt;if(G.s<0&&G.t>10)G.s=0;if(G.s>=0)G.s=Math.min(G.L,G.s+G.sp*dt);
+  step(G,dt,t){G.t+=dt;if(G.s<0&&G.t>10)G.s=0;if(G.s>=0)G.s=Math.min(G.L,G.s+G.sp*dt*(this.wave?this.wave(G):1));
    const pts=G.pat.map(p=>scr(p));rg.lineCap='round';rg.lineJoin='round';rg.lineWidth=10;rg.strokeStyle='rgba(255,255,255,.75)';rg.beginPath();pts.forEach(([x,y],i)=>i?rg.lineTo(x,y):rg.moveTo(x,y));rg.stroke();
-   rg.lineWidth=3;rg.setLineDash([10,10]);rg.strokeStyle='#1f9d55';rg.beginPath();pts.forEach(([x,y],i)=>i?rg.lineTo(x,y):rg.moveTo(x,y));rg.stroke();rg.setLineDash([]);
-   for(let i=1;i<pts.length;i++){const[a,b]=[pts[i-1],pts[i]],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,an=Math.atan2(b[1]-a[1],b[0]-a[0]);rg.save();rg.translate(mx,my);rg.rotate(an);rg.fillStyle='#1f9d55';rg.beginPath();rg.moveTo(9,0);rg.lineTo(-7,-8);rg.lineTo(-7,8);rg.fill();rg.restore()}
-   const seen=new Set();pts.forEach(([x,y],i)=>{const key=Math.round(x)+','+Math.round(y);if(seen.has(key))return;seen.add(key);rg.fillStyle=i==0?'#1f9d55':'#fff';rg.beginPath();rg.arc(x,y,11,0,7);rg.fill();txtC(i==0?'S':String(i),x,y,11,i==0?'#fff':'#1b2a20')});
+   rg.lineWidth=3;rg.setLineDash([10,10]);rg.strokeStyle='#1f9d55';rg.beginPath();pts.forEach(([x,y],i)=>i?rg.lineTo(x,y):rg.moveTo(x,y));rg.stroke();rg.setLineDash([]);const cv_=pts.length>9;
+   for(let i=1;i<pts.length;i++){if(cv_&&i%6!=3)continue;const[a,b]=[pts[i-1],pts[i]],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,an=Math.atan2(b[1]-a[1],b[0]-a[0]);rg.save();rg.translate(mx,my);rg.rotate(an);rg.fillStyle='#1f9d55';rg.beginPath();rg.moveTo(9,0);rg.lineTo(-7,-8);rg.lineTo(-7,8);rg.fill();rg.restore()}
+   const seen=new Set();pts.forEach(([x,y],i)=>{if(cv_&&i)return;const key=Math.round(x)+','+Math.round(y);if(seen.has(key))return;seen.add(key);rg.fillStyle=i==0?'#1f9d55':'#fff';rg.beginPath();rg.arc(x,y,11,0,7);rg.fill();txtC(i==0?'S':String(i),x,y,11,i==0?'#fff':'#1b2a20')});
    const g=this.at(G,Math.max(0,G.s)),[gx,gy]=scr(g.p),pul=1+Math.sin(G.t*8)*.15;rg.fillStyle='#f5b301';rg.beginPath();rg.arc(gx,gy,12*pul,0,7);rg.fill();rg.strokeStyle='#fff';rg.lineWidth=3;rg.stroke();
    if(G.tg){const dx=G.tg.x-G.dp.x,dz=G.tg.z-G.dp.z,d=Math.hypot(dx,dz);if(d>.08){const st=Math.min(d,3.2*dt);G.dp.x+=dx/d*st;G.dp.z+=dz/d*st;G.dyaw=Math.atan2(dx,dz)}}
    const moving=!!G.tg;placeDog(me,G.dp.x,G.dp.z,G.dyaw);animDog(me,dt,moving,false,t);const sx=Math.cos(G.dyaw),sz=-Math.sin(G.dyaw);myH.root.position.set(G.dp.x+sx*.65,0,G.dp.z+sz*.65);myH.root.rotation.y=G.dyaw;animPerson(myH,dt,moving);
@@ -1338,8 +1363,93 @@ const STAGE={
    txtC(near?'👁 The judge is looking at your dog!':G.att<.45?'Your dog is getting bored: Bait!':'Keep your dog alert',innerWidth/2,innerHeight*.2,16,near?'#b88400':G.att<.45?'#e05a47':'#1b2a20');
    $('#sp').textContent=`${Math.max(0,Math.ceil(G.dur-G.t))} s · score ${Math.round(G.sum/Math.max(G.n,.01)*100)} · tap 🦋🎾🐈 to keep your dog calm`;
    if(G.t>=G.dur){me.root.position.y=0;me.head.rotation.x=0;stageDone(G.sum/G.n*100)}}}};
+const wp3=(x,y,z)=>new THREE.Vector3(me.root.position.x+x,y,z==null?me.root.position.z:z),head2=(t,u,c='#1b2a20')=>{txtC(t,innerWidth/2,innerHeight*.2,17,c);if(u)txtC(u,innerWidth/2,innerHeight*.2+26,13,'#3d4d42')};
+const avg=(a,n)=>a.reduce((x,y)=>x+y,0)/n;
+const gStand=()=>{placeDog(me,0,RC.z-1,Math.PI/2);myH.root.position.set(-.9,0,RC.z-.3);myH.root.rotation.y=Math.PI/2;fitCam(.1,.5,RC.z-1,1.05,.3)};
+Object.assign(STAGE,{
+ /* burrs: pull them out, then shine in circles */
+ groom1:{btn:null,init(G){const k=G.k;gStand();G.lim=[26,24,22][k];G.shine=0;G.job=0;G.bd=[...Array([6,8,10][k]+(RUN.ev=='rain'?2:0))].map((_,i)=>({p:wp3(rnd2(-.48,.5),rnd2(.28,.78)),dx:0,dy:0,on:true}));G.cur=null},
+  size(G){const[cx,cy]=scr(wp3(0,.5)),[ex]=scr(wp3(.6,.5));G.cx=cx;G.cy=cy;G.dw=Math.max(60,Math.abs(ex-cx)*2)},
+  probe(G){this.size(G);return{job:G.job,dog:[G.cx,G.cy],dw:G.dw,b:G.bd.filter(b=>b.on).map(b=>scr(b.p))}},
+  down(G,x,y){G.bx=x;G.by=y;if(G.job)return;let d=44;G.cur=null;G.bd.forEach(b=>{if(!b.on)return;const[a,c]=scr(b.p),q=Math.hypot(a-x,c-y);if(q<d){d=q;G.cur=b}})},
+  move(G,x,y){if(G.job){const d=Math.hypot(x-G.bx,y-G.by);if(Math.hypot(x-G.cx,y-G.cy)<G.dw*.7)G.shine=Math.min(1,G.shine+Math.min(d,40)/(G.dw*[7,9,11][G.k]))}else if(G.cur){G.cur.dx=x-G.bx;G.cur.dy=y-G.by;if(Math.hypot(G.cur.dx,G.cur.dy)>G.dw*.42){G.cur.on=false;G.cur=null;SND.play('pop')}return}G.bx=x;G.by=y},
+  up(G){if(G.cur){G.cur.dx=G.cur.dy=0;G.cur=null}},
+  step(G,dt){G.t+=dt;this.size(G);const n=G.bd.filter(b=>b.on).length;if(!G.job&&!n){G.job=1;flash(G,'All out!','#17804a')}
+   if(!G.job){head2('1 of 2 · Drag the burrs away from your dog');G.bd.forEach(b=>{if(!b.on)return;const[x0,y0]=scr(b.p),x=x0+b.dx,y=y0+b.dy;if(b.dx||b.dy){rg.strokeStyle='#8a6a3a';rg.lineWidth=2;rg.beginPath();rg.moveTo(x0,y0);rg.lineTo(x,y);rg.stroke()}rg.strokeStyle='#dfe8a0';rg.lineWidth=3.5;rg.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4;rg.moveTo(x,y);rg.lineTo(x+Math.cos(a)*19,y+Math.sin(a)*19)}rg.stroke();rg.fillStyle='#8fa63c';rg.beginPath();rg.arc(x,y,12,0,7);rg.fill();rg.strokeStyle='#3c4718';rg.lineWidth=2;rg.stroke()})}
+   else{head2('2 of 2 · Rub your dog in circles');rg.lineWidth=8;rg.strokeStyle='rgba(255,255,255,.6)';rg.beginPath();rg.arc(G.cx,G.cy,G.dw*.62,0,7);rg.stroke();rg.strokeStyle='#f5b301';rg.beginPath();rg.arc(G.cx,G.cy,G.dw*.62,-Math.PI/2,-Math.PI/2+Math.PI*2*G.shine);rg.stroke()}
+   $('#sbox').textContent=(G.job?'Shine '+Math.round(G.shine*100)+'%':'Burrs left: '+n)+' · '+Math.max(0,Math.ceil(G.lim-G.t))+' s';const done=G.shine>=1;if(done||G.t>=G.lim)stageDone(done?74+26*Math.min(1,1.5*(1-G.t/G.lim)):(1-n/G.bd.length)*35+G.shine*35)}},
+ /* swipe the way of the arrow */
+ groom2:{btn:null,init(G){const k=G.k;gStand();G.N=[10,13,16][k];G.each=[2.4,1.9,1.5][k];G.i=0;G.sc=[];G.dirs=k?8:4;this.next(G)},
+  next(G){let d;do d=rI(0,G.dirs-1)*(G.dirs==4?2:1);while(d===G.d);G.d=d;G.tt=0;G.p0=null},
+  probe(G){const[x,y]=scr(wp3(0,.5));return{i:G.i,a:G.d*Math.PI/4,dog:[x,y]}},
+  hit(G,v){G.sc.push(v);flash(G,v>=80?'Smooth!':v>0?'Good':'Wrong way',v>0?'#17804a':'#e05a47');if(v>0)SND.play('pop');G.i++;if(G.i>=G.N){stageDone(avg(G.sc,G.N));return}this.next(G)},
+  down(G,x,y){G.p0=[x,y]},move(G,x,y){if(!G.p0||G.i>=G.N)return;const dx=x-G.p0[0],dy=y-G.p0[1];if(Math.hypot(dx,dy)<55)return;const e=Math.abs(Math.atan2(Math.sin(Math.atan2(dy,dx)-G.d*Math.PI/4),Math.cos(Math.atan2(dy,dx)-G.d*Math.PI/4)));this.hit(G,e<(G.dirs==4?.7:.45)?Math.round(100-35*Math.max(0,G.tt/G.each-.45)/.55):0);G.p0=null},up(G){G.p0=null},
+  step(G,dt){G.t+=dt;G.tt+=dt;if(G.i>=G.N)return;if(G.tt>G.each){this.hit(G,0);if(G.fin)return}const[x,y]=scr(wp3(0,.5)),a=G.d*Math.PI/4,q=(G.t*1.5)%1*16-8;rg.save();rg.translate(x,y);rg.rotate(a);rg.translate(q,0);rg.fillStyle='rgba(255,255,255,.92)';rg.strokeStyle='#17804a';rg.lineWidth=5;rg.lineJoin='round';rg.beginPath();for(const[u,v]of[[-52,-13],[14,-13],[14,-34],[58,0],[14,34],[14,13],[-52,13]])rg.lineTo(u,v);rg.closePath();rg.fill();rg.stroke();rg.restore();
+   rg.lineWidth=6;rg.strokeStyle='rgba(27,42,32,.2)';rg.beginPath();rg.arc(x,y,80,0,7);rg.stroke();rg.strokeStyle='#f5b301';rg.beginPath();rg.arc(x,y,80,-Math.PI/2,-Math.PI/2+Math.PI*2*Math.max(0,1-G.tt/G.each));rg.stroke();head2('Brush the way of the arrow');$('#sbox').textContent='Brush strokes '+G.i+' of '+G.N}},
+ /* two legs at once */
+ stack1:{btn:'Set pair',init(G){const k=G.k;STAGE.stack.init(G);G.i=0;G.zone=[.34,.28,.22][k];G.sp=[2.1,2.6,3.1][k];G.pt=0;G.R=[0,1,0,1].slice(0,k?4:2);G.set=[0,0,0,0];$('#sbox').innerHTML='<div id="meter" class="big"><div class="z"></div><div class="m"></div><div class="m m2" style="background:#2f6fd6"></div></div>';const z=$('#sbox .z');z.style.left=(50-G.zone*50)+'%';z.style.width=(G.zone*100)+'%'},
+  val(G){return[Math.sin(G.t*G.sp),Math.sin(G.t*G.sp+1.5*Math.sin(G.t*.85+1))]},probe(G){return{i:G.i,v:this.val(G),zone:G.zone}},
+  tap(G){if(G.i>=G.R.length)return;const v=this.val(G).map(Math.abs),e=Math.max(...v),ok=e<=G.zone;G.sc.push(ok?Math.round(82+18*(1-e/G.zone)):Math.round(65*(1-avg(v,2))));flash(G,ok?'Perfect pair!':'A bit off',ok?'#17804a':'#b88400');const q=this.val(G),r=G.R[G.i];G.set[G.order[r]]=ok?0:q[0];G.set[G.order[r+2]]=ok?0:q[1];G.i++;G.pt=0;if(G.i>=G.R.length)stageDone(avg(G.sc,G.R.length))},down(G){this.tap(G)},
+  step(G,dt){G.t+=dt;G.pt+=dt;if(G.i>=G.R.length)return;const v=this.val(G),r=G.R[G.i],o=G.set.slice();o[G.order[r]]=v[0];o[G.order[r+2]]=v[1];legPose(me,o.map(x=>x*.5));if(G.pt>12){G.sc.push(15);flash(G,'Too slow','#e05a47');G.i++;G.pt=0;if(G.i>=G.R.length)stageDone(avg(G.sc,G.R.length));return}head2((r?'Back pair':'Front pair')+' · '+(G.i+1)+' of '+G.R.length,'Both markers in the green');const m=document.querySelectorAll('#sbox .m');m.forEach((q,i)=>q.style.left='calc('+(50+v[i]*50)+'% - 5px)')}},
+ /* the legs slide away */
+ stack2:{btn:null,init(G){const k=G.k;STAGE.stack.init(G);G.dur=[14,15,16][k];G.sl=[0,1,2,3].map(i=>rnd2(.05,.35));G.r=G.sl.map(()=>rnd2(.16,.26)*[1,1.25,1.5][k]);G.sg=G.sl.map(()=>Math.random()<.5?1:-1);G.good=0;$('#sbox').innerHTML='<div class="legb">'+G.names.map((n,i)=>'<button data-l="'+i+'"><span>'+n+'</span><i><b></b></i></button>').join('')+'</div>';$('#sbox .legb').addEventListener('pointerdown',e=>{const b=e.target.closest('[data-l]');if(b&&RG==G&&!G.fin){e.preventDefault();this.leg(G,+b.dataset.l)}})},
+  probe(G){return{v:G.sl.slice()}},leg(G,i){if(G.sl[i]<.4){G.sl[i]=.55;flash(G,'It stood well! Your dog is restless','#e05a47')}else{G.sl[i]=0;G.r[i]=rnd2(.16,.3)*[1,1.25,1.5][G.k];G.sg[i]*=-1;SND.play('pop')}},
+  step(G,dt){G.t+=dt;let q=0;G.sl=G.sl.map((v,i)=>{v=Math.min(1,v+G.r[i]*dt);q+=v<.72?1:0;return v});G.good+=q/4*dt;const o=[0,0,0,0];G.sl.forEach((v,i)=>o[G.order[i]]=v*G.sg[i]*.5);legPose(me,o);document.querySelectorAll('#sbox [data-l]').forEach((b,i)=>{const v=G.sl[i],c=v<.4?'#1f9d55':v<.72?'#f08c1a':'#e05a47',f=b.querySelector('i b');f.style.width=v*100+'%';f.style.background=c;b.style.borderColor=v<.4?'#d6e2da':c;b.style.background=v<.4?'#fff':v<.72?'#fff1dd':'#fbe3df'});
+   head2('Keep all four legs in place');$('#sp').textContent=Math.max(0,Math.ceil(G.dur-G.t))+' s · score '+Math.round(G.good/Math.max(.01,G.t)*100);if(G.t>=G.dur)stageDone(G.good/G.t*100)}},
+ /* hold and let go in time */
+ table1:{btn:'Hold: calm',init(G){STAGE.table.init(G);G.f=0;G.on=false;G.wait=0;G.sp=0;this.next(G)},next(G){G.f=0;G.on=false;G.wait=0;G.sp=1/rnd2([1.1,.9,.7][G.k],[2.2,2,1.8][G.k])/(RUN.ev=='nerv'?.8:1);G.goal=.8},
+  probe(G){return{i:G.i,f:G.f,goal:G.goal,on:G.on}},tap(G){if(G.i<G.N&&G.t>.3)G.on=true},down(G){this.tap(G)},up(G){this.rel(G)},rel(G){if(!G.on||G.i>=G.N)return;const e=Math.abs(G.f-G.goal);this.end(G,e<.06?100:Math.max(15,Math.round(100-(e-.06)*230)))},
+  end(G,v){STAGE.table.hit.call(this,G,v);if(!G.fin)this.next(G)},
+  step(G,dt){G.t+=dt;animPerson(judge,dt,false,.9+Math.sin(G.t*3)*.15);me.root.position.y=.8;if(G.i>=G.N)return;if(G.on)G.f+=dt*G.sp;else G.wait+=dt;if(G.f>1.12||G.wait>5){this.end(G,15);if(G.fin)return}
+   const w=new THREE.Vector3();me.head.getWorldPosition(w);const[x,y0]=scr(w),y=y0-46,R=34,A=f=>-Math.PI/2+Math.PI*2*f;rg.lineWidth=10;rg.strokeStyle='rgba(255,255,255,.8)';rg.beginPath();rg.arc(x,y,R,0,7);rg.stroke();rg.strokeStyle='#7fd39b';rg.beginPath();rg.arc(x,y,R,A(G.goal-.06),A(G.goal+.06));rg.stroke();rg.lineWidth=6;rg.strokeStyle=G.f>G.goal+.06?'#e05a47':'#f5b301';rg.beginPath();rg.arc(x,y,R,A(0),A(Math.min(1,G.f)));rg.stroke();
+   head2('The judge checks: '+G.names[G.i],G.on?'Let go in the green':'Press and hold');$('#sbox').textContent='Check '+(G.i+1)+' of '+G.N}},
+ /* remember the order */
+ table2:{btn:null,init(G){STAGE.table.init(G);judge.root.position.set(1.5,0,RC.z-.5);fitCam(.05,1.15,RC.z-1,1.05,.3);G.pl=[['Head',.6,1.76],['Shoulders',.3,1.2],['Topline',-.02,1.5],['Belly',-.12,1.12],['Tail',-.62,1.42]];G.rd=0;G.ok=0;G.all=0;this.round(G)},
+  round(G){const n=[3,4,5][G.k]+(G.rd==2?1:0);G.seq=[];while(G.seq.length<n){const q=rI(0,4);if(q!=G.seq[G.seq.length-1])G.seq.push(q)}G.all+=n;G.ph='show';G.pt=-.6;G.j=0;G.lit=null},
+  at(G,i){return scr(wp3(G.pl[i][1],G.pl[i][2]))},probe(G){return{ph:G.ph,rd:G.rd,next:G.ph=='ask'?this.at(G,G.seq[G.j]):null}},
+  down(G,x,y){if(G.ph!='ask')return;let b=-1,d=60;G.pl.forEach((_,i)=>{const[a,c]=this.at(G,i),q=Math.hypot(a-x,c-y);if(q<d){d=q;b=i}});if(b<0)return;G.lit=[b,.3,b==G.seq[G.j]];if(b==G.seq[G.j]){G.ok++;G.j++;G.pt=0;SND.play('pop');if(G.j>=G.seq.length){flash(G,'Right!','#17804a');this.over(G)}}else{flash(G,'No, it was: '+G.pl[G.seq[G.j]][0],'#e05a47');this.over(G)}},
+  over(G){G.ph='wait';G.pt=0},
+  step(G,dt){G.t+=dt;G.pt+=dt;animPerson(judge,dt,false,G.ph=='show'?1.1:.3);me.root.position.y=.8;const T=[.8,.68,.56][G.k]*(RUN.ev=='nerv'?.85:1);let on=-1;if(G.ph=='show'&&G.pt>=0){const q=Math.floor(G.pt/T);if(q>=G.seq.length){G.ph='ask';G.pt=0}else if(G.pt%T<T*.72)on=G.seq[q]}
+   if(G.ph=='ask'&&G.pt>6){flash(G,'Too slow','#e05a47');this.over(G)}if(G.ph=='wait'&&G.pt>1){G.rd++;if(G.rd>=3){G.ph='end';stageDone(G.ok/G.all*100);return}this.round(G)}if(G.lit&&(G.lit[1]-=dt)<0)G.lit=null;
+   G.pl.forEach((p,i)=>{const[x,y]=this.at(G,i),h=i==on,l=G.lit&&G.lit[0]==i;rg.fillStyle=h?'#f5b301':l?(G.lit[2]?'#1f9d55':'#e05a47'):'rgba(255,255,255,.75)';rg.strokeStyle='#1b2a20';rg.lineWidth=2;rg.beginPath();rg.arc(x,y,h||l?22:15,0,7);rg.fill();rg.stroke()});
+   head2(G.ph=='show'?'Watch the judge':G.ph=='ask'?'Now you: the same order':'','');$('#sbox').textContent='Round '+Math.min(3,G.rd+1)+' of 3 · '+(G.ph=='ask'?G.j:0)+' of '+G.seq.length}},
+ gait1:Object.assign({},STAGE.gait,{first(G){G.dur=18;G.half=[.13,.11,.09][G.k];G.ch=3.5;this.set(G,.55)},set(G,c){G.c=c;G.grace=c==.55&&G.t<1?0:1.1;const z=$('#sbox .z');z.style.left=((c-G.half)*100)+'%';z.style.width=(G.half*200)+'%'},
+  pre(G,dt){G.ch-=dt;if(G.ch<=0){G.ch=rnd2(3.2,4.4);this.set(G,pk([.3,.55,.8].filter(c=>c!=G.c)));flash(G,G.c<.5?'Slow!':G.c>.6?'Fast!':'Trot!','#1b2a20');SND.play('count')}},
+  say(G,ok){head2(G.c<.5?'The judge wants: slow':G.c>.6?'The judge wants: fast':'The judge wants: trot','',ok?'#17804a':'#b88400')}}),
+ gait2:Object.assign({},STAGE.gait,{first(G){G.dur=18;G.ch=rnd2(3,4.5)},
+  pre(G,dt){G.ch-=dt;if(G.ch<=0){if(G.c){G.c=0;G.grace=[1.1,.95,.8][G.k];G.ch=rnd2(2.2,3.4);flash(G,'STOP!','#e05a47');SND.play('lose')}else{G.c=.55;G.grace=1.5;G.ch=rnd2(3,4.8);flash(G,'GO!','#17804a');SND.play('go')}const z=$('#sbox .z');z.style.left=(G.c?(G.c-G.half)*100:0)+'%';z.style.width=(G.c?G.half*200:12)+'%'}},
+  say(G,ok){if(!G.c)head2('✋ STOP: let go and wait','','#e05a47');else head2(ok?'Good pace, keep it':G.pace<G.c?'Too slow: hold the button':'Too fast: let go','',ok?'#17804a':'#e05a47')}}),
+ /* the way from memory */
+ pattern1:{btn:null,init(G){const k=G.k,n=[6,7,8][k];G.cones=[...Array(n)].map((_,i)=>{const a=i/n*Math.PI*2+.3;return new THREE.Vector3(RC.x+Math.sin(a)*2.5,0,RC.z+.2+Math.cos(a)*2.5)});G.seq=[...Array(n).keys()].sort(()=>Math.random()-.5).slice(0,[4,5,6][k]);G.show=[4,4,4][k];G.j=0;G.bad=0;G.last=-1;G.lim=[22,26,30][k];G.go=0;G.tg=null;G.dp=new THREE.Vector3(RC.x,0,RC.z+.2);G.dyaw=Math.PI;
+   placeDog(me,G.dp.x,G.dp.z,0);myH.root.position.set(G.dp.x-.6,0,G.dp.z);judge.root.position.set(RC.x+3.6,0,RC.z+3.4);judge.root.rotation.y=-Math.PI*.75;fitCam(0,0,RC.z+.2,3.1,1.25);G.extra=G.cones.map(p=>{const m=new THREE.Mesh(new THREE.ConeGeometry(.16,.42,12),M('#f08c1a'));m.position.set(p.x,.21,p.z);scene.add(m);return m})},
+  probe(G){return{go:G.t>=G.show,next:G.j<G.seq.length?scr(G.cones[G.seq[G.j]]):null,j:G.j,bad:G.bad}},
+  down(G,x,y){if(G.t<G.show)return;const q=groundAt(x,y);if(q)G.tg=q},move(G,x,y){this.down(G,x,y)},up(G){G.tg=null},
+  step(G,dt,t){G.t+=dt;const run=G.t>=G.show;let mv=false;if(run&&G.tg){const dx=G.tg.x-G.dp.x,dz=G.tg.z-G.dp.z,d=Math.hypot(dx,dz);if(d>.08){const st=Math.min(d,3.4*dt);G.dp.x+=dx/d*st;G.dp.z+=dz/d*st;G.dyaw=Math.atan2(dx,dz);mv=true}}
+   placeDog(me,G.dp.x,G.dp.z,G.dyaw);animDog(me,dt,mv,false,t);myH.root.position.set(G.dp.x+Math.cos(G.dyaw)*.65,0,G.dp.z-Math.sin(G.dyaw)*.65);myH.root.rotation.y=G.dyaw;animPerson(myH,dt,mv);
+   if(run){G.cones.forEach((c,i)=>{if(i!=G.last&&Math.hypot(c.x-G.dp.x,c.z-G.dp.z)<.6){G.last=i;if(G.j>=G.seq.length||G.seq.slice(0,G.j).includes(i))return;if(G.seq[G.j]==i){G.j++;flash(G,'Right!','#17804a');SND.play('pop')}else{G.bad++;flash(G,'Not this one','#e05a47')}}})}
+   const show=!run||G.bad>=3;G.cones.forEach((c,i)=>{const[x,y]=scr(c),q=G.seq.indexOf(i),dn=q>=0&&q<G.j;if(dn||show&&q>=0&&(run||G.t>q*.4)){rg.fillStyle=dn?'#1f9d55':'#f5b301';rg.beginPath();rg.arc(x,y,17,0,7);rg.fill();txtC(String(q+1),x,y,16,'#1b2a20')}});
+   if(!run)head2('Remember the order',Math.ceil(G.show-G.t)+' s');else head2('Lead your dog in the same order',G.bad>=3?'The judge shows you the numbers again':'');$('#sbox').textContent='Cones '+G.j+' of '+G.seq.length+' · '+Math.max(0,Math.ceil(G.lim+G.show-G.t))+' s';
+   const all=G.j>=G.seq.length;if(all||G.t>G.lim+G.show){if(!G.endT)G.endT=G.t;if(G.t-G.endT>.5)stageDone(Math.max(10,G.j/G.seq.length*100-G.bad*12-Math.max(0,(G.endT-G.show)/G.lim-.7)*50))}}},
+ pattern2:Object.assign({},STAGE.pattern,{figs(){const c=(n,f)=>[...Array(n+1)].map((_,i)=>f(i/n*Math.PI*2));return{'Circle':c(28,a=>[Math.sin(a)*2.2,-Math.cos(a)*2.4]),'Figure eight':c(36,a=>[Math.sin(a*2)*1.7,-Math.cos(a)*2.6]),'Zigzag':[[-1.9,-2.6],[1.9,-1.5],[-1.9,-.4],[1.9,.7],[-1.9,1.8],[1.9,2.6]],'Square':[[-1.9,-2.3],[1.9,-2.3],[1.9,2.3],[-1.9,2.3],[-1.9,-2.3]]}},wave:G=>1.1+.45*Math.sin(G.t*1.3)}),
+ /* save the strength for the judge */
+ line1:{btn:'Hold: show',init(G){STAGE.line.init(G);G.dur=20;G.en=1;G.on=false;G.jx=-G.span-.3;G.jd=1;G.stay=0;G.good=0;G.tot=0;G.sv=[.9,1.1,1.3][G.k];$('#sbox').innerHTML='<div id="meter" class="big"><div class="z" style="left:0;width:0"></div></div><div class="mlab"><span>strength of your dog</span></div>'},
+  near(G){return Math.abs(G.jx-me.root.position.x)<.95},probe(G){return{near:this.near(G),en:G.en,on:G.on}},tap(G){G.on=true},rel(G){G.on=false},down(G){G.on=true},up(G){G.on=false},
+  step(G,dt,t){G.t+=dt;const near=this.near(G);if(G.stay>0)G.stay-=dt;else{G.jx+=G.jd*G.sv*dt;if(Math.abs(G.jx)>G.span+.4){G.jd=-Math.sign(G.jx);G.jx=Math.sign(G.jx)*(G.span+.4)}G.look=(G.look||0)-dt;if(near&&G.look<=0){G.stay=rnd2(.9,1.8);G.look=4}else if(!near&&Math.random()<dt*.25){G.stay=rnd2(.4,1);if(Math.random()<.35)G.jd*=-1}}
+   if(G.tired>0)G.tired-=dt;const show=G.on&&G.en>0&&!(G.tired>0);G.en=Math.max(0,Math.min(1,G.en+(show?-[.24,.28,.32][G.k]:.2)*dt));if(show&&G.en<=0)G.tired=1.2;if(near){G.tot+=dt;if(show)G.good+=dt}
+   judge.root.position.x=G.jx;judge.root.rotation.y=G.stay>0?Math.PI*0:G.jd>0?Math.PI/2:-Math.PI/2;animPerson(judge,dt,!(G.stay>0));me.head.rotation.x=show?-.28:.22;me.root.position.y=0;
+   const z=$('#sbox .z');z.style.width=G.en*100+'%';z.style.background=G.en<.25?'#e05a47':'#7fd39b';head2(G.tired>0?'Your dog is tired, let it rest':near?(show?'Beautiful! The judge is looking':'👁 The judge is here: hold!'):show?'The judge is not here: let go':'Rest until the judge comes','',G.tired>0||near&&!show?'#e05a47':show&&!near?'#b88400':'#17804a');
+   $('#sp').textContent=Math.max(0,Math.ceil(G.dur-G.t))+' s · score '+Math.round(G.good/Math.max(.01,G.tot)*100);if(G.t>=G.dur&&(G.tot>1||G.t>30)){me.head.rotation.x=0;stageDone(G.tot?Math.min(100,G.good/G.tot*112):50)}}},
+ /* friend or trouble */
+ line2:{btn:null,init(G){STAGE.line.init(G);$('#sbox').innerHTML='';G.dur=18;G.items=[];G.sp=.6;G.ok=0;G.all=0;G.pops=[];G.run=0},
+  probe(G){return{items:G.items.map(i=>({bad:i.bad,p:scr(i.p)}))}},
+  res(G,it,ok,t){it.dead=true;G.all++;G.ok+=ok?1:0;G.run=ok?G.run+1:0;G.pops.push({p:it.p.clone(),t:ok&&G.run>=5?TR(t)+' ×'+G.run:t,c:ok?'#17804a':'#e05a47',l:1})},
+  down(G,x,y){let b=null,d=46;G.items.forEach(i=>{const[a,c]=scr(i.p),q=Math.hypot(a-x,c-y);if(q<d){d=q;b=i}});if(b){this.res(G,b,b.bad,b.bad?'Easy now!':'That was a friend!');SND.play(b.bad?'pop':'lose')}},
+  step(G,dt,t){G.t+=dt;G.sp-=dt;if(G.sp<=0&&G.t<G.dur-G.life-.2){G.sp=G.every*rnd2(.55,.8);const bad=Math.random()<.58;let p,n=0;do p=new THREE.Vector3(rnd2(-G.span-.3,G.span+.3),rnd2(.5,1.5),RC.z+rnd2(-1.4,-.4));while(n++<12&&G.items.some(i=>i.p.distanceTo(p)<.8));G.items.push({p,bad,e:pk(bad?['🐈','🎈','📢']:['👏','❤️','📷']),l:G.life*1.1,max:G.life*1.1})}
+   G.items.forEach(i=>{i.l-=dt;if(i.l<=0&&!i.dead)this.res(G,i,!i.bad,i.bad?'Distracted!':'Good')});G.items=G.items.filter(i=>!i.dead);judge.root.position.x=Math.sin(G.t*.45)*(G.span+.3);judge.root.rotation.y=Math.cos(G.t*.45)>0?Math.PI/2:-Math.PI/2;animPerson(judge,dt,true);
+   G.items.forEach(i=>{const[x,y]=scr(i.p);rg.fillStyle='rgba(255,255,255,.85)';rg.beginPath();rg.arc(x,y,25,0,7);rg.fill();rg.lineWidth=4;rg.strokeStyle='#5d6d62';rg.beginPath();rg.arc(x,y,25,-Math.PI/2,-Math.PI/2+Math.PI*2*i.l/i.max);rg.stroke();rg.font='27px sans-serif';rg.textAlign='center';rg.textBaseline='middle';rg.fillStyle='#000';rg.fillText(i.e,x,y+1)});
+   G.pops.forEach(q=>{q.l-=dt;const[x,y]=scr(q.p);rg.globalAlpha=Math.max(0,q.l);txtC(q.t,x,y-30-(1-q.l)*20,14,q.c);rg.globalAlpha=1});G.pops=G.pops.filter(q=>q.l>0);head2('Tap only what upsets your dog','🐈 🎈 📢');$('#sp').textContent=Math.max(0,Math.ceil(G.dur-G.t))+' s · right '+G.ok+' of '+G.all;if(G.t>=G.dur)stageDone(G.all?G.ok/G.all*100:50)}}});
 function rnd2(a,b){return a+Math.random()*(b-a)}
-function ring3Step(dt,t){if(mode!='ring3'||!RG||held())return;rg.clearRect(0,0,innerWidth,innerHeight);if(RG.fin)return;const S=STAGE[RG.id];
+function ring3Step(dt,t){if(mode!='ring3'||!RG||held())return;rg.clearRect(0,0,innerWidth,innerHeight);if(RG.fin)return;const S=RG.S;
  if(RG.id!='gait'){RG.opp.forEach(o=>{animDog(o.d,dt,false,false,t);animPerson(o.h,dt,false)});if(RG.id!='pattern')animPerson(myH,dt,false,RG.id=='stack'?.6:null);if(RG.id!='stack'&&RG.id!='pattern')animDog(me,dt,false,false,t)}
  S.step(RG,dt,t);if(RG&&RG.flt>0){RG.flt-=dt;txtC(RG.fl,innerWidth/2,innerHeight*.33,22,RG.flc)}}
 
@@ -1663,10 +1773,9 @@ const ringOf=g=>/^ring-([0-2])-(\d)$/.exec(g),ringNo=g=>{const r=ringOf(g);retur
 const withPeople=()=>!!(LB&&LB.net&&(LB.acc||LB.list.length>1)||mode=='race'&&RC2&&RC2.net&&!RC2.over||mode=='mis'&&MS&&MS.co&&MS.co.net&&!MS.done||RUN&&RUN.room&&RUN.room==roomNow&&!RUN.got&&(mode=='ring3'||sheetOn()));
 const invTell=(i,a)=>NET.room.invite(i.u,NAME,i.r,a).catch(()=>{}),invDrop=i=>{INV=INV.filter(x=>x!=i);invSave();invUI()};
 function netAsked(v,n,k=0){const g=String(v.g||'');
- if(!NET.room.synced()&&k<12){setTimeout(()=>netAsked(v,n,k+1),400);return}if(NET.room.now()-v.t>6e5)return;if(LB&&LB.id&&LB.id==v.r)return; // already there
-
+ if(!NET.room.synced()&&k<12){setTimeout(()=>netAsked(v,n,k+1),400);return}if(NET.room.now()-v.t>6e5)return;
  if(g=='no'||g=='later'){const i=LB&&LB.net&&LB.inv[v.u];if(i){i.s=g;lUI()}fx(n+(g=='no'?' does not want to play now':' comes after the other game'),3200);return}
- if(!GAMES[g]&&!ringOf(g)&&!COOP[g])return;
+ if(!GAMES[g]&&!ringOf(g)&&!COOP[g]||LB&&LB.id&&LB.id==v.r)return; // not a game, or I am already in that room
  // we invited each other to the same game at the same moment: one stays, the other goes there
  if(LB&&LB.net&&LB.g==g&&LB.list.length==1&&LB.inv[v.u]&&LB.inv[v.u].s=='wait'&&NET.me.uid<v.u)return;
  const both=LB&&LB.net&&LB.g==g&&LB.list.length==1&&LB.inv[v.u]&&LB.inv[v.u].s=='wait';

@@ -1656,4 +1656,103 @@ Chase the fox {0} times	Fugărește vulpea de {0} ori
 Catch the fox · {0}/{1}	Prinde vulpea · {0}/{1}
 Hi!	Salut!
 The fisherman saw you! Back to the start	Pescarul te-a văzut! Înapoi la start
+Grooming: burrs	Îngrijire: scaieți
+Your dog ran through the bushes! Burrs are stuck in the coat. Take them out before the class, then make the coat shine.	Câinele tău a alergat prin tufișuri! Are scaieți în blană. Scoate-i înainte de clasă, apoi fă blana să strălucească.
+Drag every burr away from your dog. Then rub your dog in circles until it shines.	Trage fiecare scai departe de câine. Apoi freacă blana câinelui în cercuri până strălucește.
+Grooming: the right way	Îngrijire: direcția corectă
+The coat lies flat only when the brush goes the right way. The judge sees every hair.	Blana stă netedă doar când peria merge în direcția corectă. Arbitrul vede fiecare fir.
+Swipe in the direction of the arrow. Be quick: the arrow does not wait long.	Glisează în direcția săgeții. Repede: săgeata nu așteaptă mult.
+Stacking: in pairs	Poziție: în perechi
+An experienced handler sets two legs at once: first the front pair, then the back pair.	Un handler cu experiență așază două picioare deodată: întâi perechea din față, apoi cea din spate.
+Two markers move. Tap Set pair when both are in the green.	Se mișcă două marcaje. Apasă Așază perechea când ambele sunt în verde.
+Stacking: slippery grass	Poziție: iarbă alunecoasă
+The grass is wet and the legs slide apart. Keep your dog standing square until the judge has passed.	Iarba e udă și picioarele alunecă. Ține câinele în poziție corectă până trece arbitrul.
+Tap a leg when it turns orange. Do not touch a leg that stands well: your dog gets restless.	Apasă un picior când devine portocaliu. Nu atinge un picior care stă bine: câinele se agită.
+Table exam: hold still	Examen pe masă: stai nemișcat
+This judge takes the time that is needed. Your dog has to stand still during every check.	Acest arbitru nu se grăbește. Câinele trebuie să stea nemișcat la fiecare verificare.
+Press and hold Calm while the circle fills. Let go when it reaches the green line.	Ține apăsat butonul cât se umple cercul. Dă-i drumul când ajunge la linia verde.
+Table exam: what comes next	Examen pe masă: ce urmează
+The judge touches your dog in a certain order. A good handler remembers it and gets the dog ready.	Arbitrul atinge câinele într-o anumită ordine. Un handler bun o ține minte și pregătește câinele.
+Watch where the judge touches your dog. Then tap the same places in the same order.	Privește unde atinge arbitrul câinele. Apoi apasă aceleași locuri în aceeași ordine.
+Group gait: change of pace	Mers în grup: schimbare de ritm
+The judge wants to see every pace: slow, trot and fast.	Arbitrul vrea să vadă fiecare ritm: încet, trap și repede.
+The green moves when the judge calls a new pace. Follow it with the button.	Verdele se mută când arbitrul cere alt ritm. Urmărește-l cu butonul.
+Group gait: stop and go	Mers în grup: stop și pornește
+The judge raises a hand and the whole class has to stop at once.	Arbitrul ridică mâna și toată clasa trebuie să se oprească imediat.
+Hold the button to trot in the green. When you see STOP let go at once, and wait for GO.	Ține apăsat ca să mergi la trap în verde. Când vezi STOP, dă drumul imediat și așteaptă START.
+Individual movement: from memory	Mișcare individuală: din memorie
+The judge shows the way only once. After that you go alone.	Arbitrul arată drumul o singură dată. Apoi mergeți singuri.
+Remember the numbers. When they disappear, lead your dog from cone to cone in the same order.	Ține minte numerele. Când dispar, du câinele de la con la con în aceeași ordine.
+Individual movement: big figures	Mișcare individuală: figuri mari
+This judge wants more than a triangle: a circle, a figure eight, a zigzag. The pace changes on the way.	Acest arbitru vrea mai mult decât un triunghi: un cerc, un opt, un zigzag. Ritmul se schimbă pe drum.
+Put your finger on the ring and follow the yellow dot. It goes faster and slower.	Pune degetul pe ring și urmărește punctul galben. Merge mai repede și mai încet.
+Final line-up: the right moment	Alinierea finală: momentul potrivit
+Your dog can look its best only for a short time. Save its strength for the judge.	Câinele poate arăta cel mai bine doar puțin timp. Păstrează-i puterile pentru arbitru.
+Hold Show when the judge comes to your dog. Let go when the judge moves on, so that your dog can rest.	Ține apăsat Arată când arbitrul vine la câinele tău. Dă drumul când pleacă, ca să se odihnească.
+Final line-up: friend or trouble	Alinierea finală: prieten sau necaz
+The crowd is loud. Some things make your dog happy, others upset it.	Publicul e gălăgios. Unele lucruri îl bucură pe câine, altele îl supără.
+Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.	Apasă doar ce supără câinele: 🐈 🎈 📢. Nu atinge 👏 ❤️ 📷.
+Tap only what upsets your dog	Apasă doar ce supără câinele
+Ring book	Cartea ringului
+Ring book · {0} of 54 ★	Cartea ringului · {0} din 54 ★
+Stars: <b>{0} of 54</b>. Every new star gives 3 bones. Other shows have other games.	Stele: <b>{0} din 54</b>. Fiecare stea nouă dă 3 oase. Alte expoziții au alte jocuri.
+not played yet	încă nejucat
+best result: {0}	cel mai bun rezultat: {0}
+Back to the shows	Înapoi la expoziții
+New stars: +{0} 🦴	Stele noi: +{0} 🦴
+New	Nou
+Set pair	Așază perechea
+Hold: calm	Ține: calm
+Hold: show	Ține: arată
+All out!	Toți scoși!
+1 of 2 · Drag the burrs away from your dog	1 din 2 · Trage scaieții de pe câine
+2 of 2 · Rub your dog in circles	2 din 2 · Freacă blana câinelui în cercuri
+Shine {0}% · {1} s	Strălucire {0}% · {1} s
+Burrs left: {0} · {1} s	Scaieți rămași: {0} · {1} s
+Smooth!	Neted!
+Wrong way	Direcție greșită
+Brush the way of the arrow	Perie în direcția săgeții
+Perfect pair!	Pereche perfectă!
+Front pair · {0} of {1}	Perechea din față · {0} din {1}
+Back pair · {0} of {1}	Perechea din spate · {0} din {1}
+Both markers in the green	Ambele marcaje în verde
+It stood well! Your dog is restless	Stătea bine! Câinele se agită
+Keep all four legs in place	Ține toate cele patru picioare la loc
+{0} s · score {1}	{0} s · scor {1}
+{0} s · right {1} of {2}	{0} s · corecte {1} din {2}
+Let go in the green	Dă drumul în verde
+Press and hold	Apasă și ține
+Right!	Corect!
+No, it was: {0}	Nu, era: {0}
+Head	Cap
+Belly	Burtă
+Too slow	Prea încet
+Watch the judge	Privește arbitrul
+Now you: the same order	Acum tu: aceeași ordine
+Round {0} of 3 · {1} of {2}	Runda {0} din 3 · {1} din {2}
+Slow!	Încet!
+Fast!	Repede!
+Trot!	Trap!
+The judge wants: slow	Arbitrul vrea: încet
+The judge wants: fast	Arbitrul vrea: repede
+The judge wants: trot	Arbitrul vrea: trap
+STOP!	STOP!
+STOP: let go and wait	STOP: dă drumul și așteaptă
+Not this one	Nu acesta
+Remember the order	Ține minte ordinea
+Lead your dog in the same order	Du câinele în aceeași ordine
+The judge shows you the numbers again	Arbitrul îți arată din nou numerele
+Cones {0} of {1} · {2} s	Conuri {0} din {1} · {2} s
+Circle	Cerc
+Figure eight	Opt
+Zigzag	Zigzag
+Square	Pătrat
+strength of your dog	puterile câinelui
+Your dog is tired, let it rest	Câinele e obosit, lasă-l să se odihnească
+Beautiful! The judge is looking	Minunat! Arbitrul se uită
+👁 The judge is here: hold!	👁 Arbitrul e aici: ține!
+The judge is not here: let go	Arbitrul nu e aici: dă drumul
+Rest until the judge comes	Odihnește-te până vine arbitrul
+That was a friend!	Acela era un prieten!
+Topline	Spate
 `;
