@@ -24,7 +24,7 @@ export async function signUp(code,mail,pw){if(!OPEN){code=normCode(code);await o
 export async function logIn(mail,pw,code){const r=await slow(F.signInWithEmailAndPassword(auth,mail,pw));await check(r.user);
  if(!me.member){if(!code&&!OPEN)throw{code:'nocode'};await claim(normCode(code))}}
 export const reset=(mail,lang)=>{if(lang)auth.languageCode=lang;return slow(F.sendPasswordResetEmail(auth,mail))};
-export const logOut=async()=>{if(note.is())await note.stop().catch(()=>{});return F.signOut(auth)};
+export const logOut=async()=>{if(note.is())await note.stop(1).catch(()=>{});return F.signOut(auth)};
 export const errText=e=>({invite:'This invite code does not work, or somebody has already used it. Ask your friend for a new one.',nocode:'This account has no invite yet. Type your invite code above and try again.',net:'No answer from the server. Check your internet and try again.',
  'auth/email-already-in-use':'There is already an account with this email. Tap “I already have a dog”.','auth/invalid-email':'This email does not look right.','auth/missing-email':'Type your email first.','auth/weak-password':'The password must have at least 6 characters.','auth/missing-password':'Type a password.',
  'auth/invalid-credential':'Wrong email or password.','auth/wrong-password':'Wrong email or password.','auth/user-not-found':'Wrong email or password.','auth/too-many-requests':'Too many tries. Wait a few minutes.','auth/network-request-failed':'No internet. Try again when you are online.'}[e&&e.code]||'Something went wrong. Please try again.');
@@ -90,9 +90,11 @@ const NK='staffy3d-note',nCall=async(p,o={})=>{const r=await slow(fetch(PUSH.url
 const nLang=async l=>{try{await(await caches.open('sf-lang')).put('./__lang',new Response(l))}catch(e){}};
 export const note={on:()=>ON&&!!(PUSH.url&&PUSH.key),is:()=>localStorage.getItem(NK)==me.uid&&'Notification'in window&&Notification.permission=='granted',can:()=>'PushManager'in window&&'Notification'in window&&Notification.permission!='denied',
  async start(lang){if(!('PushManager'in window&&'Notification'in window))throw{code:/iP(hone|ad|od)|Mac/.test(navigator.userAgent)?'ios':'deny'};if(await Notification.requestPermission()!='granted')throw{code:'deny'};
-  const reg=await slow(navigator.serviceWorker.ready),k=Uint8Array.from(atob(PUSH.key.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),s=await slow(reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k}));await nLang(lang);await nCall('/on',{url:s.endpoint,z:new Date().getTimezoneOffset()});localStorage.setItem(NK,me.uid)},
- // the phone stops at once, even when the server does not answer
- async stop(){localStorage.removeItem(NK);try{const s=await(await slow(navigator.serviceWorker.ready)).pushManager.getSubscription();if(s)await s.unsubscribe()}catch(e){}if(note.on())await nCall('/off').catch(()=>{})},
+  const reg=await slow(navigator.serviceWorker.ready),k=Uint8Array.from(atob(PUSH.key.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),s=await slow(reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k}));await nLang(lang);await nCall('/on',{url:s.endpoint,z:new Date().getTimezoneOffset()});localStorage.setItem(NK,me.uid);localStorage.setItem(NK+'-yes',me.uid);localStorage.setItem(NK+'-d',Date.now())},
+ // who said yes once stays on: after a new login, and once a day the address of the phone is sent again (it can change)
+ async resume(lang){if(!note.on()||!note.can()||Notification.permission!='granted')return;if(note.is())localStorage.setItem(NK+'-yes',me.uid);if(localStorage.getItem(NK+'-yes')!=me.uid||note.is()&&Date.now()-(+localStorage.getItem(NK+'-d')||0)<864e5)return;await note.start(lang)},
+ // the phone stops at once, even when the server does not answer. keep = only a log out, the yes is remembered
+ async stop(keep){localStorage.removeItem(NK);if(!keep)localStorage.removeItem(NK+'-yes');try{const s=await(await slow(navigator.serviceWorker.ready)).pushManager.getSubscription();if(s)await s.unsubscribe()}catch(e){}if(note.on())await nCall('/off').catch(()=>{})},
  // I came to the park: the server calls the others who said yes (it keeps the limits)
  here(lang){if(!note.on())return;const n=Date.now();if(n-(+localStorage.getItem(NK+'-t')||0)<6e5)return;localStorage.setItem(NK+'-t',n);if(note.is())nLang(lang);nCall('/here').catch(()=>{})},
  // the game was closed: from now on this phone can be called again. Plain text, so the browser asks nothing first
