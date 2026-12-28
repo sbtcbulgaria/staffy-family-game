@@ -245,7 +245,7 @@ OK	OK
 Tug of War	Tira y afloja
 Tug of War with	Tira y afloja con
 Tug of War is played on the grass in the park. Go there first.	El tira y afloja se juega en la hierba del parque. Ve allí primero.
-{0} is busy now. Try again soon.	{0} está ocupado ahora. Inténtalo pronto.
+{0} is busy now. Try again soon.	{0} ahora tiene otra cosa que hacer. Inténtalo dentro de un rato.
 There is no room here. Go to an open place on the grass.	Aquí no hay sitio. Ve a un lugar abierto en la hierba.
 Tap fast while the button is green. When it turns red the other dog pulls: do not tap, hold still!	Toca rápido mientras el botón esté verde. Cuando se pone rojo, tira el otro perro: ¡no toques, aguanta!
 It is resting: tap, tap, tap!	Está descansando: ¡toca, toca, toca!
@@ -253,7 +253,7 @@ Careful, it takes a breath…	Cuidado, toma aire…
 It pulls! Do not tap, hold still!	¡Tira! No toques, ¡aguanta!
 HOLD!	¡AGUANTA!
 {0} lets go of the rope.	{0} suelta la cuerda.
-{0} was stronger. Tap only while the button is green.	{0} fue más fuerte. Toca solo mientras el botón esté verde.
+{0} was stronger. Tap only while the button is green.	{0} tiró con más fuerza. Toca solo mientras el botón esté verde.
 Strength is now {0}	La Fuerza ahora es {0}
 +{0} points	+{0} puntos
 {0} points	{0} puntos
@@ -393,7 +393,7 @@ The menu has the rest: map, tasks, shop, chat, sound and language.	En el menú e
 the Swim skill (Map → Train your dog, 60 bones)	la habilidad Nadar (Mapa → Entrena a tu perro, 60 huesos)
 the Track skill (Map → Train your dog, 100 bones)	la habilidad Rastreo (Mapa → Entrena a tu perro, 100 huesos)
 level {0} (you are level {1}) and {2}	nivel {0} (eres nivel {1}) y {2}
-Focus 60 (now {0}). Bone Drop raises Focus	Concentración 60 (ahora {0}). Bone Drop sube la Concentración
+Focus 60 (now {0}). Bone Drop raises Focus	Concentración 60 (ahora {0}). Lluvia de huesos sube la Concentración
 Go to {0} and tap {1}	Ve a {0} y toca {1}
 Opens at level {0}. A friend who is level {1} can invite you earlier	Se abre en el nivel {0}. Un amigo de nivel {1} puede invitarte antes
 {0}/{1} wins → {2}	{0}/{1} victorias → {2}
@@ -406,11 +406,11 @@ Small dog energy in a big body.	Energía de perro pequeño en un cuerpo grande.
 Lose no hen for ⭐⭐⭐	No pierdas gallinas para ⭐⭐⭐
 level {0} (you are level {1}) and the Swim skill (Map → Train your dog, 60 bones)	nivel {0} (eres nivel {1}) y la habilidad Nadar (Mapa → Entrena a tu perro, 60 huesos)
 level {0} (you are level {1}) and the Track skill (Map → Train your dog, 100 bones)	nivel {0} (eres nivel {1}) y la habilidad Rastreo (Mapa → Entrena a tu perro, 100 huesos)
-level {0} (you are level {1}) and Focus 60 (now {2}). Bone Drop raises Focus	nivel {0} (eres nivel {1}) y Concentración 60 (ahora {2}). Bone Drop sube la Concentración
+level {0} (you are level {1}) and Focus 60 (now {2}). Bone Drop raises Focus	nivel {0} (eres nivel {1}) y Concentración 60 (ahora {2}). Lluvia de huesos sube la Concentración
 Needs level {0} (you are level {1}) and {2}	Necesitas nivel {0} (eres nivel {1}) y {2}
 Needs level {0} (you are level {1}) and the Swim skill (Map → Train your dog, 60 bones)	Necesitas nivel {0} (eres nivel {1}) y la habilidad Nadar (Mapa → Entrena a tu perro, 60 huesos)
 Needs level {0} (you are level {1}) and the Track skill (Map → Train your dog, 100 bones)	Necesitas nivel {0} (eres nivel {1}) y la habilidad Rastreo (Mapa → Entrena a tu perro, 100 huesos)
-Needs level {0} (you are level {1}) and Focus 60 (now {2}). Bone Drop raises Focus	Necesitas nivel {0} (eres nivel {1}) y Concentración 60 (ahora {2}). Bone Drop sube la Concentración
+Needs level {0} (you are level {1}) and Focus 60 (now {2}). Bone Drop raises Focus	Necesitas nivel {0} (eres nivel {1}) y Concentración 60 (ahora {2}). Lluvia de huesos sube la Concentración
 Your dog grows:	Tu perro crece:
 <b>Your dog grows:</b> {0}	<b>Tu perro crece:</b> {0}
 The title <b>Champion</b> itself is won at the World Show.	El título de <b>Campeón</b> se gana en la Exposición mundial.
@@ -437,7 +437,7 @@ Block	Bloquear
 Unblock	Desbloquear
 Blocked	Bloqueados
 Block {0}?	¿Bloquear a {0}?
-{0} is blocked	{0} está bloqueado
+{0} is blocked	Has bloqueado a {0}
 block	bloquear
 Block and report to the club	Bloquear y avisar al club
 You will not see messages, photos, paws or invitations from this player any more. They are not told about it. You can unblock them in Barkline, under Private.	Ya no verás mensajes, fotos, patas ni invitaciones de este jugador. No se le avisa. Puedes desbloquearlo en Barkline, en Privado.
@@ -463,7 +463,7 @@ at the Beach	en la playa
 at the Agility Yard	en el campo de agility
 at the Farm	en la granja
 on the Mountain	en la montaña
-Champion age	Edad de campeón
+Champion age	Perro maduro
 Daily missions	Misiones diarias
 The Lake is open (learn Swim in the Map)	El lago está abierto (aprende Nadar en el Mapa)
 3 daily missions in every place	3 misiones diarias en cada lugar
@@ -508,14 +508,14 @@ CITY BUS · LEVEL 6	BUS CIUDAD · NIVEL 6
 BEACH BUS · LEVEL 13	BUS PLAYA · NIVEL 13
 BEACH & MORE BUS	BUS PLAYA Y MÁS
 SHOW RING · LEVEL	RING · NIVEL
-Bone Drop	Bone Drop
+Bone Drop	Lluvia de huesos
 Catch the bones, dodge the cat	Atrapa los huesos, esquiva al gato
 Home & Yard	Casa y patio
 Find your 3 hidden toys	Encuentra tus 3 juguetes escondidos
 Swim to the island and bring the stick back	Nada hasta la isla y trae el palo
 Take the newspaper to the green door, 3 times	Lleva el periódico a la puerta verde, 3 veces
 Find Bella's lost ball and bring it back	Encuentra la pelota perdida de Bella y tráela
-Beach bus	Autobús de la playa
+Beach bus	Bus playa
 Shells, waves and buried treasure	Conchas, olas y un tesoro enterrado
 Agility Yard	Campo de agility
 Gates, bars, tunnels	Puertas, vallas, túneles
@@ -523,7 +523,7 @@ Sheep, hens and a fox	Ovejas, gallinas y un zorro
 Snow, snowballs, rescues	Nieve, bolas de nieve, rescates
 LAKE · SWIM	LAGO · NADAR
 SPORTS ARENA	ARENA DEPORTIVA
-BONE DROP	BONE DROP
+BONE DROP	LLUVIA DE HUESOS
 YARD · TOYS	PATIO · JUGUETES
 FOREST TRAIL	SENDERO DEL BOSQUE
 You are	Estás
@@ -537,7 +537,7 @@ Take your dog outside to a tree	Saca a tu perro y llévalo a un árbol
 Go to the blue water bowl in the kitchen	Ve al cuenco azul de agua en la cocina
 {0} is hungry	{0} tiene hambre
 Go to the red food bowl in the kitchen	Ve al cuenco rojo de comida en la cocina
-{0} is tired	{0} está cansado
+{0} is tired	{0} tiene sueño
 Go to the bed in your house	Ve a la cama en tu casa
 New place: the {0}!	Nuevo lugar: ¡{0}!
 Learn {0}: it opens the {1}	Aprende {0}: abre {1}
@@ -552,7 +552,7 @@ Run at the bench and tap Jump to jump over it	Corre hacia el banco y toca Saltar
 Walk through the blue tunnel from one end to the other	Cruza el túnel azul de un extremo al otro
 Walk over the white bones on the grass	Pasa por encima de los huesos blancos de la hierba
 Focus 60 opens the City (now {0})	Concentración 60 abre la ciudad (ahora {0})
-Play Bone Drop: every game raises Focus	Juega a Bone Drop: cada partida sube la Concentración
+Play Bone Drop: every game raises Focus	Juega a Lluvia de huesos: cada partida sube la Concentración
 Save {0} bones for {1} (you have {2})	Ahorra {0} huesos para {1} (tienes {2})
 {0} opens the {1}. Daily missions and today's list give bones	{0} abre {1}. Las misiones diarias y la lista de hoy dan huesos
 {0} is bored	{0} se aburre
@@ -592,7 +592,7 @@ Woof!	¡Guau!
 WOOF!	¡GUAU!
 Welcome to the park! :happy:	¡Bienvenido al parque! :happy:
 Lure race anyone?	¿Alguien para una carrera?
-Max is ready :grr:	Max está listo :grr:
+Max is ready :grr:	Max os espera :grr:
 No messages yet. Say woof!	Aún no hay mensajes. ¡Di guau!
 Park (everyone)	Parque (todos)
 ← All chats	Todos los chats
@@ -651,7 +651,7 @@ Now: <b>{1}</b>.	Ahora: <b>{1}</b>.
 <b>Other dogs:</b> walk into one to meet it: Sniff, Play or Growl. Tap a dog to see its card and send it a message.	<b>Otros perros:</b> choca con uno para conocerlo: Olfatear, Jugar o Gruñir. Toca un perro para ver su ficha y enviarle un mensaje.
 <b>Barkline 💬</b> (top): the park chat for everyone, and private chats. You write as your dog.	<b>Barkline 💬</b> (arriba): el chat del parque para todos y los chats privados. Escribes como tu perro.
 <b>The big round button</b> changes with the place: Drink, Eat, Sleep, Pee, Dig, Play, Race, Show. When you reach the right spot it turns <b>orange</b> and a bubble says what to tap.	<b>El botón redondo grande</b> cambia según el lugar: Beber, Comer, Dormir, Pis, Cavar, Jugar, Carrera, Exposición. Cuando llegas al sitio correcto se pone <b>naranja</b> y un globo dice qué tocar.
-<b>Bone Drop</b> (the field next to the Sports Arena) opens as a 2D game: drag your dog left and right, catch bones, and dodge the pots and cans the cat throws. 3 lives.	<b>Bone Drop</b> (el campo junto a la arena deportiva) se abre como juego 2D: arrastra a tu perro a izquierda y derecha, atrapa huesos y esquiva las macetas y latas que tira el gato. 3 vidas.
+<b>Bone Drop</b> (the field next to the Sports Arena) opens as a 2D game: drag your dog left and right, catch bones, and dodge the pots and cans the cat throws. 3 lives.	<b>Lluvia de huesos</b> (el campo junto a la arena deportiva) se abre como juego 2D: arrastra a tu perro a izquierda y derecha, atrapa huesos y esquiva las macetas y latas que tira el gato. 3 vidas.
 <b>Show Ring:</b> alone, or with people in the waiting room.	<b>Ring:</b> solo o con gente en la sala de espera.
 ♥ friend	amigo
 {0} bumps into {1}. What now?	{0} se topa con {1}. ¿Y ahora?
@@ -687,7 +687,7 @@ Sent…	Enviado…
 {0} accepted!	¡{0} ha aceptado!
 City Circuit	Circuito de ciudad
 City Winner	Ganador de ciudad
-Riverside City Show	Exposición de Riverside
+Riverside City Show	Exposición de la Ribera
 Old Town City Show	Exposición del casco antiguo
 Seaside City Show	Exposición de la costa
 National Circuit	Circuito nacional
@@ -736,7 +736,7 @@ The whole world is watching. Only one of us leaves with the crown.	El mundo ente
 Best Female	Mejor hembra
 Best Male	Mejor macho
 The ring opens at level <b>{0}</b>. You are level {1}.	El ring se abre en el nivel <b>{0}</b>. Tú eres nivel {1}.
-Your dog's stats count 40% of every round. Condition: Sports Arena · Coat: grooming · Focus: Bone Drop · Bond: playing with dogs.	Las cualidades de tu perro cuentan el 40% de cada ronda. Forma: arena deportiva · Pelo: aseo · Concentración: Bone Drop · Vínculo: jugar con perros.
+Your dog's stats count 40% of every round. Condition: Sports Arena · Coat: grooming · Focus: Bone Drop · Bond: playing with dogs.	Las cualidades de tu perro cuentan el 40% de cada ronda. Forma: arena deportiva · Pelo: aseo · Concentración: Lluvia de huesos · Vínculo: jugar con perros.
 opens at level	se abre en el nivel
 win Best in Show → Champion	gana el Mejor de la exposición → Campeón
 · <b>checkpoint: {0}, stage {1}</b>	<b>punto guardado: {0}, etapa {1}</b>
@@ -764,7 +764,7 @@ Next round: {0}	Siguiente ronda: {0}
 Try again	Intentar de nuevo
 Back to the park	Volver al parque
 {0} · result	{0} · resultado
-{1} points to <b>{2}</b>.	{1} puntos para <b>{2}</b>.
+{1} points to <b>{2}</b>.	{1} señala a <b>{2}</b>.
 Stages: {8} · your dog's stats count 40%	Etapas: {8} · las cualidades de tu perro cuentan el 40%
 <b>+{10} points · +{11} 🦴</b>	<b>+{10} puntos · +{11} 🦴</b>
 shown in lovely condition	presentado en muy buen estado
@@ -827,7 +827,7 @@ after the yellow dot along the line	tras el punto amarillo por la línea
 Start at S	Empieza en S
 Bait 🍖	Premio
 <b>alert</b>	<b>atento</b>
-Too much bait: your dog jumps!	Demasiados premios: ¡tu perro salta!
+Too much bait: your dog jumps!	Demasiado: ¡salta!
 Good dog	Buen perro
 Easy now!	¡Tranquilo!
 BEEP!	¡PIIP!
@@ -973,7 +973,7 @@ Friends {14}	Amigos {14}
 Invite friends	Invitar amigos
 Log out	Cerrar sesión
 Log out?	¿Cerrar sesión?
-{0} is saved online. Log in again with your email and password, on this phone or another one.	{0} está guardado en línea. Vuelve a entrar con tu correo y contraseña, en este teléfono o en otro.
+{0} is saved online. Log in again with your email and password, on this phone or another one.	Los datos de {0} están guardados en línea. Vuelve a entrar con tu correo y contraseña, en este teléfono o en otro.
 Not saved online yet, so you stay logged in.	Aún no está guardado en línea, así que la sesión sigue abierta.
 Link copied: send it to your friends	Enlace copiado: envíalo a tus amigos
 The link of the game	El enlace del juego
@@ -1114,7 +1114,7 @@ Snowballs! Cross {0} lanes	¡Bolas de nieve! Cruza {0} carriles
 Cross the street: {0} lanes	Cruza la calle: {0} carriles
 Dig {0} holes without the owner seeing you	Cava {0} hoyos sin que el dueño te vea
 Bring the slipper to your dog house without being seen	Lleva la zapatilla a tu caseta sin que te vean
-The dog catcher is after you with his net! Pick up the 4 bus tickets and keep running. If he catches you, you go back to the start.	¡El perrero te persigue con su red! Recoge los 4 billetes de autobús y no pares de correr. Si te atrapa, vuelves al principio.
+The dog catcher is after you with his net! Pick up everything and keep running. If he catches you, you go back to the start.	¡El perrero te persigue con su red! Recógelo todo y no pares de correr. Si te atrapa, vuelves al principio.
 Walk over them to pick them up. Stay out of the yellow views.	Pasa por encima para recogerlos. No entres en las vistas amarillas.
 Walk over them to pick them up. The current pushes you while you swim.	Pasa por encima para recogerlos. La corriente te empuja mientras nadas.
 They float in the water: swim to them.	Flotan en el agua: nada hasta ellos.
@@ -1149,7 +1149,7 @@ There is thick fog: you only see what is near.	Hay niebla espesa: solo ves lo qu
 It rains: the ground is slippery, turn early.	Llueve: el suelo resbala, gira con tiempo.
 It snows: everybody runs slower.	Nieva: todos corren más despacio.
 One run, 4 scenes. The clock keeps going: 3 stars under <b>{0} s</b> in total.	Un solo intento, 4 escenas. El reloj no para: 3 estrellas por debajo de <b>{0} s</b> en total.
-Win by 2 seconds or more for 3 stars.	Gana por 2 segundos o más para 3 estrellas.
+Win clearly, by half a second or more, for 3 stars.	Gana por al menos medio segundo para 3 estrellas.
 ⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.	⭐⭐⭐ si no pierdes ninguna gallina, ⭐⭐ si pierdes una.
 Time limit: <b>{0} s</b>.	Tiempo límite: <b>{0} s</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	⭐⭐⭐ en menos de <b>{0} s</b>, ⭐⭐ en menos de <b>{1} s</b>.{2}
@@ -1252,7 +1252,7 @@ Catch the bus! It leaves in {0} s	¡Coge el autobús! Sale en {0} s
 Get to the green side without being hit. Wait for a gap!	Llega al lado verde sin que te golpeen. ¡Espera un hueco!
 The fence: this is the edge of the place	La valla: aquí termina este lugar
 A log! Tap Jump to jump over it	¡Un tronco! Toca Saltar para saltarlo
-{0} was faster.	{0} fue más rápido.
+{0} was faster.	{0} te ha ganado.
 The fox took all the hens.	El zorro se llevó todas las gallinas.
 Time is up.	Se acabó el tiempo.
 Not this time	Esta vez no
@@ -1449,7 +1449,7 @@ You found the {0}! +20 points	¡Nuevo lugar: {0}! +20 puntos
 🏠 You start <b>at home</b> (the house with the red roof and the HOME sign at the south end of the park; the roof opens when you are inside). Feed your dog, take it out to pee, put it to bed, play with the toys.	Empiezas <b>en casa</b> (la casa de tejado rojo con el cartel CASA, en el extremo sur del parque; el tejado se abre cuando estás dentro). Da de comer a tu perro, sácalo a hacer pis, acuéstalo, juega con los juguetes.
 🐾 The text at the bottom always says <b>what to do next</b>. A <b>golden trail</b> on the ground leads you there. Sniff makes it brighter.	El texto de abajo siempre dice <b>qué hacer después</b>. Un <b>rastro dorado</b> en el suelo te lleva allí. Olfatear lo hace más brillante.
 🌳 The park is big. Walk into another dog to <b>Sniff, Play or Growl</b>.	El parque es grande. Acércate a otro perro para <b>olfatear, jugar o gruñir</b>.
-🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.	En el parque: la <b>arena deportiva</b> con carrera tras el señuelo, tirar del carro y agility (solo o con gente) y <b>Bone Drop</b>. Entrenan a tu perro para el ring.
+🏃 In the park: the <b>Sports Arena</b> with Lure race, Weight pull and Agility (alone or with people), and <b>Bone Drop</b>. They train your dog's skills for the ring.	En el parque: la <b>arena deportiva</b> con carrera tras el señuelo, tirar del carro y agility (solo o con gente) y <b>Lluvia de huesos</b>. Entrenan a tu perro para el ring.
 🏆 The <b>Show Ring</b> is the green arch at the far end: alone or with people in a waiting room.	El <b>ring</b> es el arco verde del fondo: solo o con gente en la sala de espera.
 🐶 Tap your dog's name at the top for the <b>profile</b>: invites, shop, language.	Toca el nombre de tu perro arriba para ver el <b>perfil</b>: invitaciones, tienda, idioma.
 Follow the trail!	¡Sigue el rastro!
@@ -1506,4 +1506,153 @@ Strong head, steady on the table, correct bite, but {0}.	Cabeza fuerte, tranquil
 {0} came to the park	{0} llegó al parque
 {0} invites you to {1}	{0} te invita a {1}
 Hello park, who wants to play?	Hola, parque, ¿quién quiere jugar?
+Your email	Tu correo
+You log in once on this phone. If it asks to save the password, say yes: next time you log in with your face or finger.	En este teléfono entras una sola vez. Si te pregunta si quieres guardar la contraseña, di que sí: la próxima vez entras con la cara o el dedo.
+Accept	Acepto
+Decline	Rechazo
+Go now	Ir ahora
+Invite again	Invitar otra vez
+Accepted ✓ You go there right after this game.	Aceptado ✓ Vas allí justo después de esta partida.
+Accepted ✓ This game is over, you can go.	Aceptado ✓ Esta partida ha terminado, puedes ir.
+You are playing with people now. If you accept, you go there after this game.	Ahora juegas con otras personas. Si aceptas, vas allí después de esta partida.
+If you accept, the game you are in now stops.	Si aceptas, la partida en la que estás ahora se detiene.
+Your dog is not ready for this show yet.	Tu perro aún no está listo para esta exposición.
+Waiting for an answer to your invitation…	Esperamos la respuesta a tu invitación…
+Tap Start if you do not want to wait.	Toca Empezar ya si no quieres esperar.
+Waiting for the others…	Esperamos a los demás…
+does not want to play now	no quiere jugar ahora
+comes after the other game	viene después de la otra partida
+invited, waiting for an answer…	invitado, esperamos respuesta…
+{0} does not want to play now	{0} no quiere jugar ahora
+{0} comes after the other game	{0} viene después de la otra partida
+All places in this game are taken	Todas las plazas de esta partida están ocupadas
+{0} is not in the game any more	{0} ya no está en el juego
+That game has already started. Here is a new one, we are calling {0}	Esa partida ya empezó. Aquí hay una nueva, llamamos a {0}
+Notifications	Notificaciones
+When there are people in the park	Cuando hay gente en el parque
+We will call you when there are people in the park	Te avisaremos cuando haya gente en el parque
+Notifications are off	Las notificaciones están apagadas
+First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Primero añade el juego a la pantalla de inicio (Compartir → Añadir a pantalla de inicio) y ábrelo desde ahí
+Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Tu teléfono no permite notificaciones para este juego. Actívalas en los ajustes del teléfono
+Shall we call you?	¿Te avisamos?
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Cuando hay gente en el parque, el teléfono puede avisarte para que vengas y juguéis juntos. Como mucho una vez cada 4 horas, nunca de noche. Puedes pararlo cuando quieras: Menú → Más → Notificaciones.
+Yes, call me	Sí, avisadme
+No, thank you	No, gracias
+Judge: Mr. Ivanov	Juez: Sr. Ivanov
+Judge: Mrs. Hall	Juez: Sra. Hall
+Judge: Ms. Rossi	Juez: Sra. Rossi
+Judge: Mr. Ivanov. {0} counts double.	Juez: Sr. Ivanov. {0} cuenta doble.
+Mr. Ivanov: “Strong head, {0}, but {1}.”	Sr. Ivanov: “Cabeza fuerte, {0}, pero {1}.
+Dog's name	Nombre del perro
+Invite code, e.g. STF-AB12	Código de invitación, p. ej. STF-AB12
+Demo: any code works.	Demo: vale cualquier código.
+front (near)	delantera (cerca)
+back (near)	trasera (cerca)
+front (far)	delantera (lejos)
+back (far)	trasera (lejos)
+Legs set: ✓ {0} · {1} · {2} · {3}	Patas colocadas: ✓ {0} · {1} · {2} · {3}
+Legs set: {0}	Patas colocadas: {0}
+The judge checks: {0}	El juez revisa: {0}
+Triangle	Triángulo
+L-pattern	Figura en L
+So you made it to the nationals. {0} doesn't lose twice.	Así que has llegado a los nacionales. {0} no pierde dos veces.
+New place: the Home & Yard!	Nuevo lugar: ¡Casa y patio!
+New place: the Lake!	Nuevo lugar: ¡el Lago!
+New place: the City!	Nuevo lugar: ¡la Ciudad!
+New place: the Forest!	Nuevo lugar: ¡el Bosque!
+New place: the Beach!	Nuevo lugar: ¡la Playa!
+New place: the Agility Yard!	Nuevo lugar: ¡el Campo de agility!
+New place: the Farm!	Nuevo lugar: ¡la Granja!
+New place: the Mountain!	Nuevo lugar: ¡la Montaña!
+{0} mission	{0}, misión
+The National Circuit opens at level {0}.	El Circuito nacional se abre en el nivel {0}.
+The World Show opens at level {0}.	La Exposición mundial se abre en el nivel {0}.
+combo ×{0}	combo ×{0}
+Red brindle	Atigrado rojo
+Fawn brindle	Atigrado leonado
+Black brindle	Atigrado negro
+Blue brindle	Atigrado azul
+White brindle	Atigrado blanco
+Liver brindle	Atigrado hígado
+finished	ha terminado
+<b>{0} online</b>: you, {1}. Everyone in the game can read this.	<b>{0} en línea</b>: tú, {1}. Todos en el juego pueden leer esto.
+Bought: {0}	Comprado: {0}
+Invite link copied: {0}	Enlace de invitación copiado: {0}
+{0} invites you to the Show Ring, but your dog is not ready for this show yet	{0} te invita al ring, pero tu perro aún no está listo para esta exposición
+A crab! You dropped it. Go back for a new one	¡Un cangrejo! Se te cayó. Vuelve a por otro
+A goat! You dropped it. Go back for a new one	¡Una cabra! Se te cayó. Vuelve a por otra
+A cat! You dropped it. Go back for a new one	¡Un gato! Se te cayó. Vuelve a por otro
+Learned: {0} level {1}!	Aprendido: ¡{0}, nivel {1}!
+Or look for the others first	O busca antes a los demás
+{0}/{1} CACs → {2}	{0}/{1} CAC → {2}
+No. {0}	n.º {0}
+Letter for No. {0}	Carta para el n.º {0}
+Letter for No. ??	Carta para el n.º ??
+{0} s / {1}	{0} s / {1}
+Mr. Ivanov: “{0}”	Sr. Ivanov: “{0}
+Needs: {0}	Necesita: {0}
+invited	invitación enviada
+{0} is your friend now	Tú y {0} ya sois amigos
+1 points	1 punto
++1 points	+1 punto
+<b>+1 points</b>	<b>+1 punto</b>
+1 bones	1 hueso
++1 bones	+1 hueso
+<b>+1 bones</b>	<b>+1 hueso</b>
+You have 1 bones.	Tienes 1 hueso.
+1 paws	1 pata
+1 new	1 nuevo
+Collect {0} potatoes in {1} seconds	Recoge {0} patatas en {1} segundos
+Who plays Agility with me?	¿Quién juega a agility conmigo?
+Legs set: ✓ {0} ✓ {1} · {2} · {3}	Patas colocadas: ✓ {0} ✓ {1} · {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} · {3}	Patas colocadas: ✓ {0} ✓ {1} ✓ {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} ✓ {3}	Patas colocadas: ✓ {0} ✓ {1} ✓ {2} ✓ {3}
+New place: the Home & Yard!: {0}	Nuevo lugar: ¡Casa y patio!: {0}
+New place: the Lake!: {0}	Nuevo lugar: ¡el Lago!: {0}
+New place: the City!: {0}	Nuevo lugar: ¡la Ciudad!: {0}
+New place: the Forest!: {0}	Nuevo lugar: ¡el Bosque!: {0}
+New place: the Beach!: {0}	Nuevo lugar: ¡la Playa!: {0}
+New place: the Agility Yard!: {0}	Nuevo lugar: ¡el Campo de agility!: {0}
+New place: the Farm!: {0}	Nuevo lugar: ¡la Granja!: {0}
+New place: the Mountain!: {0}	Nuevo lugar: ¡la Montaña!: {0}
+New: the Show Ring is open!: {0}	Nuevo: ¡el ring está abierto!: {0}
+Mr. Ivanov points to <b>{0}</b>.	Sr. Ivanov señala a <b>{0}</b>.
+Mr. Ivanov points to {0}.	Sr. Ivanov señala a {0}.
+New place: the Home & Yard!: {0}. Follow the golden trail!	Nuevo lugar: ¡Casa y patio!: {0}. ¡Sigue el rastro dorado!
+New place: the Lake!: {0}. Follow the golden trail!	Nuevo lugar: ¡el Lago!: {0}. ¡Sigue el rastro dorado!
+New place: the City!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Ciudad!: {0}. ¡Sigue el rastro dorado!
+New place: the Forest!: {0}. Follow the golden trail!	Nuevo lugar: ¡el Bosque!: {0}. ¡Sigue el rastro dorado!
+New place: the Beach!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Playa!: {0}. ¡Sigue el rastro dorado!
+New place: the Agility Yard!: {0}. Follow the golden trail!	Nuevo lugar: ¡el Campo de agility!: {0}. ¡Sigue el rastro dorado!
+New place: the Farm!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Granja!: {0}. ¡Sigue el rastro dorado!
+New place: the Mountain!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Montaña!: {0}. ¡Sigue el rastro dorado!
+New: the Show Ring is open!: {0}. Follow the golden trail!	Nuevo: ¡el ring está abierto!: {0}. ¡Sigue el rastro dorado!
+Go to the YARD · TOYS sign and tap {0}	Ve al cartel PATIO · JUGUETES y toca {0}
+Follow the trail to the YARD · TOYS sign and tap {0}	Sigue el rastro hasta el cartel PATIO · JUGUETES y toca {0}
+Go to the dock and tap {0}	Ve al muelle y toca {0}
+Follow the trail to the dock and tap {0}	Sigue el rastro hasta el muelle y toca {0}
+Go to the CITY BUS stop and tap {0}	Ve a la parada BUS CIUDAD y toca {0}
+Follow the trail to the CITY BUS stop and tap {0}	Sigue el rastro hasta la parada BUS CIUDAD y toca {0}
+Go to the FOREST TRAIL sign and tap {0}	Ve al cartel SENDERO DEL BOSQUE y toca {0}
+Follow the trail to the FOREST TRAIL sign and tap {0}	Sigue el rastro hasta el cartel SENDERO DEL BOSQUE y toca {0}
+Go to the BEACH BUS stop and tap {0}	Ve a la parada BUS PLAYA y toca {0}
+Follow the trail to the BEACH BUS stop and tap {0}	Sigue el rastro hasta la parada BUS PLAYA y toca {0}
+Go to the BEACH & MORE BUS stop and tap {0}	Ve a la parada BUS PLAYA Y MÁS y toca {0}
+Follow the trail to the BEACH & MORE BUS stop and tap {0}	Sigue el rastro hasta la parada BUS PLAYA Y MÁS y toca {0}
+Chase the cat {0} times	Persigue al gato {0} veces
+Catch the cat · {0}/{1}	Atrapa al gato · {0}/{1}
+Chase the duck {0} times	Persigue al pato {0} veces
+Catch the duck · {0}/{1}	Atrapa al pato · {0}/{1}
+Chase the squirrel {0} times	Persigue a la ardilla {0} veces
+Catch the squirrel · {0}/{1}	Atrapa a la ardilla · {0}/{1}
+Chase the gull {0} times	Persigue a la gaviota {0} veces
+Catch the gull · {0}/{1}	Atrapa a la gaviota · {0}/{1}
+Chase the chicken {0} times	Persigue a la gallina {0} veces
+Catch the chicken · {0}/{1}	Atrapa a la gallina · {0}/{1}
+Chase the hare {0} times	Persigue a la liebre {0} veces
+Catch the hare · {0}/{1}	Atrapa a la liebre · {0}/{1}
+Chase the fox {0} times	Persigue al zorro {0} veces
+Catch the fox · {0}/{1}	Atrapa al zorro · {0}/{1}
+Hi!	¡Hola!
+The fisherman saw you! Back to the start	¡El pescador te vio! Vuelta al principio
 `;

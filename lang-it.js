@@ -72,7 +72,7 @@ NEWS	GIORNALE
 Sniff	Annusa
 Drink	Bevi
 Eat	Mangia
-Sleep	Sonno
+Sleep	Dormi
 Show	Expo
 Race	Corsa
 Throw	Lancia
@@ -245,7 +245,7 @@ OK	OK
 Tug of War	Tiro alla fune
 Tug of War with	Tiro alla fune con
 Tug of War is played on the grass in the park. Go there first.	Il tiro alla fune si gioca sull'erba del parco. Prima vai lì.
-{0} is busy now. Try again soon.	{0} ora è occupato. Riprova tra poco.
+{0} is busy now. Try again soon.	{0} ora ha da fare. Riprova tra poco.
 There is no room here. Go to an open place on the grass.	Qui non c'è spazio. Vai in un punto aperto sull'erba.
 Tap fast while the button is green. When it turns red the other dog pulls: do not tap, hold still!	Tocca veloce mentre il pulsante è verde. Quando diventa rosso, tira l'altro cane: non toccare, resisti!
 It is resting: tap, tap, tap!	Si riposa: tocca, tocca, tocca!
@@ -253,8 +253,8 @@ Careful, it takes a breath…	Attento, prende fiato…
 It pulls! Do not tap, hold still!	Tira! Non toccare, resisti!
 HOLD!	RESISTI!
 {0} lets go of the rope.	{0} ha lasciato la fune.
-{0} was stronger. Tap only while the button is green.	{0} era più forte. Tocca solo mentre il pulsante è verde.
-Strength is now {0}	Forza ora è {0}
+{0} was stronger. Tap only while the button is green.	{0} ha tirato più forte. Tocca solo mentre il pulsante è verde.
+Strength is now {0}	La forza ora è {0}
 +{0} points	+{0} punti
 {0} points	{0} punti
 {0} paws	{0} zampe
@@ -437,7 +437,7 @@ Block	Blocca
 Unblock	Sblocca
 Blocked	Bloccati
 Block {0}?	Bloccare {0}?
-{0} is blocked	{0} è bloccato
+{0} is blocked	Hai bloccato {0}
 block	blocca
 Block and report to the club	Blocca e segnala al club
 You will not see messages, photos, paws or invitations from this player any more. They are not told about it. You can unblock them in Barkline, under Private.	Non vedrai più messaggi, foto, zampe o inviti di questo giocatore. Lui non lo saprà. Puoi sbloccarlo in Barkline, in Private.
@@ -463,7 +463,7 @@ at the Beach	in spiaggia
 at the Agility Yard	al campo di agility
 at the Farm	alla fattoria
 on the Mountain	in montagna
-Champion age	Età da campione
+Champion age	Cane maturo
 Daily missions	Missioni del giorno
 The Lake is open (learn Swim in the Map)	Il lago è aperto (impara Nuoto dalla Mappa)
 3 daily missions in every place	3 missioni del giorno in ogni posto
@@ -491,7 +491,7 @@ Legend chapters with gold stars in every place	Capitoli leggendari con stelle d'
 City chapter 3: Night City	Città, capitolo 3: Città di notte
 Missions with a friend online	Missioni con un amico online
 The Legend's Lap, the golden collar and the Hall of Fame	Il giro della leggenda, il collare d'oro e la Hall of Fame
-{0} grows up: {1}	{0} è cresciuto: {1}
+{0} grows up: {1}	{0} cresce: {1}
 . Follow the trail!	. Segui la scia!
 Level {0}! {1}	Livello {0}! {1}
 Mark 3 trees	Segna 3 alberi
@@ -592,7 +592,7 @@ Woof!	Bau!
 WOOF!	BAU!
 Welcome to the park! :happy:	Benvenuto al parco! :happy:
 Lure race anyone?	Corsa con la preda, qualcuno?
-Max is ready :grr:	Max è pronto :grr:
+Max is ready :grr:	Max vi aspetta :grr:
 No messages yet. Say woof!	Ancora nessun messaggio. Di' bau!
 Park (everyone)	Parco (tutti)
 ← All chats	Tutte le chat
@@ -654,7 +654,7 @@ Now: <b>{1}</b>.	Ora: <b>{1}</b>.
 <b>Bone Drop</b> (the field next to the Sports Arena) opens as a 2D game: drag your dog left and right, catch bones, and dodge the pots and cans the cat throws. 3 lives.	<b>Pioggia di ossi</b> (il campo vicino all'arena sportiva) si apre come gioco 2D: trascina il cane a destra e a sinistra, prendi gli ossi ed evita vasi e lattine lanciati dal gatto. 3 vite.
 <b>Show Ring:</b> alone, or with people in the waiting room.	<b>Ring:</b> da solo o con le persone nella sala d'attesa.
 ♥ friend	amico
-{0} bumps into {1}. What now?	{0} si è scontrato con {1}. E adesso?
+{0} bumps into {1}. What now?	{0} incontra {1}. E adesso?
 {0} is your friend now ♥	{0} ora è tuo amico ♥
 Good to see {0} again	Che bello rivederti, {0}
 Zoomies! Fun +30	Corsa pazza! Gioco +30
@@ -687,9 +687,9 @@ Sent…	Inviato…
 {0} accepted!	{0} ha accettato!
 City Circuit	Circuito cittadino
 City Winner	Vincitore di città
-Riverside City Show	Esposizione „Lungofiume“
-Old Town City Show	Esposizione „Città vecchia“
-Seaside City Show	Esposizione „In riva al mare“
+Riverside City Show	Esposizione «Lungofiume»
+Old Town City Show	Esposizione «Città vecchia»
+Seaside City Show	Esposizione «In riva al mare»
 National Circuit	Circuito nazionale
 National Champion	Campione nazionale
 Spring National	Nazionale di primavera
@@ -764,7 +764,7 @@ Next round: {0}	Prossimo turno: {0}
 Try again	Riprova
 Back to the park	Torna al parco
 {0} · result	{0} · risultato
-{1} points to <b>{2}</b>.	{1} punti per <b>{2}</b>.
+{1} points to <b>{2}</b>.	{1} indica <b>{2}</b>.
 Stages: {8} · your dog's stats count 40%	Fasi: {8} · le statistiche del cane valgono il 40%
 <b>+{10} points · +{11} 🦴</b>	<b>+{10} punti · +{11} 🦴</b>
 shown in lovely condition	presentato in splendida forma
@@ -827,7 +827,7 @@ after the yellow dot along the line	dietro il punto giallo lungo la linea
 Start at S	Parti da S
 Bait 🍖	Premio
 <b>alert</b>	<b>attento</b>
-Too much bait: your dog jumps!	Troppi premi: il cane salta!
+Too much bait: your dog jumps!	Troppi premi: salta!
 Good dog	Bravo cane
 Easy now!	Calma!
 BEEP!	BIIP!
@@ -973,7 +973,7 @@ Friends {14}	Amici {14}
 Invite friends	Invita amici
 Log out	Esci
 Log out?	Vuoi uscire?
-{0} is saved online. Log in again with your email and password, on this phone or another one.	{0} è salvato online. Accedi di nuovo con email e password, su questo telefono o un altro.
+{0} is saved online. Log in again with your email and password, on this phone or another one.	I dati di {0} sono salvati online. Accedi di nuovo con email e password, su questo telefono o un altro.
 Not saved online yet, so you stay logged in.	Non ancora salvato online, quindi resti collegato.
 Link copied: send it to your friends	Link copiato: mandalo ai tuoi amici
 The link of the game	Il link del gioco
@@ -1115,7 +1115,7 @@ Snowballs! Cross {0} lanes	Palle di neve! Attraversa {0} corsie
 Cross the street: {0} lanes	Attraversa la strada: {0} corsie
 Dig {0} holes without the owner seeing you	Scava {0} buche senza farti vedere dal padrone
 Bring the slipper to your dog house without being seen	Porta la ciabatta nella tua cuccia senza farti vedere
-The dog catcher is after you with his net! Pick up the 4 bus tickets and keep running. If he catches you, you go back to the start.	L'accalappiacani ti insegue con la rete! Prendi i 4 biglietti del bus e continua a correre. Se ti prende, torni all'inizio.
+The dog catcher is after you with his net! Pick up everything and keep running. If he catches you, you go back to the start.	L'accalappiacani ti insegue con la rete! Raccogli tutto e continua a correre. Se ti prende, torni all'inizio.
 Walk over them to pick them up. Stay out of the yellow views.	Passaci sopra per prenderli. Stai fuori dagli sguardi gialli.
 Walk over them to pick them up. The current pushes you while you swim.	Passaci sopra per prenderli. La corrente ti spinge mentre nuoti.
 They float in the water: swim to them.	Galleggiano nell'acqua: nuota fino a loro.
@@ -1150,7 +1150,7 @@ There is thick fog: you only see what is near.	C'è nebbia fitta: vedi solo le c
 It rains: the ground is slippery, turn early.	Piove: il terreno scivola, gira prima.
 It snows: everybody runs slower.	Nevica: tutti corrono più piano.
 One run, 4 scenes. The clock keeps going: 3 stars under <b>{0} s</b> in total.	Una corsa, 4 scene. L'orologio non si ferma: 3 stelle sotto <b>{0} s</b> in totale.
-Win by 2 seconds or more for 3 stars.	Vinci con almeno 2 secondi di vantaggio per 3 stelle.
+Win clearly, by half a second or more, for 3 stars.	Vinci con almeno mezzo secondo di vantaggio per 3 stelle.
 ⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.	se non perdi galline, ⭐⭐ se ne perdi una.
 Time limit: <b>{0} s</b>.	Tempo limite: <b>{0} s</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	sotto <b>{0} s</b>, ⭐⭐ sotto <b>{1} s</b>.{2}
@@ -1177,8 +1177,8 @@ Combo {0}	Serie {0}
 Miss! Wait for the circle	Mancato! Aspetta il cerchio
 Lick! {0}/{1}	Leccata! {0}/{1}
 Waaah! The kid saw you: 2 licks less	Uaaa! Il bambino ti ha visto: 2 leccate in meno
-Delivered to No. {0}! {1}/{2}	Consegnata al No. {0}! {1}/{2}
-Wrong door! This is No. {0}	Porta sbagliata! Questo è il No. {0}
+Delivered to No. {0}! {1}/{2}	Consegnata al n. {0}! {1}/{2}
+Wrong door! This is No. {0}	Porta sbagliata! Questo è il n. {0}
 ✉️ Letter for No. {0}	Lettera per il No. {0}
 ✉️ Letter for No. ??	Lettera per il No. ??
 🔥 HOT!	CALDISSIMO!
@@ -1238,7 +1238,7 @@ Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Segu
 Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO → SCAVA · scavati {0}/{1}. Annusa mostra la strada
 Stay in the green circle, dodge the sausages · {0}/{1} s	Resta nel cerchio verde, evita le salsicce · {0}/{1} s
 Follow close behind the kid and lick · {0}/{1}	Segui il bambino da vicino e lecca · {0}/{1}
-Letter for No. {0}. Read the signs at the fences	Lettera per il No. {0}. Leggi i cartelli sulle staccionate
+Letter for No. {0}. Read the signs at the fences	Lettera per il n. {0}. Leggi i cartelli sulle staccionate
 Which door was it? Sniff = look again (+3 s)	Quale porta era? Annusa = guarda di nuovo (+3 s)
 Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Segui il cartello: Freddo → Tiepido → CALDISSIMO · trovati {0}/{1}. Annusa mostra la strada
 1. Get muddy: stand in the brown puddle · {0}%	1. Infangati: stai nella pozzanghera marrone · {0}%
@@ -1253,7 +1253,7 @@ Catch the bus! It leaves in {0} s	Prendi il bus! Parte tra {0} s
 Get to the green side without being hit. Wait for a gap!	Arriva al lato verde senza farti colpire. Aspetta un varco!
 The fence: this is the edge of the place	La staccionata: qui finisce il posto
 A log! Tap Jump to jump over it	Un tronco! Tocca Salta per superarlo
-{0} was faster.	{0} è stato più veloce.
+{0} was faster.	{0} ti ha battuto.
 The fox took all the hens.	La volpe ha preso tutte le galline.
 Time is up.	Tempo scaduto.
 Not this time	Non stavolta
@@ -1475,7 +1475,7 @@ free place	posto libero
 a game	un gioco
 the puppy	il cucciolo
 Go on	Avanti
-{0} joined	{0} si è unito
+{0} joined	{0} partecipa
 Show Ring in 5 min, join me!	Ring tra 5 minuti, venite con me!
 My dog just won a growl-off	Il mio cane ha appena vinto la sfida di ringhi
 Good morning, park!	Buongiorno, parco!
@@ -1504,7 +1504,156 @@ but {0}	ma {0}
 Who plays {0} with me?	Chi gioca a {0} con me?
 {0} in the waiting room	{0} nella sala d'attesa
 Strong head, steady on the table, correct bite, but {0}.	Testa forte, tranquillo sul tavolo, morso corretto, ma {0}.
-{0} came to the park	{0} è arrivato al parco
+{0} came to the park	{0} ora è al parco
 {0} invites you to {1}	{0} ti invita a {1}
 Hello park, who wants to play?	Ciao parco, chi vuole giocare?
+Your email	La tua email
+You log in once on this phone. If it asks to save the password, say yes: next time you log in with your face or finger.	Su questo telefono entri una volta sola. Se ti chiede di salvare la password, di’ di sì: la prossima volta entri con il viso o il dito.
+Accept	Accetto
+Decline	Rifiuto
+Go now	Vai ora
+Invite again	Invita di nuovo
+Accepted ✓ You go there right after this game.	Accettato ✓ Ci vai subito dopo questa partita.
+Accepted ✓ This game is over, you can go.	Accettato ✓ Questa partita è finita, puoi andare.
+You are playing with people now. If you accept, you go there after this game.	Ora stai giocando con altre persone. Se accetti, ci vai dopo questa partita.
+If you accept, the game you are in now stops.	Se accetti, la partita che stai giocando si ferma.
+Your dog is not ready for this show yet.	Il tuo cane non è ancora pronto per questa esposizione.
+Waiting for an answer to your invitation…	Aspettiamo la risposta al tuo invito…
+Tap Start if you do not want to wait.	Tocca Inizia ora se non vuoi aspettare.
+Waiting for the others…	Aspettiamo gli altri…
+does not want to play now	non vuole giocare ora
+comes after the other game	arriva dopo l’altra partita
+invited, waiting for an answer…	invitato, aspettiamo la risposta…
+{0} does not want to play now	{0} non vuole giocare ora
+{0} comes after the other game	{0} arriva dopo l’altra partita
+All places in this game are taken	Tutti i posti in questa partita sono occupati
+{0} is not in the game any more	{0} non è più nel gioco
+That game has already started. Here is a new one, we are calling {0}	Quella partita è già iniziata. Eccone una nuova, chiamiamo {0}
+Notifications	Notifiche
+When there are people in the park	Quando c’è gente al parco
+We will call you when there are people in the park	Ti chiameremo quando c’è gente al parco
+Notifications are off	Le notifiche sono spente
+First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Prima aggiungi il gioco alla schermata Home (Condividi → Aggiungi alla schermata Home) e aprilo da lì
+Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Il tuo telefono non permette le notifiche per questo gioco. Attivale nelle impostazioni del telefono
+Shall we call you?	Ti chiamiamo?
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Quando c’è gente al parco, il telefono può avvisarti, così vieni a giocare insieme. Al massimo una volta ogni 4 ore, mai di notte. Puoi fermarlo quando vuoi: Menu → Altro → Notifiche.
+Yes, call me	Sì, chiamatemi
+No, thank you	No, grazie
+Judge: Mr. Ivanov	Giudice: Sig. Ivanov
+Judge: Mrs. Hall	Giudice: Sig.ra Hall
+Judge: Ms. Rossi	Giudice: Sig.ra Rossi
+Judge: Mr. Ivanov. {0} counts double.	Giudice: Sig. Ivanov. {0} vale doppio.
+Mr. Ivanov: “Strong head, {0}, but {1}.”	Sig. Ivanov: “Testa forte, {0}, ma {1}.
+Dog's name	Nome del cane
+Invite code, e.g. STF-AB12	Codice d'invito, es. STF-AB12
+Demo: any code works.	Demo: va bene qualsiasi codice.
+front (near)	davanti (vicina)
+back (near)	dietro (vicina)
+front (far)	davanti (lontana)
+back (far)	dietro (lontana)
+Legs set: ✓ {0} · {1} · {2} · {3}	Zampe a posto: ✓ {0} · {1} · {2} · {3}
+Legs set: {0}	Zampe a posto: {0}
+The judge checks: {0}	Il giudice controlla: {0}
+Triangle	Triangolo
+L-pattern	Figura a L
+So you made it to the nationals. {0} doesn't lose twice.	Così siete arrivati alle nazionali. {0} non perde due volte.
+New place: the Home & Yard!	Nuovo posto: Casa e cortile!
+New place: the Lake!	Nuovo posto: il Lago!
+New place: the City!	Nuovo posto: la Città!
+New place: the Forest!	Nuovo posto: il Bosco!
+New place: the Beach!	Nuovo posto: la Spiaggia!
+New place: the Agility Yard!	Nuovo posto: il Campo di agility!
+New place: the Farm!	Nuovo posto: la Fattoria!
+New place: the Mountain!	Nuovo posto: la Montagna!
+{0} mission	{0}, missione
+The National Circuit opens at level {0}.	Il Circuito nazionale apre al livello {0}.
+The World Show opens at level {0}.	L'Esposizione mondiale apre al livello {0}.
+combo ×{0}	serie ×{0}
+Red brindle	Tigrato rosso
+Fawn brindle	Tigrato fulvo
+Black brindle	Tigrato nero
+Blue brindle	Tigrato blu
+White brindle	Tigrato bianco
+Liver brindle	Tigrato fegato
+finished	finito
+<b>{0} online</b>: you, {1}. Everyone in the game can read this.	<b>{0} online</b>: tu, {1}. Tutti nel gioco possono leggere qui.
+Bought: {0}	Comprato: {0}
+Invite link copied: {0}	Link d'invito copiato: {0}
+{0} invites you to the Show Ring, but your dog is not ready for this show yet	{0} ti invita sul ring, ma il tuo cane non è ancora pronto per questa esposizione
+A crab! You dropped it. Go back for a new one	Oh no, un granchio! È caduto. Torna a prenderne un altro
+A goat! You dropped it. Go back for a new one	Oh no, una capra! È caduta. Torna a prenderne un'altra
+A cat! You dropped it. Go back for a new one	Oh no, un gatto! È caduto. Torna a prenderne un altro
+Learned: {0} level {1}!	Imparato: {0}, livello {1}!
+Or look for the others first	Oppure cerca prima gli altri
+{0}/{1} CACs → {2}	{0}/{1} CAC → {2}
+No. {0}	n. {0}
+Letter for No. {0}	Lettera per il n. {0}
+Letter for No. ??	Lettera per il n. ??
+{0} s / {1}	{0} s / {1}
+Mr. Ivanov: “{0}”	Sig. Ivanov: “{0}
+Needs: {0}	Serve: {0}
+invited	invito inviato
+{0} is your friend now	Tu e {0} ora siete amici
+1 points	1 punto
++1 points	+1 punto
+<b>+1 points</b>	<b>+1 punto</b>
+1 bones	1 osso
++1 bones	+1 osso
+<b>+1 bones</b>	<b>+1 osso</b>
+You have 1 bones.	Hai 1 osso.
+1 paws	1 zampa
+1 new	1 nuovo
+Collect {0} potatoes in {1} seconds	Raccogli {0} patate in {1} secondi
+Who plays Agility with me?	Chi gioca ad agility con me?
+Legs set: ✓ {0} ✓ {1} · {2} · {3}	Zampe a posto: ✓ {0} ✓ {1} · {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} · {3}	Zampe a posto: ✓ {0} ✓ {1} ✓ {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} ✓ {3}	Zampe a posto: ✓ {0} ✓ {1} ✓ {2} ✓ {3}
+New place: the Home & Yard!: {0}	Nuovo posto: Casa e cortile!: {0}
+New place: the Lake!: {0}	Nuovo posto: il Lago!: {0}
+New place: the City!: {0}	Nuovo posto: la Città!: {0}
+New place: the Forest!: {0}	Nuovo posto: il Bosco!: {0}
+New place: the Beach!: {0}	Nuovo posto: la Spiaggia!: {0}
+New place: the Agility Yard!: {0}	Nuovo posto: il Campo di agility!: {0}
+New place: the Farm!: {0}	Nuovo posto: la Fattoria!: {0}
+New place: the Mountain!: {0}	Nuovo posto: la Montagna!: {0}
+New: the Show Ring is open!: {0}	Novità: il ring è aperto!: {0}
+Mr. Ivanov points to <b>{0}</b>.	Sig. Ivanov indica <b>{0}</b>.
+Mr. Ivanov points to {0}.	Sig. Ivanov indica {0}.
+New place: the Home & Yard!: {0}. Follow the golden trail!	Nuovo posto: Casa e cortile!: {0}. Segui la scia d'oro!
+New place: the Lake!: {0}. Follow the golden trail!	Nuovo posto: il Lago!: {0}. Segui la scia d'oro!
+New place: the City!: {0}. Follow the golden trail!	Nuovo posto: la Città!: {0}. Segui la scia d'oro!
+New place: the Forest!: {0}. Follow the golden trail!	Nuovo posto: il Bosco!: {0}. Segui la scia d'oro!
+New place: the Beach!: {0}. Follow the golden trail!	Nuovo posto: la Spiaggia!: {0}. Segui la scia d'oro!
+New place: the Agility Yard!: {0}. Follow the golden trail!	Nuovo posto: il Campo di agility!: {0}. Segui la scia d'oro!
+New place: the Farm!: {0}. Follow the golden trail!	Nuovo posto: la Fattoria!: {0}. Segui la scia d'oro!
+New place: the Mountain!: {0}. Follow the golden trail!	Nuovo posto: la Montagna!: {0}. Segui la scia d'oro!
+New: the Show Ring is open!: {0}. Follow the golden trail!	Novità: il ring è aperto!: {0}. Segui la scia d'oro!
+Go to the YARD · TOYS sign and tap {0}	Vai al cartello CORTILE · GIOCHI e tocca {0}
+Follow the trail to the YARD · TOYS sign and tap {0}	Segui la scia fino al cartello CORTILE · GIOCHI e tocca {0}
+Go to the dock and tap {0}	Vai al molo e tocca {0}
+Follow the trail to the dock and tap {0}	Segui la scia fino al molo e tocca {0}
+Go to the CITY BUS stop and tap {0}	Vai alla fermata BUS CITTÀ e tocca {0}
+Follow the trail to the CITY BUS stop and tap {0}	Segui la scia fino alla fermata BUS CITTÀ e tocca {0}
+Go to the FOREST TRAIL sign and tap {0}	Vai al cartello SENTIERO DEL BOSCO e tocca {0}
+Follow the trail to the FOREST TRAIL sign and tap {0}	Segui la scia fino al cartello SENTIERO DEL BOSCO e tocca {0}
+Go to the BEACH BUS stop and tap {0}	Vai alla fermata BUS SPIAGGIA e tocca {0}
+Follow the trail to the BEACH BUS stop and tap {0}	Segui la scia fino alla fermata BUS SPIAGGIA e tocca {0}
+Go to the BEACH & MORE BUS stop and tap {0}	Vai alla fermata BUS SPIAGGIA E ALTRO e tocca {0}
+Follow the trail to the BEACH & MORE BUS stop and tap {0}	Segui la scia fino alla fermata BUS SPIAGGIA E ALTRO e tocca {0}
+Chase the cat {0} times	Insegui il gatto {0} volte
+Catch the cat · {0}/{1}	Prendi il gatto · {0}/{1}
+Chase the duck {0} times	Insegui l'anatra {0} volte
+Catch the duck · {0}/{1}	Prendi l'anatra · {0}/{1}
+Chase the squirrel {0} times	Insegui lo scoiattolo {0} volte
+Catch the squirrel · {0}/{1}	Prendi lo scoiattolo · {0}/{1}
+Chase the gull {0} times	Insegui il gabbiano {0} volte
+Catch the gull · {0}/{1}	Prendi il gabbiano · {0}/{1}
+Chase the chicken {0} times	Insegui la gallina {0} volte
+Catch the chicken · {0}/{1}	Prendi la gallina · {0}/{1}
+Chase the hare {0} times	Insegui la lepre {0} volte
+Catch the hare · {0}/{1}	Prendi la lepre · {0}/{1}
+Chase the fox {0} times	Insegui la volpe {0} volte
+Catch the fox · {0}/{1}	Prendi la volpe · {0}/{1}
+Hi!	Ciao!
+The fisherman saw you! Back to the start	Il pescatore ti ha visto! Torna all'inizio
 `;

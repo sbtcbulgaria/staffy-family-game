@@ -72,7 +72,7 @@ NEWS	ВЕСТНИК
 Sniff	Души
 Drink	Пий
 Eat	Яж
-Sleep	Сън
+Sleep	Спи
 Show	Изложба
 Race	Старт
 Throw	Хвърли
@@ -85,7 +85,7 @@ Fun	Забава
 Happy	Щастлив
 LOL	Смях
 Wink	Намигване
-Wow	Леле
+Wow	Уау
 Sad	Тъжен
 Grumpy	Сърдит
 Sleepy	Сънен
@@ -139,7 +139,7 @@ Shoulders	Рамене
 Hindquarters	Задница
 Tail	Опашка
 Good	Добре
-Needs	Трябва
+Needs	Нужди
 Needs {0}	Трябва {0}
 Info	Инфо
 Dogs	Кучета
@@ -161,7 +161,7 @@ Brindle	Тигрова
 None	Няма
 Chest	Гърди
 Collar	Нашийник
-Handler	Стопанин
+Handler	Водач
 Man	Мъж
 Woman	Жена
 Skin	Кожа
@@ -248,7 +248,7 @@ OK	Добре
 Tug of War	Дърпане на въже
 Tug of War with	Дърпане на въже с
 Tug of War is played on the grass in the park. Go there first.	Въжето се дърпа на тревата в парка. Първо отиди там.
-{0} is busy now. Try again soon.	{0} е зает сега. Опитай след малко.
+{0} is busy now. Try again soon.	{0} има друга работа. Опитай след малко.
 There is no room here. Go to an open place on the grass.	Тук няма място. Отиди на открито на тревата.
 Tap fast while the button is green. When it turns red the other dog pulls: do not tap, hold still!	Натискай бързо, докато бутонът е зелен. Когато стане червен, другото куче дърпа: не натискай, дръж се!
 It is resting: tap, tap, tap!	Почива си: натискай бързо!
@@ -256,8 +256,8 @@ Careful, it takes a breath…	Внимавай, поема въздух…
 It pulls! Do not tap, hold still!	Дърпа! Не натискай, дръж се!
 HOLD!	ДРЪЖ!
 {0} lets go of the rope.	{0} пусна въжето.
-{0} was stronger. Tap only while the button is green.	{0} беше по-силен. Натискай само докато бутонът е зелен.
-Strength is now {0}	Сила вече е {0}
+{0} was stronger. Tap only while the button is green.	{0} дръпна по-силно. Натискай само докато бутонът е зелен.
+Strength is now {0}	Силата вече е {0}
 +{0} points	+{0} точки
 {0} points	{0} точки
 {0} paws	{0} лапи
@@ -440,7 +440,7 @@ Block	Блокирай
 Unblock	Отблокирай
 Blocked	Блокирани
 Block {0}?	Да блокирам ли {0}?
-{0} is blocked	{0} е блокиран
+{0} is blocked	Блокира {0}
 block	блокирай
 Block and report to the club	Блокирай и докладвай на клуба
 You will not see messages, photos, paws or invitations from this player any more. They are not told about it. You can unblock them in Barkline, under Private.	Вече няма да виждаш съобщения, снимки, лапи и покани от този играч. Той не разбира за това. Можеш да го отблокираш в Barkline, в Лични.
@@ -454,7 +454,7 @@ at the Beach	на плажа
 at the Agility Yard	на аджилити площадката
 at the Farm	във фермата
 on the Mountain	в планината
-Champion age	Възраст за шампион
+Champion age	Зряло куче
 Daily missions	Мисии за деня
 The Lake is open (learn Swim in the Map)	Езерото е отворено (научи Плуване от Картата)
 3 daily missions in every place	3 мисии за деня на всяко място
@@ -506,7 +506,7 @@ Find your 3 hidden toys	Намери 3-те си скрити играчки
 Swim to the island and bring the stick back	Преплувай до острова и донеси пръчката
 Take the newspaper to the green door, 3 times	Занеси вестника до зелената врата 3 пъти
 Find Bella's lost ball and bring it back	Намери изгубената топка на Bella и я върни
-Beach bus	Автобус за плажа
+Beach bus	Автобус плаж
 Shells, waves and buried treasure	Миди, вълни и заровено съкровище
 Agility Yard	Аджилити площадка
 Gates, bars, tunnels	Врати, препятствия, тунели
@@ -583,7 +583,7 @@ Woof!	Бау!
 WOOF!	БАУ!
 Welcome to the park! :happy:	Добре дошъл в парка! :happy:
 Lure race anyone?	Някой за гонене на примамката?
-Max is ready :grr:	Max е готов :grr:
+Max is ready :grr:	Max чака :grr:
 No messages yet. Say woof!	Още няма съобщения. Кажи бау!
 Park (everyone)	Парк (всички)
 ← All chats	Всички чатове
@@ -607,7 +607,7 @@ Will trade a sock for a treat.	Давам чорап за лакомство.
 Friend ♥	Приятел
 Paw given today ✓	Лапа дадена днес
 🐾 Give paw	Дай лапа
-Handler: <b>{5}</b> · {6} · {7}	Стопанин: <b>{5}</b> · {6} · {7}
+Handler: <b>{5}</b> · {6} · {7}	Водач: <b>{5}</b> · {6} · {7}
 Level {8}	Ниво {8}
 Chase me?	Гониш ли ме?
 💬 Message	Съобщение
@@ -631,7 +631,7 @@ Everything is open. Open the Map to start.	Всичко е отворено. О�
 The Show Ring is open. Walk in through the gate.	Рингът е отворен. Влез през портата.
 Watch the text at the bottom	Гледай текста долу
 Start from the beginning?	Да започнем ли отначало?
-Your dog, level, points, trophies and friends in this demo are deleted. You make a new dog and handler.	Кучето, нивото, точките, трофеите и приятелите ти се изтриват. Правиш ново куче и стопанин.
+Your dog, level, points, trophies and friends in this demo are deleted. You make a new dog and handler.	Кучето, нивото, точките, трофеите и приятелите ти се изтриват. Правиш ново куче и водач.
 Yes, start again	Да, отначало
 Level {2}	Ниво {2}
 Every level opens something new in the world. The trail leads you there.	Всяко ниво отваря нещо ново в света. Следата те води дотам.
@@ -644,7 +644,7 @@ Now: <b>{1}</b>.	Сега: <b>{1}</b>.
 <b>Needs:</b> 🍖 food (red bowl), 💧 water (blue bowl), 🌳 pee (outside, at a tree), 💤 sleep (the bed), 🎾 fun (toys or other dogs). They go down slowly, even when the game is closed. Your dog never gets sick, it is only sad and weaker in the ring.	<b>Нужди:</b> 🍖 храна (червена купа), 💧 вода (синя купа), 🌳 пишкане (навън, до дърво), 💤 сън (леглото), 🎾 забава (играчки или други кучета). Намаляват бавно, дори когато играта е затворена. Кучето никога не се разболява, само е тъжно и по-слабо на ринга.
 <b>Other dogs:</b> walk into one to meet it: Sniff, Play or Growl. Tap a dog to see its card and send it a message.	<b>Други кучета:</b> ела до някое, за да се запознаете: Подуши, Играй или Ръмжи. Докосни куче, за да видиш картата му и да му пишеш.
 <b>Barkline 💬</b> (top): the park chat for everyone, and private chats. You write as your dog.	<b>Barkline 💬</b> (горе): чатът на парка за всички и лични чатове. Пишеш като твоето куче.
-<b>The big round button</b> changes with the place: Drink, Eat, Sleep, Pee, Dig, Play, Race, Show. When you reach the right spot it turns <b>orange</b> and a bubble says what to tap.	<b>Големият кръгъл бутон</b> се сменя според мястото: Пий, Яж, Спи, Пишкай, Копай, Играй, Състезание, Изложба. Когато стигнеш точното място, става <b>оранжев</b> и балонче казва какво да натиснеш.
+<b>The big round button</b> changes with the place: Drink, Eat, Sleep, Pee, Dig, Play, Race, Show. When you reach the right spot it turns <b>orange</b> and a bubble says what to tap.	<b>Големият кръгъл бутон</b> се сменя според мястото: Пий, Яж, Спи, Пишкай, Копай, Играй, Старт, Изложба. Когато стигнеш точното място, става <b>оранжев</b> и балонче казва какво да натиснеш.
 <b>Bone Drop</b> (the field next to the Sports Arena) opens as a 2D game: drag your dog left and right, catch bones, and dodge the pots and cans the cat throws. 3 lives.	<b>Дъжд от кокали</b> (полето до Спортната арена) се отваря като 2D игра: дърпай кучето наляво и надясно, хващай кокали и се пази от саксиите и кутиите, които хвърля котката. 3 живота.
 <b>Show Ring:</b> alone, or with people in the waiting room.	<b>Ринг:</b> сам или с хора от чакалнята.
 ♥ friend	приятел
@@ -681,9 +681,9 @@ Sent…	Изпратено…
 {0} accepted!	{0} прие!
 City Circuit	Градски турнир
 City Winner	Градски победител
-Riverside City Show	Градска изложба „Край реката“
-Old Town City Show	Градска изложба „Стария град“
-Seaside City Show	Градска изложба „Край морето“
+Riverside City Show	Градска изложба «Край реката»
+Old Town City Show	Градска изложба «Стария град»
+Seaside City Show	Градска изложба «Край морето»
 National Circuit	Национален турнир
 National Champion	Национален шампион
 Spring National	Пролетна национална
@@ -758,7 +758,7 @@ Next round: {0}	Следващ кръг: {0}
 Try again	Опитай пак
 Back to the park	Обратно в парка
 {0} · result	{0} · резултат
-{1} points to <b>{2}</b>.	{1} точки до <b>{2}</b>.
+{1} points to <b>{2}</b>.	{1} посочва <b>{2}</b>.
 Stages: {8} · your dog's stats count 40%	Етапи: {8} · показателите на кучето са 40%
 <b>+{10} points · +{11} 🦴</b>	<b>+{10} точки · +{11} 🦴</b>
 shown in lovely condition	представено в чудесна форма
@@ -821,7 +821,7 @@ after the yellow dot along the line	след жълтата точка по ли
 Start at S	Започни от S
 Bait 🍖	Лакомство
 <b>alert</b>	<b>будно</b>
-Too much bait: your dog jumps!	Много лакомства: кучето скача!
+Too much bait: your dog jumps!	Много лакомства: скача!
 Good dog	Добро куче
 Easy now!	Спокойно!
 BEEP!	БИИП!
@@ -888,7 +888,7 @@ The game for people who love Staffordshire bull terriers. It is <b>by invitation
 Choose carefully: the name cannot be changed later.	Избери внимателно: името не може да се сменя после.
 Name: <b>{0}</b> · the name cannot be changed	Име: <b>{0}</b> · името не може да се сменя
 Chest and paws	Гърди и лапи
-You, the handler	Ти, стопанинът
+You, the handler	Ти, водачът
 You walk your dog into the Show Ring.	Ти водиш кучето на ринга.
 Your country	Твоята държава
 Your points count for your country's team.	Точките ти се броят за отбора на твоята държава.
@@ -978,12 +978,12 @@ Confidence {11}	Увереност {11}
 Won growl-offs	Спечелени ръмжения
 Trophy cabinet	Витрина с трофеи
 Friends {14}	Приятели {14}
-✏️ Edit dog and handler	Промени кучето и стопанина
+✏️ Edit dog and handler	Промени кучето и водача
 🛍️ Shop	Магазин
 Invite friends	Покани приятели
 Log out	Изход
 Log out?	Да излезеш ли?
-{0} is saved online. Log in again with your email and password, on this phone or another one.	{0} е запазен онлайн. Влез пак с имейла и паролата си от този или друг телефон.
+{0} is saved online. Log in again with your email and password, on this phone or another one.	Кучето {0} е запазено онлайн. Влез пак с имейла и паролата си от този или друг телефон.
 Not saved online yet, so you stay logged in.	Още не е запазено онлайн, затова оставаш в профила си.
 In the full game you log in with <b>Google or your email</b>. Your dog is kept on the server, so you can log out, change phones and log in again: nothing is lost.	В пълната игра влизаш с <b>Google или имейл</b>. Кучето се пази на сървъра и можеш да излезеш, да смениш телефона и да влезеш пак: нищо не се губи.
 In this demo the dog lives only on this phone. Logging out here <b>deletes the demo dog</b>.	В това демо кучето живее само на този телефон. Ако излезеш, <b>демо кучето се изтрива</b>.
@@ -1131,7 +1131,7 @@ Snowballs! Cross {0} lanes	Снежни топки! Пресечи {0} пъте�
 Cross the street: {0} lanes	Пресечи улицата: {0} платна
 Dig {0} holes without the owner seeing you	Изкопай {0} дупки, без стопанинът да те види
 Bring the slipper to your dog house without being seen	Занеси чехъла в къщичката си, без да те видят
-The dog catcher is after you with his net! Pick up the 4 bus tickets and keep running. If he catches you, you go back to the start.	Ловецът на кучета те гони с мрежата! Вземи 4-те билета за автобуса и не спирай да тичаш. Ако те хване, се връщаш в началото.
+The dog catcher is after you with his net! Pick up everything and keep running. If he catches you, you go back to the start.	Ловецът на кучета те гони с мрежата! Събери всичко и не спирай да тичаш. Ако те хване, се връщаш в началото.
 Walk over them to pick them up. Stay out of the yellow views.	Мини през тях, за да ги вземеш. Стой далеч от жълтите погледи.
 Walk over them to pick them up. The current pushes you while you swim.	Мини през тях, за да ги вземеш. Течението те бута, докато плуваш.
 They float in the water: swim to them.	Плават във водата: плувай до тях.
@@ -1166,7 +1166,7 @@ There is thick fog: you only see what is near.	Има гъста мъгла: в�
 It rains: the ground is slippery, turn early.	Вали дъжд: земята е хлъзгава, завивай по-рано.
 It snows: everybody runs slower.	Вали сняг: всички тичат по-бавно.
 One run, 4 scenes. The clock keeps going: 3 stars under <b>{0} s</b> in total.	Едно бягане, 4 сцени. Часовникът не спира: 3 звезди под <b>{0} сек</b> общо.
-Win by 2 seconds or more for 3 stars.	Победи с 2 или повече секунди за 3 звезди.
+Win clearly, by half a second or more, for 3 stars.	Победи с поне половин секунда за 3 звезди.
 ⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.	ако не загубиш кокошка, ⭐⭐ ако загубиш една.
 Time limit: <b>{0} s</b>.	Време: <b>{0} сек</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	под <b>{0} сек</b>, ⭐⭐ под <b>{1} сек</b>.{2}
@@ -1193,8 +1193,8 @@ Combo {0}	Серия {0}
 Miss! Wait for the circle	Мимо! Изчакай кръга
 Lick! {0}/{1}	Близна! {0}/{1}
 Waaah! The kid saw you: 2 licks less	Уааа! Детето те видя: 2 близвания по-малко
-Delivered to No. {0}! {1}/{2}	Доставено на No. {0}! {1}/{2}
-Wrong door! This is No. {0}	Грешна врата! Това е No. {0}
+Delivered to No. {0}! {1}/{2}	Доставено на № {0}! {1}/{2}
+Wrong door! This is No. {0}	Грешна врата! Това е № {0}
 ✉️ Letter for No. {0}	Писмо за No. {0}
 ✉️ Letter for No. ??	Писмо за No. ??
 🔥 HOT!	ГОРЕЩО!
@@ -1254,7 +1254,7 @@ Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Сл
 Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Следвай табелата: Студено → Топло → ГОРЕЩО → КОПАЙ · изкопани {0}/{1}. Души показва пътя
 Stay in the green circle, dodge the sausages · {0}/{1} s	Стой в зеления кръг, пази се от надениците · {0}/{1} сек
 Follow close behind the kid and lick · {0}/{1}	Върви плътно зад детето и ближи · {0}/{1}
-Letter for No. {0}. Read the signs at the fences	Писмо за No. {0}. Чети табелите по оградите
+Letter for No. {0}. Read the signs at the fences	Писмо за № {0}. Чети табелите по оградите
 Which door was it? Sniff = look again (+3 s)	Коя врата беше? Души = виж пак (+3 сек)
 Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Следвай табелата: Студено → Топло → ГОРЕЩО · намерени {0}/{1}. Души показва пътя
 1. Get muddy: stand in the brown puddle · {0}%	1. Изкаляй се: стой в кафявата локва · {0}%
@@ -1498,7 +1498,7 @@ alert	нащрек
 Down and back	Напред и обратно
 free place	свободно място
 a game	игра
-the puppy	кутрето
+the puppy	кученцето
 Go on	Продължи
 {0} joined	{0} се включи
 Show Ring in 5 min, join me!	Ринг след 5 мин, елате с мен!
@@ -1532,4 +1532,153 @@ Strong head, steady on the table, correct bite, but {0}.	Силна глава, 
 {0} came to the park	{0} дойде в парка
 {0} invites you to {1}	{0} те кани на {1}
 Hello park, who wants to play?	Здравей, парк, кой иска да играе?
+Your email	Твоят имейл
+You log in once on this phone. If it asks to save the password, say yes: next time you log in with your face or finger.	На този телефон влизаш само веднъж. Ако телефонът те попита да запази паролата, кажи „да“: следващия път влизаш с лице или пръст.
+Accept	Приемам
+Decline	Отказвам
+Go now	Отиди сега
+Invite again	Покани пак
+Accepted ✓ You go there right after this game.	Прието ✓ Отиваш там веднага след тази игра.
+Accepted ✓ This game is over, you can go.	Прието ✓ Тази игра свърши, можеш да отидеш.
+You are playing with people now. If you accept, you go there after this game.	Сега играеш с хора. Ако приемеш, отиваш там след тази игра.
+If you accept, the game you are in now stops.	Ако приемеш, сегашната ти игра спира.
+Your dog is not ready for this show yet.	Твоето куче още не е готово за тази изложба.
+Waiting for an answer to your invitation…	Чакаме отговор на поканата ти…
+Tap Start if you do not want to wait.	Натисни „Започни сега“, ако не искаш да чакаш.
+Waiting for the others…	Чакаме другите…
+does not want to play now	не иска да играе сега
+comes after the other game	идва след другата игра
+invited, waiting for an answer…	поканен, чакаме отговор…
+{0} does not want to play now	{0} не иска да играе сега
+{0} comes after the other game	{0} идва след другата игра
+All places in this game are taken	Всички места в тази игра са заети
+{0} is not in the game any more	{0} вече не е в играта
+That game has already started. Here is a new one, we are calling {0}	Онази игра вече започна. Ето нова, викаме {0}
+Notifications	Известия
+When there are people in the park	Когато в парка има хора
+We will call you when there are people in the park	Ще те повикаме, когато в парка има хора
+Notifications are off	Известията са спрени
+First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Първо добави играта на началния екран (Сподели → Към начален екран) и я отвори оттам
+Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Телефонът ти не позволява известия за тази игра. Включи ги от настройките на телефона
+Shall we call you?	Да те викаме ли?
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Когато в парка има хора, телефонът може да ти казва, за да дойдеш и да играете заедно. Най-много веднъж на 4 часа и никога нощем. Можеш да го спреш по всяко време: Меню → Още → Известия.
+Yes, call me	Да, викайте ме
+No, thank you	Не, благодаря
+Judge: Mr. Ivanov	Съдия: Г-н Иванов
+Judge: Mrs. Hall	Съдия: Г-жа Хол
+Judge: Ms. Rossi	Съдия: Г-жа Роси
+Judge: Mr. Ivanov. {0} counts double.	Съдия: Г-н Иванов. {0} се брои двойно.
+Mr. Ivanov: “Strong head, {0}, but {1}.”	Г-н Иванов: „Силна глава, {0}, но {1}.
+Dog's name	Име на кучето
+Invite code, e.g. STF-AB12	Код за покана, напр. STF-AB12
+Demo: any code works.	Демо: всеки код става.
+front (near)	преден (близък)
+back (near)	заден (близък)
+front (far)	преден (далечен)
+back (far)	заден (далечен)
+Legs set: ✓ {0} · {1} · {2} · {3}	Нагласени крака: ✓ {0} · {1} · {2} · {3}
+Legs set: {0}	Нагласени крака: {0}
+The judge checks: {0}	Съдията проверява: {0}
+Triangle	Триъгълник
+L-pattern	Фигура L
+So you made it to the nationals. {0} doesn't lose twice.	Значи стигна до националните. {0} не губи два пъти.
+New place: the Home & Yard!	Ново място: Дом и двор!
+New place: the Lake!	Ново място: Езерото!
+New place: the City!	Ново място: Градът!
+New place: the Forest!	Ново място: Гората!
+New place: the Beach!	Ново място: Плажът!
+New place: the Agility Yard!	Ново място: Аджилити площадката!
+New place: the Farm!	Ново място: Фермата!
+New place: the Mountain!	Ново място: Планината!
+{0} mission	{0}, мисия
+The National Circuit opens at level {0}.	Националният турнир отваря на ниво {0}.
+The World Show opens at level {0}.	Световната изложба отваря на ниво {0}.
+combo ×{0}	серия ×{0}
+Red brindle	Червена тигрова
+Fawn brindle	Пясъчна тигрова
+Black brindle	Черна тигрова
+Blue brindle	Синя тигрова
+White brindle	Бяла тигрова
+Liver brindle	Кафява тигрова
+finished	готово
+<b>{0} online</b>: you, {1}. Everyone in the game can read this.	<b>{0} онлайн</b>: ти, {1}. Всички в играта могат да четат това.
+Bought: {0}	Купено: {0}
+Invite link copied: {0}	Линкът за покана е копиран: {0}
+{0} invites you to the Show Ring, but your dog is not ready for this show yet	{0} те кани на ринга, но твоето куче още не е готово за тази изложба
+A crab! You dropped it. Go back for a new one	О, не, рак! Изпусна го. Върни се за ново
+A goat! You dropped it. Go back for a new one	О, не, коза! Разсипа я. Върни се за нова
+A cat! You dropped it. Go back for a new one	О, не, котка! Изпусна го. Върни се за ново
+Learned: {0} level {1}!	Научено: {0}, ниво {1}!
+Or look for the others first	Или първо потърси другите
+{0}/{1} CACs → {2}	{0}/{1} CAC → {2}
+No. {0}	Номер {0}
+Letter for No. {0}	Писмо за № {0}
+Letter for No. ??	Писмо за № ??
+{0} s / {1}	{0} сек / {1}
+Mr. Ivanov: “{0}”	Г-н Иванов: „{0}
+Needs: {0}	Трябва: {0}
+invited	покана изпратена
+{0} is your friend now	С {0} вече сте приятели
+1 points	1 точка
++1 points	+1 точка
+<b>+1 points</b>	<b>+1 точка</b>
+1 bones	1 кокал
++1 bones	+1 кокал
+<b>+1 bones</b>	<b>+1 кокал</b>
+You have 1 bones.	Имаш 1 кокал.
+1 paws	1 лапа
+1 new	1 ново
+Collect {0} potatoes in {1} seconds	Събери {0} картофа за {1} секунди
+Who plays Agility with me?	Кой ще играе аджилити с мен?
+Legs set: ✓ {0} ✓ {1} · {2} · {3}	Нагласени крака: ✓ {0} ✓ {1} · {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} · {3}	Нагласени крака: ✓ {0} ✓ {1} ✓ {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} ✓ {3}	Нагласени крака: ✓ {0} ✓ {1} ✓ {2} ✓ {3}
+New place: the Home & Yard!: {0}	Ново място: Дом и двор!: {0}
+New place: the Lake!: {0}	Ново място: Езерото!: {0}
+New place: the City!: {0}	Ново място: Градът!: {0}
+New place: the Forest!: {0}	Ново място: Гората!: {0}
+New place: the Beach!: {0}	Ново място: Плажът!: {0}
+New place: the Agility Yard!: {0}	Ново място: Аджилити площадката!: {0}
+New place: the Farm!: {0}	Ново място: Фермата!: {0}
+New place: the Mountain!: {0}	Ново място: Планината!: {0}
+New: the Show Ring is open!: {0}	Ново: рингът е отворен!: {0}
+Mr. Ivanov points to <b>{0}</b>.	Г-н Иванов посочва <b>{0}</b>.
+Mr. Ivanov points to {0}.	Г-н Иванов посочва {0}.
+New place: the Home & Yard!: {0}. Follow the golden trail!	Ново място: Дом и двор!: {0}. Следвай златната следа!
+New place: the Lake!: {0}. Follow the golden trail!	Ново място: Езерото!: {0}. Следвай златната следа!
+New place: the City!: {0}. Follow the golden trail!	Ново място: Градът!: {0}. Следвай златната следа!
+New place: the Forest!: {0}. Follow the golden trail!	Ново място: Гората!: {0}. Следвай златната следа!
+New place: the Beach!: {0}. Follow the golden trail!	Ново място: Плажът!: {0}. Следвай златната следа!
+New place: the Agility Yard!: {0}. Follow the golden trail!	Ново място: Аджилити площадката!: {0}. Следвай златната следа!
+New place: the Farm!: {0}. Follow the golden trail!	Ново място: Фермата!: {0}. Следвай златната следа!
+New place: the Mountain!: {0}. Follow the golden trail!	Ново място: Планината!: {0}. Следвай златната следа!
+New: the Show Ring is open!: {0}. Follow the golden trail!	Ново: рингът е отворен!: {0}. Следвай златната следа!
+Go to the YARD · TOYS sign and tap {0}	Отиди до табелата ДВОР · ИГРАЧКИ и натисни {0}
+Follow the trail to the YARD · TOYS sign and tap {0}	Следвай следата до табелата ДВОР · ИГРАЧКИ и натисни {0}
+Go to the dock and tap {0}	Отиди до кея и натисни {0}
+Follow the trail to the dock and tap {0}	Следвай следата до кея и натисни {0}
+Go to the CITY BUS stop and tap {0}	Отиди до спирката АВТОБУС ГРАД и натисни {0}
+Follow the trail to the CITY BUS stop and tap {0}	Следвай следата до спирката АВТОБУС ГРАД и натисни {0}
+Go to the FOREST TRAIL sign and tap {0}	Отиди до табелата ГОРСКА ПЪТЕКА и натисни {0}
+Follow the trail to the FOREST TRAIL sign and tap {0}	Следвай следата до табелата ГОРСКА ПЪТЕКА и натисни {0}
+Go to the BEACH BUS stop and tap {0}	Отиди до спирката АВТОБУС ПЛАЖ и натисни {0}
+Follow the trail to the BEACH BUS stop and tap {0}	Следвай следата до спирката АВТОБУС ПЛАЖ и натисни {0}
+Go to the BEACH & MORE BUS stop and tap {0}	Отиди до спирката АВТОБУС ПЛАЖ И ДРУГИ и натисни {0}
+Follow the trail to the BEACH & MORE BUS stop and tap {0}	Следвай следата до спирката АВТОБУС ПЛАЖ И ДРУГИ и натисни {0}
+Chase the cat {0} times	Гони котката {0} пъти
+Catch the cat · {0}/{1}	Хвани котката · {0}/{1}
+Chase the duck {0} times	Гони патицата {0} пъти
+Catch the duck · {0}/{1}	Хвани патицата · {0}/{1}
+Chase the squirrel {0} times	Гони катерицата {0} пъти
+Catch the squirrel · {0}/{1}	Хвани катерицата · {0}/{1}
+Chase the gull {0} times	Гони чайката {0} пъти
+Catch the gull · {0}/{1}	Хвани чайката · {0}/{1}
+Chase the chicken {0} times	Гони кокошката {0} пъти
+Catch the chicken · {0}/{1}	Хвани кокошката · {0}/{1}
+Chase the hare {0} times	Гони заека {0} пъти
+Catch the hare · {0}/{1}	Хвани заека · {0}/{1}
+Chase the fox {0} times	Гони лисицата {0} пъти
+Catch the fox · {0}/{1}	Хвани лисицата · {0}/{1}
+Hi!	Хей!
+The fisherman saw you! Back to the start	Рибарят те видя! Обратно в началото
 `;

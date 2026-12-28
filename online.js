@@ -23,16 +23,19 @@ export async function signUp(code,mail,pw){if(!OPEN){code=normCode(code);await o
  if(!auth.currentUser)await slow(F.createUserWithEmailAndPassword(auth,mail,pw));me.uid=auth.currentUser.uid;await claim(code)}
 export async function logIn(mail,pw,code){const r=await slow(F.signInWithEmailAndPassword(auth,mail,pw));await check(r.user);
  if(!me.member){if(!code&&!OPEN)throw{code:'nocode'};await claim(normCode(code))}}
-export const reset=mail=>slow(F.sendPasswordResetEmail(auth,mail));
-export const logOut=()=>F.signOut(auth);
+export const reset=(mail,lang)=>{if(lang)auth.languageCode=lang;return slow(F.sendPasswordResetEmail(auth,mail))};
+export const logOut=async()=>{if(note.is())await note.stop().catch(()=>{});return F.signOut(auth)};
 export const errText=e=>({invite:'This invite code does not work, or somebody has already used it. Ask your friend for a new one.',nocode:'This account has no invite yet. Type your invite code above and try again.',net:'No answer from the server. Check your internet and try again.',
  'auth/email-already-in-use':'There is already an account with this email. Tap “I already have a dog”.','auth/invalid-email':'This email does not look right.','auth/missing-email':'Type your email first.','auth/weak-password':'The password must have at least 6 characters.','auth/missing-password':'Type a password.',
  'auth/invalid-credential':'Wrong email or password.','auth/wrong-password':'Wrong email or password.','auth/user-not-found':'Wrong email or password.','auth/too-many-requests':'Too many tries. Wait a few minutes.','auth/network-request-failed':'No internet. Try again when you are online.'}[e&&e.code]||'Something went wrong. Please try again.');
 // the whole game state as one text, without the chat (photos would make it too big)
 const pack=st=>{const o=Object.assign({},st);delete o.chat;return JSON.stringify(o)};
 let lastSent='';
+// when this phone last saved or loaded: a newer save on the server comes from another phone
+let mine=0;export const saved=t=>{mine=t||0};
+export async function newer(){if(!mine)return false;const t=await slow(val(`users/${me.uid}/t`));return+t>mine+500}
 export async function push(st){if(!ON||!me.member||!st.me)return;const s=pack(st),k=s.replace(/"t":\d+/,'');if(k==lastSent)return;
- await slow(F.update(at('users/'+me.uid),{save:s,t:st.t}));lastSent=k}
+ await slow(F.update(at('users/'+me.uid),{save:s,t:st.t}));lastSent=k;mine=st.t}
 export async function pull(){const v=await slow(val(`users/${me.uid}/save`));try{return v?JSON.parse(v):null}catch(e){return null}}
 // 3 invites for every player: each one lives in a numbered slot, so nobody can make more
 export async function invites(){const have=await slow(val('slots/'+me.uid))||{},out=[];
@@ -61,18 +64,34 @@ export const live={
  event:(to,n,k)=>slow(F.set(F.push(at('ev/'+to)),{u:me.uid,n,k,t:F.serverTimestamp()})),
  events:cb=>F.onChildAdded(at('ev/'+me.uid),s=>{const v=s.val();F.remove(s.ref).catch(()=>{});cb(v)})};
 /* ---- races with real people: a room = i (info), pl (players), live (positions), res (results) ---- */
-let off_=0;const rp=(r,p)=>at(`rooms/${r}${p?'/'+p:''}`);
-export const room={WAIT:60000,MAX:5,now:()=>Date.now()+off_,
- clock:()=>F.onValue(at('.info/serverTimeOffset'),s=>{off_=s.val()||0}),
- async find(g){const all=(await slow(F.get(F.query(at('rooms'),F.orderByChild('i/k'),F.equalTo(g+'|wait'))))).val()||{};let best=null;
-  for(const[id,r]of Object.entries(all)){const n=Object.keys(r.pl||{}).length;if(room.now()-r.i.t>36e5){F.remove(rp(id)).catch(()=>{});continue}if(n&&n<room.MAX&&r.i.t+room.WAIT-room.now()>5000&&(!best||r.i.t<best.t))best={id,t:r.i.t}}return best&&best.id},
+let off_=0,synced_=false;const rp=(r,p)=>at(`rooms/${r}${p?'/'+p:''}`);
+let keep=null,keepId=null;const unkeep=()=>{if(keep)keep();keep=keepId=null};
+// how many people fit: a class of the Show Ring has 3, 4 or 5 dogs with people
+export const room={WAIT:60000,MAX:5,max:g=>/^ring-/.test(g)?3+ +g[5]:5,now:()=>Date.now()+off_,
+ clock:()=>F.onValue(at('.info/serverTimeOffset'),s=>{off_=s.val()||0;synced_=true}),synced:()=>synced_,
+ async find(g,than){const all=(await slow(F.get(F.query(at('rooms'),F.orderByChild('i/k'),F.equalTo(g+'|wait'))))).val()||{};let best=null;
+  for(const[id,r]of Object.entries(all)){const n=Object.keys(r.pl||{}).length;if(room.now()-r.i.t>36e5){F.remove(rp(id)).catch(()=>{});continue}if(n&&n<room.max(g)&&r.i.t+room.WAIT-room.now()>5000&&(!than||id!=than.id&&(r.i.t<than.t||r.i.t==than.t&&id<than.id))&&(!best||r.i.t<best.t||r.i.t==best.t&&id<best.id))best={id,t:r.i.t}}return best&&best.id},
  async create(g){const r=F.push(at('rooms'));await slow(F.set(F.child(r,'i'),{k:g+'|wait',g,h:me.uid,t:F.serverTimestamp(),s:Math.floor(Math.random()*1e9)}));return r.key},
- async join(id,p){await F.onDisconnect(rp(id,'pl/'+me.uid)).remove();await slow(F.set(rp(id,'pl/'+me.uid),p))},
+ async join(id,p){unkeep();const q=rp(id,'pl/'+me.uid);await F.onDisconnect(q).remove();await slow(F.set(q,p));
+  // the server takes a player out when the network is cut: after the cut the player goes back in
+  let first=true;keepId=id;keep=F.onValue(at('.info/connected'),s=>{const on=s.val();if(first){first=false;if(on)return}if(on&&keepId==id)F.onDisconnect(q).remove().then(()=>keepId==id&&F.set(q,p)).catch(()=>{})})},
  info:id=>slow(val('rooms/'+id)),
  listen:(id,cb)=>F.onValue(rp(id),s=>cb(s.val()),()=>cb(null)),
  // the first player whose clock runs out (or who taps Start) starts the race for everybody
  start:id=>F.runTransaction(rp(id,'i'),i=>{if(!i||!/\|wait$/.test(i.k))return i;i.k=i.g+'|go';i.b=Math.round(room.now()+4000);return i}).catch(()=>{}),
  live:(id,s)=>F.set(rp(id,'live/'+me.uid),s).catch(()=>{}),
  res:(id,v)=>slow(F.set(rp(id,'res/'+me.uid),v)),
- leave(id){F.onDisconnect(rp(id,'pl/'+me.uid)).cancel().catch(()=>{});return F.remove(rp(id,'pl/'+me.uid)).catch(()=>{})},
+ leave(id){if(keepId==id)unkeep();F.onDisconnect(rp(id,'pl/'+me.uid)).cancel().catch(()=>{});return F.remove(rp(id,'pl/'+me.uid)).catch(()=>{})},
  invite:(to,n,id,g)=>slow(F.set(F.push(at('ev/'+to)),{u:me.uid,n,k:'race',r:id,g,t:F.serverTimestamp()}))};
+
+/* ---- notifications "somebody is in the park". Off until both are filled in (tools/push-server/README.md) ---- */
+export const PUSH={url:'',key:''};
+const NK='staffy3d-note',nCall=async(p,o={})=>{const r=await slow(fetch(PUSH.url+p,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({token:await auth.currentUser.getIdToken(),...o})}));if(!r.ok)throw{code:'net'}};
+const nLang=async l=>{try{await(await caches.open('sf-lang')).put('./__lang',new Response(l))}catch(e){}};
+export const note={on:()=>ON&&!!(PUSH.url&&PUSH.key),is:()=>localStorage.getItem(NK)==me.uid&&'Notification'in window&&Notification.permission=='granted',can:()=>'PushManager'in window&&'Notification'in window&&Notification.permission!='denied',
+ async start(lang){if(!('PushManager'in window&&'Notification'in window))throw{code:/iP(hone|ad|od)|Mac/.test(navigator.userAgent)?'ios':'deny'};if(await Notification.requestPermission()!='granted')throw{code:'deny'};
+  const reg=await slow(navigator.serviceWorker.ready),k=Uint8Array.from(atob(PUSH.key.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),s=await slow(reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k}));await nLang(lang);await nCall('/on',{url:s.endpoint,z:new Date().getTimezoneOffset()});localStorage.setItem(NK,me.uid)},
+ // the phone stops at once, even when the server does not answer
+ async stop(){localStorage.removeItem(NK);try{const s=await(await slow(navigator.serviceWorker.ready)).pushManager.getSubscription();if(s)await s.unsubscribe()}catch(e){}if(note.on())await nCall('/off').catch(()=>{})},
+ // I came to the park: the server calls the others who said yes (it keeps the limits)
+ here(lang){if(!note.on())return;const n=Date.now();if(n-(+localStorage.getItem(NK+'-t')||0)<6e5)return;localStorage.setItem(NK+'-t',n);if(note.is())nLang(lang);nCall('/here').catch(()=>{})}};

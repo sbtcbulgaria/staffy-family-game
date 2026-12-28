@@ -22,12 +22,14 @@ html,body{height:100%;overflow:hidden;background:#dff1fb;font-family:Rubik,syste
 canvas{display:block;width:100%;height:100%;touch-action:none}
 button{font-family:inherit}
 .card{background:rgba(255,255,255,.95);border-radius:18px;box-shadow:0 10px 30px rgba(20,40,25,.13)}
-#top{position:absolute;top:10px;left:10px;right:10px;display:flex;align-items:center;gap:10px;padding:8px 10px}
+#top{position:absolute;z-index:5;top:10px;left:10px;right:10px;display:flex;align-items:center;gap:10px;padding:8px 10px}
 #top .t{flex:1;min-width:0}#top b{display:block;font-size:15px}#top small{font-size:11.5px;color:#5d6d62;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #top .bar{height:5px;background:#e6efe8;border-radius:4px;margin-top:4px;overflow:hidden}#top .bar i{display:block;height:100%;background:#1f9d55;width:0}
 .pill{font-weight:700;font-size:14px;background:#f2f5f2;border-radius:12px;padding:7px 10px;white-space:nowrap}
 .fl{width:18px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
 .lab .fl{width:15px;height:10px}
+#invs{position:absolute;left:8px;right:8px;top:calc(8px + env(safe-area-inset-top,0px));z-index:50;display:flex;flex-direction:column;gap:8px;max-height:62%;overflow:auto;pointer-events:none}.mk-on #invs{display:none}
+.iv{pointer-events:auto;background:#fff;border:3px solid #1f9d55;border-radius:18px;padding:11px 12px;box-shadow:0 10px 30px rgba(20,40,25,.35);animation:iv .3s}@keyframes iv{from{transform:translateY(-30px);opacity:0}}.iv b{display:block;font-size:16px;line-height:1.3}.iv p{font-size:13px;line-height:1.35;color:#4b5b50;margin:3px 0 0}.iv div{display:flex;gap:8px;margin-top:9px}.iv button{flex:1;min-height:48px;border:0;border-radius:13px;font-weight:700;font-size:16px;background:#1f9d55;color:#fff}.iv button.no{background:#fbe3df;color:#b23322}
 #emb{position:absolute;inset:0;z-index:45;display:none;background:#fff}#emb.on{display:block}#embf{width:100%;height:100%;border:0;display:block}
 #mini{position:absolute;right:10px;top:74px;width:112px;height:112px;border-radius:50%;box-shadow:0 4px 16px rgba(0,0,0,.22);border:3px solid #fff;z-index:2;background:#cfeabf;cursor:pointer}
 .play #mini{display:none}
@@ -42,7 +44,7 @@ button{font-family:inherit}
 .msgs{display:flex;flex-direction:column;gap:6px;max-height:46vh;overflow:auto;padding:2px}
 .msg{max-width:82%;background:#f2f5f2;border-radius:14px;padding:7px 10px;font-size:14px;line-height:1.35}.msg b{display:block;font-size:11px;color:#17804a}.msg.me{align-self:flex-end;background:#dff3e6}
 .msg small{display:block;font-size:10px;color:#8a978f;margin-top:2px}
-.cin{display:flex;gap:6px;margin-top:10px}.cin input{flex:1;border:1px solid #d6e2da;border-radius:12px;padding:10px;font:inherit}.cin button{border:0;border-radius:12px;padding:0 14px;background:#1f9d55;color:#fff;font-weight:700}
+.cin{display:flex;gap:6px;margin-top:10px}.cin input{flex:1;border:1px solid #d6e2da;border-radius:12px;padding:10px;font:inherit}.cin button{border:0;border-radius:12px;padding:0 14px;background:#1f9d55;color:#fff;font-weight:700}.cin input{min-width:0}
 .stk{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:6px}.stk button{border:0;background:#f2f5f2;border-radius:10px;padding:3px;flex:0 0 auto}.stf{width:26px;height:26px;vertical-align:-7px}.stk .stf{width:46px;height:46px;display:block;margin:auto}.stf.big{width:92px;height:92px;display:block}
 .mk-on #top,.mk-on #mini,.mk-on #acts,.mk-on #needs,.mk-on #goal,.mk-on #labs,.mk-on #fx{display:none!important}
 .mk-row{display:flex;flex-wrap:wrap;gap:6px}.mk{border:1px solid #d6e2da;background:#fff;border-radius:12px;padding:9px 12px;font:inherit;font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px;min-height:44px}.mk.on{border-color:#1f9d55;background:#e8f6ee;box-shadow:inset 0 0 0 1px #1f9d55}.mk i{width:20px;height:20px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.15)}.mk-c .mk{flex:1 1 46%}.mk-c{max-height:42vh;overflow:auto}.mk-nav{display:flex;gap:8px;margin-top:12px}.mk-nav .btn{flex:1;margin:0}
@@ -125,7 +127,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='27.12-5',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='28.12-1',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
@@ -171,6 +173,7 @@ show(.02);addEventListener('error',function(e){if(e.message&&!done)LOAD.fail(e.m
   <div class="row"><button class="btn alt" id="linv">Invite from the park</button><button class="btn" id="lgo">Start now</button></div><button class="btn alt" id="lleave">Leave</button></div>
  <div id="showp" class="panel card"><h3 id="st">Group gait</h3><p id="sp"></p><div id="sbox"></div><button class="btn" id="stap" style="font-size:18px">Step</button></div>
 
+ <div id="invs" role="alert"></div>
  <div id="emb"><iframe id="embf" title="2D game"></iframe></div>
  <div id="sheet" class="sheet"><div class="in" id="sin"></div></div>
  <div id="err">3D does not work on this device or browser.</div>
@@ -180,7 +183,7 @@ const realP=/[?&]old/.test(location.search)||/[?&]lite/.test(location.search)&&!
 const [THREE,{PEOPLE},WORLD,{MODELS,TEX,DOG,Q:MQ},{MeshoptDecoder:MD},NET,SND,LX]=await Promise.all([LOAD.mod('three'),LOAD.mod('people'),LOAD.get('world').then(b=>b.arrayBuffer()),import('./models.js'),import('./meshopt_decoder.js').then(async m=>{await m.MeshoptDecoder.ready;return m}),import('./online.js'),import('./sound.js'),import('./lang.js').then(async L=>{if(LNG!='en'){const[d]=await Promise.all([import(`./lang-${LNG}.js`),Promise.race([Promise.all(['Дă','Łğ','Ωά'].map(t=>document.fonts.load('700 20px Rubik',t))),new Promise(r=>setTimeout(r,2000))]).catch(()=>{})]);L.load(d.default)}return L})]);
 const TR=LX.tr;window.TR=TR;window.TRwatch=LX.watch;
 const REAL=realP&&await realP.then(m=>m.start(THREE)).catch(e=>{console.warn('real look off',e);return null});// photo look (real.js); without it the simple look stays
-LOAD.build();await new Promise(r=>setTimeout(r,60)); // let the loading screen draw before the world is built
+let LDW={q:0};LOAD.build();await new Promise(r=>setTimeout(r,60)); // let the loading screen draw before the world is built
 const $=s=>document.querySelector(s);
 /* ================= FLAGS + TEAMS (same countries as the 2D version) ================= */
 const HZ=(...c)=>(g,w,h)=>c.forEach((k,i)=>{g.fillStyle=k;g.fillRect(0,i*h/c.length,w,h/c.length+1)});
@@ -252,10 +255,11 @@ let NAME=ME_?ME_.name:(OLD&&OLD.dog&&OLD.dog.name)||(FEM?'Roxy':'Rocky');
 let MYC=ME_&&C[ME_.country]?ME_.country:(OLD&&OLD.country&&C[OLD.country])?OLD.country:'BG',MYF=c2e(MYC);
 let ST=null;try{ST=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 const T0=ST&&ST.t||0;let leaving=false;
-if(!ST)ST={pts:0,bones:20,need:{food:55,water:50,pee:45,sleep:80,fun:60},t:Date.now(),daily:null,friends:{},conf:0,seen:{},intro:false,gold:null,shows:0};
+// after logging out only the language is kept
+if(!ST||!ST.need)ST={lang2:ST&&ST.lang2,pts:0,bones:20,need:{food:55,water:50,pee:45,sleep:80,fun:60},t:Date.now(),daily:null,friends:{},conf:0,seen:{},intro:false,gold:null,shows:0};
 {const el=Math.min(3600,(Date.now()-ST.t)/1000);decay(el*.25)}
 if(ST.need.water==null)ST.need.water=60;if(!ST.sk)ST.sk={speed:0,focus:0};if(ST.sk.str==null)ST.sk.str=0;if(ST.sk.agi==null)ST.sk.agi=0;if(!ST.inv)ST.inv=[0,1,2].map(()=>({c:CODE(),sent:false}));if(!ST.lang)ST.lang='en';if(ST.snd==null)ST.snd=1;if(ST.vib==null)ST.vib=1;SND.set(ST.snd,ST.vib);window.SND=SND;if(!ST.owned)ST.owned=[];if(!ST.wear)ST.wear={collar:null,band:null};
-function save(){if(leaving)return;ST.t=Date.now();localStorage.setItem(KEY,JSON.stringify(ST))}
+function save(){if(leaving)return;ST.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}} // a full phone memory must not stop the game
 const LVPTS=[0,40,100,180,300,500,650,800,1000,1200,1450,1700,2000,2300,2650,3000,3400,3800,4250,4700,5200,5700,6250,6800,7400,8000,8700,9400,10200,11000];
 const PN={beach:'at the Beach',agi:'at the Agility Yard',farm:'at the Farm',mount:'on the Mountain'};
 const lv=()=>{let n=1;while(n<30&&ST.pts>=LVPTS[n])n++;return n};
@@ -862,11 +866,11 @@ function faceDraw(F,k){const c=document.createElement('canvas');c.width=c.height
  if(k=='lol')for(const o of[-1,1]){E(128+o*82,104,15,10,'#fff',o*.6);E(128+o*82,104,12,7.500,'#4db5ff',o*.6)}
  g.restore();
  // around the head
- const txt=(t,x,y,z)=>{g.font='800 '+z+'px Rubik,sans-serif';const w=g.measureText(t).width+22;g.fillStyle='#fff';g.strokeStyle='#17120f';g.lineWidth=5;g.beginPath();g.roundRect(x-w/2,y-z*.8,w,z*1.5,z*.6);g.fill();g.stroke();g.fillStyle='#17120f';g.textAlign='center';g.textBaseline='middle';g.fillText(t,x,y)};
+ const txt=(t,x,y,z)=>{g.font='800 '+z+'px Rubik,sans-serif';const w=g.measureText(t).width+22;x=Math.min(x,252-w/2);g.fillStyle='#fff';g.strokeStyle='#17120f';g.lineWidth=5;g.beginPath();g.roundRect(x-w/2,y-z*.8,w,z*1.5,z*.6);g.fill();g.stroke();g.fillStyle='#17120f';g.textAlign='center';g.textBaseline='middle';g.fillText(t,x,y)};
  const paw=(x,y,s,r)=>{g.save();g.translate(x,y);g.rotate(r);for(const[e,col]of[[5,'#fff'],[0,F.skin]]){E(0,6*s,22*s+e,19*s+e,col);[[-21,-13],[-7.500,-23],[7.500,-23],[21,-13]].forEach(([a,b])=>E(a*s,b*s,8.500*s+e,10.500*s+e,col))}const pd=F.line=='#1b1a19'?'#3a2a26':'#e98a98';E(0,8*s,13*s,10*s,pd);[[-21,-13],[-7.500,-23],[7.500,-23],[21,-13]].forEach(([a,b])=>E(a*s,b*s,4.500*s,6*s,pd));g.restore()};
  if(k=='love'){heart(222,44,19,'#fff');heart(222,44,15,'#ff3b57');heart(30,30,14,'#fff');heart(30,30,10.500,'#ff3b57')}
  if(k=='sleep'){g.font='800 44px Rubik,sans-serif';for(const[x,y,z]of[[190,46,44],[224,24,30]]){g.font='800 '+z+'px Rubik,sans-serif';P(9,'#fff',()=>{});g.strokeStyle='#fff';g.lineWidth=9;g.strokeText('Z',x,y);g.fillStyle='#3b7dd8';g.fillText('Z',x,y)}}
- if(k=='woof')txt('WOOF!',184,30,34);if(k=='hi'){txt('Hi!',212,36,36);paw(38,196,1.25,-.35)}if(k=='paw')paw(196,192,1.6,.25);
+ if(k=='woof')txt(TR('WOOF!'),184,30,34);if(k=='hi'){txt(TR('Hi!'),212,36,36);paw(38,196,1.25,-.35)}if(k=='paw')paw(196,192,1.6,.25);
  if(k=='wow')for(const[x,y,r]of[[24,40,-.7],[232,40,.7],[128,12,0]]){g.save();g.translate(x,y);g.rotate(r);P(13,'#fff',()=>{g.moveTo(0,-7);g.lineTo(0,9)});P(8,'#f5a301',()=>{g.moveTo(0,-7);g.lineTo(0,9)});g.restore()}
  if(k=='grr')for(const[x,y]of[[214,40]]){P(13,'#fff',()=>{g.moveTo(x-16,y-6);g.lineTo(x-6,y-6);g.lineTo(x-6,y-16);g.moveTo(x+6,y-16);g.lineTo(x+6,y-6);g.lineTo(x+16,y-6);g.moveTo(x-16,y+6);g.lineTo(x-6,y+6);g.lineTo(x-6,y+16);g.moveTo(x+16,y+6);g.lineTo(x+6,y+6);g.lineTo(x+6,y+16)});P(7,'#e0342b',()=>{g.moveTo(x-16,y-6);g.lineTo(x-6,y-6);g.lineTo(x-6,y-16);g.moveTo(x+6,y-16);g.lineTo(x+6,y-6);g.lineTo(x+16,y-6);g.moveTo(x-16,y+6);g.lineTo(x-6,y+6);g.lineTo(x-6,y+16);g.moveTo(x+16,y+6);g.lineTo(x+6,y+6);g.lineTo(x+6,y+16)})}
  if(k=='win'){g.beginPath();g.moveTo(84,52);g.lineTo(76,8);g.lineTo(104,28);g.lineTo(128,0);g.lineTo(152,28);g.lineTo(180,8);g.lineTo(172,52);g.closePath();g.strokeStyle='#fff';g.lineWidth=13;g.stroke();g.fillStyle='#ffc928';g.fill();g.strokeStyle='#b87900';g.lineWidth=4;g.stroke();for(const[x,c]of[[104,'#e0342b'],[128,'#2f7de1'],[152,'#1f9d55']])E(x,40,5,5,c)}
@@ -924,6 +928,7 @@ function openMenu(more){const L=lv(),D=daily(),nD=D.list.filter(k=>D.done[k]).le
  :`<h2>More</h2>
  ${mRow('snd',ST.snd?'🔊':'🔇','Sound','Bark, steps, bones, fanfare',onOff(ST.snd))}
  ${SND.canVibrate()?mRow('vib','📳','Vibration','A light buzz for bones and levels',onOff(ST.vib)):''}
+ ${NET.note.on()&&NET.me.member?mRow('note','🔔','Notifications','When there are people in the park',onOff(NET.note.is())):''}
  ${mRow('joy','🕹️','Joystick','Bottom left, moves your dog',onOff(ST.joy!==0))}
  ${mRow('gfx','🎨','Graphics','Now: '+QN[ST.qm||'auto'],'Change')}
  ${mRow('lang','🌐','Language','Now: '+(LANGS.find(l=>l[0]==LNG)||[])[1],'Change')}
@@ -940,6 +945,7 @@ function openMenu(more){const L=lv(),D=daily(),nD=D.list.filter(k=>D.done[k]).le
   else if(o=='back')openMenu();
   else if(o=='lang')openLang();
   else if(o=='snd'||o=='vib'){ST[o]=ST[o]?0:1;save();SND.set(ST.snd,ST.vib);const y=$('#sin').scrollTop;openMenu(1);$('#sin').scrollTop=y;if(o=='snd')SND.play('bark',barkP(me));else if(ST.vib)SND.play('bone')}
+  else if(o=='note'){b.disabled=true;noteSet(!NET.note.is()).then(()=>{if($('#sin [data-o=note]')){const y=$('#sin').scrollTop;openMenu(1);$('#sin').scrollTop=y}})}
   else if(o=='joy'){ST.joy=ST.joy===0?1:0;save();joyShow();const y=$('#sin').scrollTop;openMenu(1);$('#sin').scrollTop=y}
   else if(o=='gfx'){const L=['auto','high','low'];ST.qm=L[(L.indexOf(ST.qm||'auto')+1)%3];save();qMode();const y=$('#sin').scrollTop;openMenu(1);$('#sin').scrollTop=y}
   else if(o=='prof')openProfile();
@@ -960,12 +966,14 @@ function startMeet(b){meetB=b;b.busy=true;mode='meet';target=null;touch=null;con
  // nose to nose, never inside each other
  {const D=.74*(me.root.scale.x+b.root.scale.x),w=b.net?p:q,o=b.net?q:p,a=b.net?b.yaw:me.yaw;if(Math.hypot(q.x-p.x,q.z-p.z)<D){const x=o.x+Math.sin(a)*D,z=o.z+Math.cos(a)*D;if(canGo(w.x,w.z,x,z)){w.x=x;w.z=z}}}
  $('#mt').innerHTML=`${FI(b.flag)}${b.name}${ST.friends[b.name]?' ♥ friend':''}`;$('#mp').textContent=`${NAME} bumps into ${b.name}. What now?`;$('#meet').classList.add('on')}
-function endMeet(){$('#meet').classList.remove('on');$('#growl').classList.remove('on');if(meetB){meetB.busy=false;meetB.cd=25;meetB.act=null;const[x,z]=randPark();meetB.tx=x;meetB.tz=z;meetB=null}me.act=null;mode='walk'}
+let meetN=0; // a timer of a meeting that was stopped does nothing any more
+function meetLater(f,ms){const n=meetN;setTimeout(()=>{if(n==meetN)f()},ms)}
+function endMeet(){meetN++;$('#meet').classList.remove('on');$('#growl').classList.remove('on');if(meetB){meetB.busy=false;meetB.cd=25;meetB.act=null;const[x,z]=randPark();meetB.tx=x;meetB.tz=z;meetB=null}me.act=null;mode='walk'}
 $('#meet').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b||!meetB)return;const k=b.dataset.m,B=meetB;
  if(k=='leave'){endMeet();return}if(B.net)NET.live.event(B.net,NAME,k).catch(()=>{});
  $('#meet').classList.remove('on');
- if(k=='sniff'){me.act='nose';B.act='nose';setTimeout(()=>{const nw=!ST.friends[B.name];ST.friends[B.name]=1;ST.need.fun=Math.min(100,ST.need.fun+10);award(10);prog('meet2');fx(nw?`${B.name} is your friend now ♥`:`Good to see ${B.name} again`);endMeet()},2000)}
- if(k=='play'){me.act='play';B.act='play';B.zoom=3;setTimeout(()=>{ST.need.fun=Math.min(100,ST.need.fun+30);ST.need.sleep=Math.max(0,ST.need.sleep-8);award(10);prog('meet2');prog('playd');gain({bond:1});fx('Zoomies! Fun +30');endMeet()},3000)}
+ if(k=='sniff'){me.act='nose';B.act='nose';meetLater(()=>{const nw=!ST.friends[B.name];ST.friends[B.name]=1;ST.need.fun=Math.min(100,ST.need.fun+10);award(10);prog('meet2');fx(nw?`${B.name} is your friend now ♥`:`Good to see ${B.name} again`);endMeet()},2000)}
+ if(k=='play'){me.act='play';B.act='play';B.zoom=3;meetLater(()=>{ST.need.fun=Math.min(100,ST.need.fun+30);ST.need.sleep=Math.max(0,ST.need.sleep-8);award(10);prog('meet2');prog('playd');gain({bond:1});fx('Zoomies! Fun +30');endMeet()},3000)}
  if(k=='growl')startGrowl(B)});
 // growl-off
 let G=null;
@@ -975,7 +983,7 @@ function gUI(){$('#n1').style.width=G.me+'%';$('#n2').style.width=G.them+'%';con
 $('#grr').addEventListener('pointerdown',e=>{e.preventDefault();if(!G)return;const ok=Math.abs(G.m-G.zc)<G.zw/2;if(ok){G.them-=25;fx('GRRR!',600)}else{G.me-=25;fx('Missed…',600)}G.zc=.2+Math.random()*.6;G.sp+=.15;gUI();
  if(G.them<=0||G.me<=0){const win=G.them<=0,B=meetB;G=null;me.act=win?'play':null;B.act=null;
   if(win){ST.conf++;gain({bond:.5});award(15);fx(`${B.name} backs down. Confidence +1 (helps in the ring)`,2600)}else{ST.need.fun=Math.max(0,ST.need.fun-5);fx(`${NAME} backs down this time`,2200)}
-  setTimeout(()=>{if(B){B.flee=1.5}endMeet()},1200)}});
+  meetLater(()=>{if(B){B.flee=1.5}endMeet()},1200)}});
 
 /* ================= TUG OF WAR: tap while the other dog rests, hold still while it pulls back ================= */
 let TG=null;const ropeM=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,1,8),M('#e8d9b0'));ropeM.rotation.order='YXZ';ropeM.visible=false;scene.add(ropeM);const knotM=new THREE.Mesh(new THREE.SphereGeometry(.09,10,8),M('#e05a47'));knotM.visible=false;scene.add(knotM);
@@ -997,7 +1005,7 @@ function tugStep(dt,t){const G=TG,B=G.B;if(!G.done){if(G.go>0){const a=Math.ceil
  const a=me.head.getWorldPosition(new THREE.Vector3()),b=B.head.getWorldPosition(new THREE.Vector3());a.x+=ux*.3;a.z+=uz*.3;b.x-=ux*.3;b.z-=uz*.3;const d=b.clone().sub(a),n=d.length();ropeM.position.copy(a).addScaledVector(d,.5);ropeM.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());ropeM.scale.set(1,n,1);knotM.position.copy(ropeM.position)}
 function tugEnd(win){const G=TG,B=G.B;G.done=1;$('#tug').classList.remove('on');me.act=win?'play':null;me.actT=9;B.act=win?null:'play';ST.need.fun=Math.min(100,ST.need.fun+20);ST.need.sleep=Math.max(0,ST.need.sleep-5);
  const o=ST.tug&&ST.tug.d==DAY()?ST.tug:(ST.tug={d:DAY(),w:{}}),first=!o.w[B.name],p=win?(first?20:4):3,b=win?(first?10:2):0;if(win){o.w[B.name]=1;ST.sk.str++;ST.tugW=(ST.tugW||0)+1;ST.friends[B.name]=1;gain({bond:1,cond:1})}award(p,b);save();SND.play(win?'win':'lose');
- setTimeout(()=>{tugClose();sheet(`<h2>${win?'You won! 🥇':'Not this time'}</h2><p>${win?B.name+' lets go of the rope.':B.name+' was stronger. Tap only while the button is green.'}</p><p>+${p} points${b?' · +'+b+' 🦴':''}${win?' · Strength is now '+ST.sk.str:''}</p>${win&&!first?'<p>You already won against this dog today: the full reward is back tomorrow.</p>':''}<button class="btn" id="tg-a">Play again</button><button class="btn alt" data-x>Back to the park</button>`,1);$('#tg-a').onclick=()=>{B.busy=false;B.act=null;startTug(B)}},1300)}
+ setTimeout(()=>{if(TG!=G)return;tugClose();sheet(`<h2>${win?'You won! 🥇':'Not this time'}</h2><p>${win?B.name+' lets go of the rope.':B.name+' was stronger. Tap only while the button is green.'}</p><p>+${p} points${b?' · +'+b+' 🦴':''}${win?' · Strength is now '+ST.sk.str:''}</p>${win&&!first?'<p>You already won against this dog today: the full reward is back tomorrow.</p>':''}<button class="btn" id="tg-a">Play again</button><button class="btn alt" data-x>Back to the park</button>`,1);$('#tg-a').onclick=()=>{B.busy=false;B.act=null;startTug(B)}},1300)}
 function tugClose(){const G=TG;if(!G)return;TG=null;$('#tug').classList.remove('on');ropeM.visible=knotM.visible=false;me.root.position.set(G.m0.x,0,G.m0.z);me.act=null;G.B.act=null;G.B.busy=false;G.B.cd=25;meetB=null;mode='walk'}
 
 /* ================= SHOW RING ================= */
@@ -1028,7 +1036,7 @@ $('#linv').onclick=()=>{if(!LB)return;if(LB.net){netInvite();return}const free=B
  $('#sin').onclick=e=>{const k=e.target.closest('[data-i]');if(!k)return;const b=BOTS.find(x=>x[0]==k.dataset.i);k.textContent='Sent…';k.disabled=true;setTimeout(()=>{if(LB&&LB.list.length<5&&!LB.list.some(p=>p.n==b[0])){LB.list.push({n:b[0],f:b[1],L:b[2],fem:!!b[3],inv:1});fx(`${b[0]} accepted!`);lUI()}},1500)}};
 $('#lgo').onclick=()=>{if(LB&&LB.net){if(LB.id&&LB.list.length>1)NET.room.start(LB.id);return}if(LB&&LB.list.length>=2)lobbyGo()};
 $('#lleave').onclick=()=>{if(LB&&LB.net)netLeave();LB=null;$('#lobby').classList.remove('on');mode='walk';leavePlay();if(PK=='ring'){RUN=null;saveRun()}};
-function lobbyGo(){const L=LB.list;LB=null;$('#lobby').classList.remove('on');if(PK=='ring'){ringPeople(L);return}const fill=pickBots(6).filter(b=>!L.some(p=>p.n==b.n)).slice(0,5-L.length);PK=='ring'?startShow([...L,...fill]):startRace([...L,...fill])}
+function lobbyGo(){const L=LB.list;LB=null;closeSheet();$('#lobby').classList.remove('on');if(PK=='ring'){ringPeople(L);return}const fill=pickBots(6).filter(b=>!L.some(p=>p.n==b.n)).slice(0,5-L.length);PK=='ring'?startShow([...L,...fill]):startRace([...L,...fill])}
 let SH=null;function showStep(){}
 /* ================= SHOW RING: the rules of the 2D version, played in the 3D ring ================= */
 const TIERS=[
@@ -1097,7 +1105,7 @@ function makePerson(H){if(HU_)return makeHuman(H);if(H.g=='f'&&!H.suit)H=Object.
 function animPerson(P,dt,moving,reach){if(moving)P.ph+=dt*8;const a=moving?Math.sin(P.ph)*.5:0;P.legs[0].rotation.x=a;P.legs[1].rotation.x=-a;P.arms[0].rotation.x=-a*.6;P.arms[1].rotation.x=reach!=null?-reach:a*.6;
  if(P.real){P.shins[0].rotation.x=Math.max(0,a)*.9;P.shins[1].rotation.x=Math.max(0,-a)*.9;P.fore[0].rotation.x=-.15-Math.max(0,a)*.3;P.fore[1].rotation.x=reach!=null?-.1:-.15-Math.max(0,-a)*.3}}
 
-let RUN=ST.run||null,RG=null;
+let RUN=ST.run||null,RG=null,roomNow=''; // roomNow: the show with people that is played right now (an old saved one does not count)
 const rname=r=>r==1?(FEM?'Best Female':'Best Male'):ROUNDS[r].n;
 const rival=()=>({n:FEM?'Duchess':'Duke',c:'GB',L:{coat:2,pat:1,mark:1,ears:0,eyes:0,collar:1},fem:FEM,H:{skin:0,hair:4,hs:0,shirt:4},rival:1});
 function showOf(r){const T=TIERS[r.t],s=T.shows[r.s];return{T,n:s[0],J:JUDGES[s[1]]}}
@@ -1138,7 +1146,7 @@ function showIntro(){const{T,n,J}=showOf(RUN),E=EVENTS.find(e=>e.id==RUN.ev),R=r
 function ringPeople(L){const ppl=L.filter(p=>!p.me);RUN.opp=mkOpp(0,TIERS[RUN.t].size-1,RUN.t,ppl);RUN.people=ppl.map(p=>p.n);saveRun();stageIntro()}
 function stageIntro(prev){if(!RUN)return;const R=ROUNDS[RUN.r],id=R.st[RUN.i],[n,d,,how]=STG[id];
  sheet(`<h2>${rname(RUN.r)} · stage ${RUN.i+1} of ${R.st.length}</h2>${prev!=null?`<p>Previous stage: <b>${prev}/100</b> · ✓ Checkpoint saved</p>`:''}${RUN.i==0&&RUN.r>0?`<p>${RUN.opp.length+1} dogs in this round.</p>`:''}<h3>${n}</h3><p>${d}</p><p style="background:#e8f6ee;border-radius:12px;padding:10px 12px;color:#17804a;font-weight:700">👉 ${how}</p><button class="btn" id="st-go">Start</button><button class="btn alt" id="st-later">Later</button>`,true);
- $('#st-go').onclick=()=>{closeSheet();runStage(id)};$('#st-later').onclick=()=>{closeSheet();ringExit()};guardBtns()}
+ $('#st-go').onclick=()=>{closeSheet();runStage(id)};$('#st-later').onclick=()=>{roomNow='';closeSheet();ringExit()};guardBtns()}
 function guardBtns(){const bs=[...document.querySelectorAll('#sin button')];bs.forEach(b=>b.disabled=true);setTimeout(()=>bs.forEach(b=>b.disabled=false),700)}
 
 /* ---- the live 3D scene of a stage ---- */
@@ -1147,7 +1155,12 @@ const rov=document.createElement('canvas');rov.id='rov';document.getElementById(
 function rovSize(){const r=devicePixelRatio>1?2:1,a=document.getElementById('app').getBoundingClientRect();rov.width=a.width*r;rov.height=a.height*r;rg.setTransform(r,0,0,r,-a.left*r,-a.top*r)}
 addEventListener('resize',()=>rovSize());
 const scr=(v)=>{const q=v.clone().project(cam),r=cv.getBoundingClientRect();return[r.left+(q.x+1)/2*r.width,r.top+(1-q.y)/2*r.height,q.z<1]};
-function ringClear(){while(ringG.children.length)ringG.remove(ringG.children[0]);if(RG&&RG.opp)RG.opp.forEach(o=>scene.remove(o.d.root));}
+// gives the graphics memory of removed things back; what is still used somewhere in the scene stays
+function scrap(...L){const g=new Set(),t=new Set(),look=(o,G,X)=>{if(o.geometry)G.add(o.geometry);for(const m of[].concat(o.material||[]))for(const k in m){const v=m[k];if(v&&v.isTexture&&!v.isRenderTargetTexture)X.add(v)}};
+ for(const o of L)if(o&&!o.parent)o.traverse(q=>{look(q,g,t);if(q.isInstancedMesh)q.dispose();if(q.isSkinnedMesh)q.skeleton.dispose()});
+ if(!g.size&&!t.size)return;const G=new Set(),X=new Set();scene.traverse(o=>look(o,G,X));
+ g.forEach(q=>{if(!G.has(q))q.dispose()});t.forEach(q=>{if(!X.has(q)&&(q.isDataTexture||q.isCanvasTexture||q.image instanceof HTMLCanvasElement))q.dispose()})}
+function ringClear(){const L=[...ringG.children];L.forEach(o=>ringG.remove(o));if(RG&&RG.opp)RG.opp.forEach(o=>{scene.remove(o.d.root);L.push(o.d.root)});scrap(...L)}
 function legPose(d,off){d.legs.forEach((l,i)=>{l.p.rotation.set(off?off[i]:0,0,0)})}
 function placeDog(d,x,z,yaw,y=0){d.root.position.set(x,y,z);d.yaw=yaw;d.root.rotation.y=yaw}
 function runStage(id){if(!RUN)return;mode='ring3';me.act=null;me.body.rotation.set(0,0,0);me.root.position.y=0;target=null;touch=null;ringClear();hideBots([]);bots.forEach(b=>{b.inShow=1;b.root.visible=false;b.lab.style.display='none'});
@@ -1160,7 +1173,7 @@ function runStage(id){if(!RUN)return;mode='ring3';me.act=null;me.body.rotation.s
  judge.root.position.set(2.6,0,RC.z+1.2);judge.root.rotation.y=-Math.PI/2;
  const S=STAGE[id];backRow();$('#sbox').innerHTML='';$('#sp').textContent=STG[id][1];S.init(RG);
  $('#st').textContent=`${rname(RUN.r)} · ${STG[id][0]}`;$('#stap').textContent=S.btn||'Tap';$('#stap').style.display=S.btn===null?'none':'';$('#showp').classList.add('on')}
-function stageDone(score){if(!RG||RG.fin)return;RG.fin=true;score=Math.max(0,Math.min(100,Math.round(score)));if(RG.extra){RG.extra.forEach(o=>scene.remove(o));RG.extra=null}
+function stageDone(score){if(!RG||RG.fin)return;RG.fin=true;score=Math.max(0,Math.min(100,Math.round(score)));if(RG.extra){RG.extra.forEach(o=>scene.remove(o));scrap(...RG.extra);RG.extra=null}
  const g0=RG;setTimeout(()=>{if(RG!==g0)return;rov.classList.remove('on');rg.clearRect(0,0,innerWidth,innerHeight);$('#showp').classList.remove('on');$('#stap').style.display='';
   const R=ROUNDS[RUN.r];if(R.st[RUN.i]=='groom')gain({coat:1});RUN.sc.push(score);RUN.i++;
   if(RUN.i<R.st.length){saveRun();stageIntro(score)}else roundResult()},700)}
@@ -1200,8 +1213,8 @@ function crownOn(){if(me.crown||!ST.champ)return;const c=new THREE.Group();const
  mesh(new THREE.CylinderGeometry(.16,.16,.08,14,1,true),gm,0,0,0,c);for(let i=0;i<5;i++){const a=i/5*Math.PI*2;mesh(new THREE.ConeGeometry(.04,.12,6),gm,Math.sin(a)*.16,.09,Math.cos(a)*.16,c)}
  c.position.set(0,.32,0);me.head.add(c);me.crown=c}
 crownOn();
-function ringTidy(){ringClear();if(RG&&RG.extra)RG.extra.forEach(o=>scene.remove(o));me.root.position.y=0;legPose(me);RG=null}
-function ringExit(){ringTidy();rov.classList.remove('on');$('#showp').classList.remove('on');if(myH)myH.root.visible=false;if(judge)judge.root.visible=false;backBots();me.act=null;me.root.position.set(RIN.x,0,ROUT.z-1);me.yaw=Math.PI;mode='walk';lastG='';goalUI()}
+function ringTidy(){ringClear();if(RG&&RG.extra){RG.extra.forEach(o=>scene.remove(o));scrap(...RG.extra)}me.root.position.y=0;legPose(me);RG=null}
+function ringExit(){roomNow='';ringTidy();rov.classList.remove('on');$('#showp').classList.remove('on');if(myH)myH.root.visible=false;if(judge)judge.root.visible=false;backBots();me.act=null;me.root.position.set(RIN.x,0,ROUT.z-1);me.yaw=Math.PI;mode='walk';lastG='';goalUI()}
 // a tap on the screen or on the button goes to the stage
 rov.addEventListener('pointerdown',e=>{if(!RG||RG.fin)return;const S=STAGE[RG.id];RG.ptr=true;S.down&&S.down(RG,e.clientX,e.clientY)});
 rov.addEventListener('pointermove',e=>{if(!RG||RG.fin||!RG.ptr)return;const S=STAGE[RG.id];S.move&&S.move(RG,e.clientX,e.clientY)});
@@ -1444,7 +1457,7 @@ cv.addEventListener('pointerdown',()=>{if(mode=='race'&&RC2&&RC2.g=='agility'&&R
 {const lt=e=>{if(mode=='race'&&RC2&&RC2.g=='lure'&&(e.type=='pointerdown'||e.buttons||RC2.hold)){const h=groundAt(e.clientX,e.clientY);if(h)RC2.tgt=h;if(e.type=='pointerdown')RC2.hold=1}};
  cv.addEventListener('pointerdown',lt);cv.addEventListener('pointermove',lt);addEventListener('pointerup',()=>{if(RC2)RC2.hold=0})}
 // stop in the middle: no result, no points, the dog stands in front of the arena
-function raceClean(R){R.list.forEach(p=>{p.d.y=0;if(!p.me)scene.remove(p.d.root)});raceTidy();RC2=null;$('#showp').classList.remove('on');$('#stap').style.display=''}
+function raceClean(R){R.list.forEach(p=>{p.d.y=0;if(!p.me)scene.remove(p.d.root)});scrap(...R.list.filter(p=>!p.me).map(p=>p.d.root));raceTidy();RC2=null;$('#showp').classList.remove('on');$('#stap').style.display=''}
 function raceStop(){const R=RC2;if(R){if(R.net&&!R.over){R.net.lb.off();NET.room.leave(R.net.id)}raceClean(R)}backBots();me.act=null;me.root.position.set((SA.x0+SA.x1)/2,0,SA.z0-1.2);me.yaw=Math.PI;mode='walk';SNAP=1;lastG='';goalUI()}
 function endRace(){const R=RC2,G=R.g,key=GAMES[G][2];R.list.forEach(p=>{if(!p.fin)p.fin=++R.done});const order=[...R.list].sort((a,b)=>a.fin-b.fin),place=order.findIndex(p=>p.me),PTS=[40,25,15,8,4];
  const extra=R.got*2+(G=='agility'&&R.obs.length&&R.clean==R.obs.length?10:0),pts=(PTS[place]||4)+extra;
@@ -1522,13 +1535,13 @@ async function openRank(w){const BPTS=[2310,4120,1740,960,1500,820];let all=null
 const COATN=['Red','Fawn','Black','Blue','White','Liver'],MAKER={},MKP={x:1.2,z:-16.2};
 function makerCam(s){const x=MKP.x,z=MKP.z;window.__camo=s==2?[x-.1,1.9,z-6.6,x-.5,-.15,z]:[x+.3,1.25,z-3.6,x,-.35,z]}
 function remakeMe(){const d=makeDog(LOOK,FEM);me.root.remove(me.body);me.root.add(d.body);for(const k of['body','head','legs','tailP','tongue','collarM','band','bandM','bn','sk','fem'])me[k]=d[k];growDog();wearUI()}
-function makerApply(D){Object.assign(LOOK,D.look);FEM=D.sex=='Female';remakeMe();Object.assign(HAND,D.hand);if(MAKER.h){scene.remove(MAKER.h.root)}MAKER.h=makePerson(HAND);const p=me.root.position;MAKER.h.root.position.set(p.x-1,0,p.z+.1);MAKER.h.root.rotation.y=Math.PI-.3;MAKER.h.root.visible=MAKER.step>=2;scene.add(MAKER.h.root)}
+function makerApply(D){Object.assign(LOOK,D.look);FEM=D.sex=='Female';remakeMe();Object.assign(HAND,D.hand);if(MAKER.h){scene.remove(MAKER.h.root);scrap(MAKER.h.root)}MAKER.h=makePerson(HAND);const p=me.root.position;MAKER.h.root.position.set(p.x-1,0,p.z+.1);MAKER.h.root.rotation.y=Math.PI-.3;MAKER.h.root.visible=MAKER.step>=2;scene.add(MAKER.h.root)}
 function openMaker(kind){const p0=me.root.position.clone(),yaw0=me.yaw,mode0=mode;
  const D=MAKER.D={name:NAME,sex:FEM?'Female':'Male',look:Object.assign({},LOOK),hand:Object.assign({},HAND),country:MYC,code:(location.hash.match(/^#join-([A-Z0-9-]+)$/i)||[])[1]||''};
  MAKER.kind=kind;MAKER.step=kind=='new'&&!NET.me.member?0:1;mode='mk';document.body.classList.add('mk-on');hideBots(BOTS.map(b=>({n:b[0]})));me.root.position.set(MKP.x,0,MKP.z);me.yaw=Math.PI-.55;me.root.rotation.y=me.yaw;makerApply(D);
  const sw=(lab,arr,cur,key,f)=>`<h3 style="margin:12px 0 6px">${lab}</h3><div class="mk-row">${arr.map((a,i)=>`<button class="mk ${cur==i?'on':''}" data-k="${key}" data-v="${i}">${f(a,i)}</button>`).join('')}</div>`;
  const dot=c=>`<i style="background:${c}"></i>`;
- const finish=()=>{mode=mode0;window.__camo=null;document.body.classList.remove('mk-on');if(MAKER.h){scene.remove(MAKER.h.root);MAKER.h=null}backBots();if(kind=='new'){me.root.position.set(2,0,-16.5)}else{me.root.position.copy(p0);me.yaw=yaw0}};
+ const finish=()=>{mode=mode0;window.__camo=null;document.body.classList.remove('mk-on');if(MAKER.h){scene.remove(MAKER.h.root);scrap(MAKER.h.root);MAKER.h=null}backBots();if(kind=='new'){me.root.position.set(2,0,-16.5)}else{me.root.position.copy(p0);me.yaw=yaw0}};
  const render=()=>{const s=MAKER.step;if(MAKER.h)MAKER.h.root.visible=s==2;makerCam(s);let h='';
   if(s==0&&NET.ON)h=authHTML('new',D.code);else if(s==0)h=`<h2>Welcome to Staffy Family</h2><p>The game for people who love Staffordshire bull terriers. It is <b>by invitation only</b>: a friend sends you a link with a code.</p><input id="mk-code" maxlength="12" placeholder="Invite code, e.g. STF-AB12" value="${D.code}" style="width:100%;padding:12px;border-radius:12px;border:1px solid #d6e2da;font:inherit;font-size:16px;text-transform:uppercase"><p style="font-size:12px">Demo: any code works.</p><button class="btn" id="mk-next">Next</button>`;
   if(s==1)h=`<h2>Your dog</h2>`+(kind=='new'?`<input id="mk-name" maxlength="30" value="${D.name.replace(/"/g,'')}" placeholder="Dog's name" style="width:100%;padding:12px;border-radius:12px;border:1px solid #d6e2da;font:inherit;font-size:16px"><p style="font-size:12px">Choose carefully: the name cannot be changed later.</p>`:`<p>Name: <b>${D.name}</b> · the name cannot be changed</p>`)+
@@ -1549,25 +1562,28 @@ function openMaker(kind){const p0=me.root.position.clone(),yaw0=me.yaw,mode0=mod
  MAKER.L0=Object.assign({},LOOK);MAKER.S0=FEM?'Female':'Male';MAKER.H0=Object.assign({},HAND);render()}
 /* ---- account: sign up with an invite, log in, cloud save ---- */
 const INP='style="width:100%;padding:12px;border-radius:12px;border:1px solid #d6e2da;font:inherit;font-size:16px;margin-top:8px"';
-function authHTML(kind,code='',tab='up'){const up=tab=='up';return`<div id="au" data-tab="${tab}" data-kind="${kind}"><h2>${kind=='keep'?'Save your dog':up?'Welcome to Staffy Family':'Welcome back'}</h2><p>${!up?'Log in and your dog comes back with all its points.':kind=='keep'?`Make an account, so ${NAME} is kept online and you can play with other people.${NET.OPEN?'':' You need an invite code.'}`:'The game for people who love Staffordshire bull terriers.'+(NET.OPEN?' Make an account and create your dog.':' It is <b>by invitation only</b>: a friend sends you a link with a code.')}</p>
+// the phone remembers the email and offers to keep the password (Face ID, fingerprint): that needs a real form with a user name field
+const MAILK='staffy3d-mail',lastMail=()=>{try{return localStorage.getItem(MAILK)||''}catch(e){return''}};
+function authHTML(kind,code='',tab=lastMail()?'in':'up'){const up=tab=='up';return`<form id="au" novalidate action="#" method="post" data-tab="${tab}" data-kind="${kind}"><h2>${kind=='keep'?'Save your dog':up?'Welcome to Staffy Family':'Welcome back'}</h2><p>${!up?'Log in and your dog comes back with all its points.':kind=='keep'?`Make an account, so ${NAME} is kept online and you can play with other people.${NET.OPEN?'':' You need an invite code.'}`:'The game for people who love Staffordshire bull terriers.'+(NET.OPEN?' Make an account and create your dog.':' It is <b>by invitation only</b>: a friend sends you a link with a code.')}</p>
  <input id="au-code" ${up&&!NET.OPEN?'':'hidden'} maxlength="14" autocomplete="off" autocapitalize="characters" placeholder="Invite code: STF-XXXXXXXX" value="${String(code).replace(/[^A-Za-z0-9-]/g,'')}" ${INP.replace('16px;','16px;text-transform:uppercase;')}>
- <input id="au-mail" type="email" autocomplete="email" autocapitalize="off" placeholder="Your email" ${INP}><input id="au-pw" type="password" autocomplete="${up?'new':'current'}-password" placeholder="${up?'Choose a password (6 or more)':'Password'}" ${INP}>
- <p id="au-err" role="alert" style="color:#c0392b;font-weight:600;min-height:18px"></p><button class="btn" id="au-go">${up?'Next':'Log in'}</button><button class="btn alt" id="au-tab">${up?'I already have a dog':NET.OPEN?'I am a new player':'I have an invite code'}</button>${up?'<p style="font-size:12px">Your email is only for logging in. Other players do not see it.</p>':'<button class="btn alt" id="au-reset">Forgot password</button>'}</div>`}
+ <input id="au-mail" name="email" type="email" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Your email" value="${esc(lastMail())}" ${INP}><input id="au-pw" name="password" type="password" autocomplete="${up?'new':'current'}-password" placeholder="${up?'Choose a password (6 or more)':'Password'}" ${INP}>
+ <p id="au-err" role="alert" style="color:#c0392b;font-weight:600;min-height:18px"></p><button class="btn" id="au-go" type="submit">${up?'Next':'Log in'}</button><button type="button" class="btn alt" id="au-reset">Forgot password</button><button type="button" class="btn alt" id="au-tab">${up?'I already have a dog':NET.OPEN?'I am a new player':'I have an invite code'}</button><p style="font-size:12px">You log in once on this phone. If it asks to save the password, say yes: next time you log in with your face or finger.${up?' Your email is only for logging in. Other players do not see it.':''}</p></form>`}
 function authBind(done){const box=$('#au'),kind=box.dataset.kind,tab=box.dataset.tab,err=(t,ok)=>{const e=$('#au-err');if(e){e.textContent=t;e.style.color=ok?'#17804a':'#c0392b'}};
  $('#au-tab').onclick=()=>{const m=$('#au-mail').value,c=$('#au-code').value;box.outerHTML=authHTML(kind,c,tab=='up'?'in':'up');$('#au-mail').value=m;authBind(done)};
- if($('#au-reset'))$('#au-reset').onclick=()=>NET.reset($('#au-mail').value.trim()).then(()=>err('We sent you an email with a link for a new password. Look in Spam too.',1),e=>err(NET.errText(e)));
+ $('#au-reset').onclick=async()=>{const b=$('#au-reset'),m=$('#au-mail').value.trim();if(!m){err('Type your email first.');$('#au-mail').focus();return}b.disabled=true;try{await NET.reset(m,LNG);err('We sent you an email with a link for a new password. Look in Spam too.',1)}catch(e){err(NET.errText(e))}setTimeout(()=>b.disabled=false,4000)};
  const go=async()=>{const b=$('#au-go'),c=$('#au-code').value,m=$('#au-mail').value.trim(),p=$('#au-pw').value;b.disabled=true;b.style.opacity=.5;err('');
-  try{if(tab=='up')await NET.signUp(c,m,p);else{await NET.logIn(m,p,c);const st=await NET.pull();if(st&&st.me){takeCloud(st);return}}history.replaceState(null,'',location.pathname);done()}
+  try{let inn=tab!='up';if(!inn)try{await NET.signUp(c,m,p)}catch(e){if(!e||e.code!='auth/email-already-in-use')throw e;inn=true}
+   if(inn)await NET.logIn(m,p,c);try{localStorage.setItem(MAILK,m)}catch(e){}if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});if(inn){const st=await NET.pull();if(st&&st.me){takeCloud(st);return}}history.replaceState(null,'',location.pathname);done()}
   catch(e){err(NET.errText(e));b.disabled=false;b.style.opacity='';if(e&&e.code=='nocode')$('#au-code').hidden=false}};
- $('#au-go').onclick=go;$('#au-pw').onkeydown=e=>{if(e.key=='Enter')go()}}
+ box.onsubmit=e=>{e.preventDefault();if(!$('#au-go').disabled)go()}}
 function takeCloud(st){leaving=true;let chat=ST.uid==NET.me.uid?ST.chat:null;st.uid=NET.me.uid;if(chat)st.chat=chat;localStorage.setItem(KEY,JSON.stringify(st));history.replaceState(null,'',location.pathname);location.reload()}
-async function cloud(){if(!NET.ON||!NET.me.member||leaving||!ST.me)return;if(ST.uid!=NET.me.uid){ST.uid=NET.me.uid;save()}await NET.push(ST);await netProfile()}
+async function cloud(){if(!NET.ON||!NET.me.member||leaving||!ST.me)return;if(ST.uid!=NET.me.uid){ST.uid=NET.me.uid;save()}if(await NET.newer()){const st=await NET.pull();if(st&&st.me&&st.pts>ST.pts){if(mode=='walk'&&!$('#sheet').classList.contains('on')&&!LB)takeCloud(st);return}}await NET.push(ST);await netProfile()}
 async function startOnline(){await NET.ready;const m=NET.me;
  if(m.offline){if(!ST.me)sheet('<h2>No internet</h2><p>You need internet the first time you play.</p><button class="btn" onclick="location.reload()">Try again</button>',true);return}
  if(!m.member){if(ST.me){sheet(authHTML('keep',(location.hash.match(/^#join-([A-Z0-9-]+)$/i)||[])[1]),true);authBind(()=>{closeSheet();netStart();fx('Your dog is saved online ✓',2600)})}else openMaker('new');return}
  let st=null;try{st=await NET.pull()}catch(e){if(!ST.me){m.offline=true;return startOnline()}return}
  if(st&&st.me&&(!ST.me||ST.uid!=m.uid||st.t>T0+1500)){takeCloud(st);return}
- if(!ST.me)openMaker('new');else netStart()}
+ NET.saved(st&&st.t);if(!ST.me)openMaker('new');else netStart()}
 setInterval(()=>{if(!document.hidden)cloud().catch(()=>{})},30000);document.addEventListener('visibilitychange',()=>{if(document.hidden)cloud().catch(()=>{})});
 /* ================= LIVE PARK: real dogs, chat, private messages ================= */
 const LIVE={on:false,up:false,dogs:{},last:'',msgs:{park:[]},seen:null,ph:{},off:{}};
@@ -1583,51 +1599,104 @@ const CHK='staffy3d-visit';function chatFrom(){const now=NET.room.now();if(!LIVE
 function chatSeen(){if(LIVE.from&&!leaving)try{localStorage.setItem(CHK,JSON.stringify({u:NET.me.uid,s:LIVE.from,l:NET.room.now()}))}catch(e){}}
 setInterval(()=>{if(!document.hidden)chatSeen()},30000);document.addEventListener('visibilitychange',()=>{if(document.hidden)chatSeen()});
 async function netStart(){if(LIVE.on||!NET.me.member)return;LIVE.on=true;try{await cloud();await netProfile()}catch(e){LIVE.on=false;setTimeout(netStart,15000);return}LOG.send=NET.live.log;LOG.flush();
- ST.chat.unread=0;badge();
+ ST.chat.unread=Object.values(ST.dmw||{}).reduce((n,d)=>n+(d.un||0),0);badge();
  const join=()=>{if(LIVE.out)LIVE.out();LIVE.out=NET.live.enter(myPos,up=>{LIVE.up=up;LIVE.last=''})};join();
- document.addEventListener('visibilitychange',()=>{if(document.hidden){LIVE.up=false;if(LIVE.out)LIVE.out();LIVE.out=null;NET.live.leave()}else join()});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){LIVE.up=false;if(LIVE.out)LIVE.out();LIVE.out=null;NET.live.leave()}else{join();NET.note.here(LNG)}});
  setInterval(()=>{if(!LIVE.up)return;const p=myPos();if(p!=LIVE.last){LIVE.last=p;NET.live.pos(p)}},400);
- NET.room.clock();NET.live.dogs(netAdd,netMove,netGone);
+ NET.note.here(LNG);noteAsk();NET.room.clock();invLoad();NET.live.dogs(netAdd,netMove,netGone);
  NET.live.listen(null,a=>{const from=chatFrom();a=a.filter(m=>m.t>=from);const first=!LIVE.seen;LIVE.msgs.park=a;if(first){LIVE.seen=new Set(a.map(m=>m.id));netMsgs(null);return}
   for(const m of a)if(!LIVE.seen.has(m.id)){LIVE.seen.add(m.id);if(m.u!=NET.me.uid&&!blocked(m.u)){const b=LIVE.dogs[m.u];if(b)say(b,m.p?'📷':esc(m.m),5);if(!(chatOn()&&chatView&&!chatView.who)){ST.chat.unread++;badge()}}}netMsgs(null)});
  NET.live.events(v=>{const n=esc(String(v.n||'').slice(0,30)),raw=String(v.n||'').slice(0,30);if(!v||Date.now()-v.t>7*864e5||blocked(v.u))return;
-  if(v.k=='race'){if(Date.now()-v.t<90000)netAsked(v,raw);return}
+  if(v.k=='race'){netAsked(v,raw);return}
   if(v.k=='dm'){contact(v.u,raw);if(!(chatOn()&&chatView&&chatView.who==v.u)){ST.dmw[v.u].un=(ST.dmw[v.u].un||0)+1;ST.chat.unread++;badge();fx('💬 '+raw+' sent you a message',2600)}save();return}
   if(v.k=='paw'){ST.pawsGot=(ST.pawsGot||0)+1;save()}const T={paw:' gave you a paw 🐾',sniff:' sniffs you: hello!',play:' wants to play! 🎾',growl:' growls at you 😤',chase:' says: chase me! 🏃'}[v.k];if(T)fx(raw+T,2600)})}
 /* ---- waiting room and races with real people ---- */
 const gName=g=>COOP[g]?COOP[g].M.n:GAMES[g]?GAMES[g][0]:g.startsWith('ring')?'Show Ring':'a game';
 const meP=()=>({n:NAME,f:MYF,L:LOOK,fem:FEM,me:1,u:NET.me.uid});
 const pubP=()=>({n:NAME,c:MYC,f:FEM,l:[LOOK.coat,LOOK.pat,LOOK.mark,LOOK.ears,LOOK.eyes,LOOK.collar].join()});
-const roomList=pl=>Object.keys(pl||{}).sort().map(u=>{if(u==NET.me.uid)return meP();const I=dogInfo(Object.assign({p:0,v:1},pl[u]));return I&&{n:I.n,f:c2e(I.c),L:I.L,fem:I.f,net:u,u}}).filter(Boolean).slice(0,6);
-async function netLobby(id){const g=PK=='sports'||PK=='coop'?SG:'ring-'+RUN.t+'-'+RUN.s,lb=LB={net:1,g,list:[meP()],id:null,end:0};mode='lobby';$('#lobby h3').textContent='Waiting room · '+gName(g);$('#lobby').classList.add('on');lUI();
- try{let fresh=false;if(!id)id=await NET.room.find(g);if(LB!=lb)return;if(!id){id=await NET.room.create(g);fresh=true}if(LB!=lb)return;await NET.room.join(id,pubP());if(LB!=lb){NET.room.leave(id);return}lb.id=id;if(fresh)NET.live.say('Who plays '+gName(g)+' with me?');
-  lb.off=NET.room.listen(id,r=>{lb.r=r;if(LB!=lb)return;if(!r||!r.i){netLeave();LB=null;$('#lobby').classList.remove('on');mode='walk';leavePlay();fx('The waiting room was closed',2000);return}lb.end=r.i.t+NET.room.WAIT;const n0=lb.list.length;lb.list=roomList(r.pl);if(lb.list.length>n0&&n0>0)fx(lb.list.filter(p=>!p.me).map(p=>p.n).join(', ')+' in the waiting room',1600);lUI();if(/\|go$/.test(r.i.k)&&!lb.gone)netGo(lb)})}
+const roomList=pl=>[...new Set([...Object.keys(pl||{}),NET.me.uid])].sort().map(u=>{if(u==NET.me.uid)return meP();const I=dogInfo(Object.assign({p:0,v:1},pl[u]));return I&&{n:I.n,f:c2e(I.c),L:I.L,fem:I.f,net:u,u}}).filter(Boolean).slice(0,6);
+// o: fresh = always a new room, ask = invite this player into it, acc = I came by an invitation, inv = people already invited
+async function netLobby(id,o={}){const g=PK=='sports'||PK=='coop'?SG:'ring-'+RUN.t+'-'+RUN.s,lb=LB={net:1,g,list:[meP()],id:null,end:0,acc:o.acc,inv:{}};mode='lobby';$('#lobby h3').textContent='Waiting room · '+gName(g);$('#lobby').classList.add('on');lUI();
+ try{let fresh=false;if(!id&&!o.fresh)id=await NET.room.find(g);if(LB!=lb)return;if(!id){id=await NET.room.create(g);fresh=true}if(LB!=lb)return;await NET.room.join(id,pubP());if(LB!=lb){NET.room.leave(id);return}lb.id=id;lb.ck=NET.room.now()+500+Math.random()*700;for(const u in o.inv||{})if(o.inv[u].s!='no')askTo(lb,u,o.inv[u].n).catch(()=>{});if(o.ask)askTo(lb,o.ask.u,o.ask.n).catch(()=>{});if(fresh)NET.live.say('Who plays '+gName(g)+' with me?');
+  lb.off=NET.room.listen(id,r=>{lb.r=r;if(LB!=lb)return;if(!r||!r.i){netLeave();LB=null;$('#lobby').classList.remove('on');mode='walk';leavePlay();fx('The waiting room was closed',2000);return}lb.end=r.i.t+NET.room.WAIT;const n0=lb.list.length;lb.list=roomList(r.pl);for(const p of lb.list)delete lb.inv[p.u];if(/\|wait$/.test(r.i.k)&&lb.list.length>NET.room.max(lb.g)&&lb.list.findIndex(p=>p.me)>=NET.room.max(lb.g)){roomMove(null);return}if(lb.list.length>n0&&n0>0)fx(lb.list.filter(p=>!p.me).map(p=>p.n).join(', ')+' in the waiting room',1600);lUI();if(/\|go$/.test(r.i.k)&&!lb.gone&&!lb.tm)lb.tm=setTimeout(()=>{if(LB==lb&&!lb.gone)netGo(lb)},Math.max(0,Math.min(1600,(r.i.b||0)-NET.room.now()-2300)))})}
  catch(e){if(LB!=lb)return;netLeave();LB=null;$('#lobby').classList.remove('on');mode='walk';leavePlay();fx(NET.errText(e),2600)}}
 function netLeave(){const lb=LB;if(!lb)return;if(lb.off)lb.off();if(lb.id)NET.room.leave(lb.id)}
-function netLobbyStep(dt){const lb=LB;if(!lb.end||lb.gone)return;const left=(lb.end-NET.room.now())/1000,k=Math.ceil(left);if(k!=lb.k){lb.k=k;lUI()}
- if(left<=0){if(lb.list.length>1){if(!lb.asked||NET.room.now()-lb.asked>4000){lb.asked=NET.room.now();NET.room.start(lb.id)}}
+// go to another room of the same game (id null: look for one again)
+function roomMove(id){const lb=LB;if(lb.off)lb.off();if(lb.id)NET.room.leave(lb.id);LB=null;netLobby(id,{inv:lb.inv})}
+function askTo(lb,u,n){lb.inv[u]={n,s:'wait',t:NET.room.now()};lUI();return NET.room.invite(u,NAME,lb.id,lb.g)}
+// somebody I invited has not answered yet: the game waits for the answer, at most 2 minutes
+const asking=lb=>Object.values(lb.inv).filter(i=>i.s=='wait'&&NET.room.now()-i.t<12e4);
+function netLobbyStep(dt){const lb=LB;if(!lb.end||lb.gone||lb.tm)return;
+ // two people who came at the same moment have two rooms: the newer one moves to the older one
+ if(lb.list.length==1&&NET.room.now()>lb.ck){lb.ck=NET.room.now()+4000;NET.room.find(lb.g,{id:lb.id,t:lb.r.i.t}).then(id=>{if(id&&LB==lb&&!lb.gone&&!lb.tm&&lb.list.length==1)roomMove(id)}).catch(()=>{})}const left=(lb.end-NET.room.now())/1000,k=Math.ceil(left);if(k!=lb.k){lb.k=k;lUI()}
+ if(left<=0){if(asking(lb).length)return;if(lb.list.length>1){const h=lb.r.i.h;if(h!=NET.me.uid&&(lb.r.pl||{})[h]&&left>-125)return;if(!lb.asked||NET.room.now()-lb.asked>4000){lb.asked=NET.room.now();NET.room.start(lb.id)}}
   else{netLeave();LB=null;$('#lobby').classList.remove('on');fx('Nobody came this time: you play with dogs from the park',2600);if(PK=='ring')ringPeople([meP()]);else if(PK=='coop')startCoop(SG,[meP(),...pickBots(1)]);else startRace([Object.assign(meP(),{u:undefined}),...pickBots(4)])}}}
-function netLobbyUI(){const lb=LB,s=Math.max(0,Math.ceil((lb.end-NET.room.now())/1000));$('#lt').innerHTML=lb.end?`Starts in <b>0:${String(Math.min(59,s)).padStart(2,'0')}</b> or when you tap Start. <small>Only real people. If nobody comes, you play with dogs from the park.</small>`:'Looking for people…';
- $('#ll').innerHTML=[0,1,2,3,4].map(i=>{const p=lb.list[i];return`<div class="li ${p?'done':''}"><div class="n">${i+1}</div><div class="t">${p?`${FI(p.f)}${p.n}${p.me?' (you)':' · online'}`:'<small>free place</small>'}</div></div>`}).join('');const ok=lb.list.length>1;$('#lgo').disabled=!ok;$('#lgo').textContent=ok?'Start now':'Start now (2+ dogs)'}
-function netInvite(){const lb=LB,D=Object.values(LIVE.dogs).filter(b=>!lb.list.some(p=>p.u==b.net));sheet(`<h2>Invite from the park</h2>${D.length?'<p>People who are online now.</p>'+D.map(b=>`<div class="li"><div class="n">${FI(b.I.c)}</div><div class="t">${b.name}<small>${TEAM(b.I.c)}</small></div><button data-i="${b.net}">Invite</button></div>`).join(''):'<p>Nobody else is online right now. Send a friend the link of the game.</p>'}<button class="btn alt" data-x>Close</button>`);
- $('#sin').onclick=e=>{const k=e.target.closest('[data-i]');if(!k||!lb.id)return;k.disabled=true;k.textContent='Sent ✓';NET.room.invite(k.dataset.i,NAME,lb.id,lb.g).catch(x=>{k.disabled=false;k.textContent='Invite';fx(NET.errText(x))})}}
+function netLobbyUI(){const lb=LB,s=Math.max(0,Math.ceil((lb.end-NET.room.now())/1000));const wt=Object.values(lb.inv);$('#lt').innerHTML=lb.end&&s<=0?(asking(lb).length?'Waiting for an answer to your invitation… <small>Tap Start if you do not want to wait.</small>':'Waiting for the others…'):lb.end?`Starts in <b>0:${String(Math.min(59,s)).padStart(2,'0')}</b> or when you tap Start. <small>Only real people. If nobody comes, you play with dogs from the park.</small>`:'Looking for people…';
+ $('#ll').innerHTML=[0,1,2,3,4].slice(0,NET.room.max(lb.g)).map(i=>{const p=lb.list[i],w=!p&&wt[i-lb.list.length];return`<div class="li ${p?'done':''}"><div class="n">${i+1}</div><div class="t">${p?`${FI(p.f)}${p.n}${p.me?' (you)':' · online'}`:w?`${esc(w.n)}<small>${w.s=='no'?'does not want to play now':w.s=='later'?'comes after the other game':'invited, waiting for an answer…'}</small>`:'<small>free place</small>'}</div></div>`}).join('');const ok=lb.list.length>1;$('#lgo').disabled=!ok;$('#lgo').textContent=ok?'Start now':'Start now (2+ dogs)'}
+function netInvite(){const lb=LB,D=Object.values(LIVE.dogs).filter(b=>!lb.list.some(p=>p.u==b.net));sheet(`<h2>Invite from the park</h2>${D.length?'<p>People who are online now.</p>'+D.map(b=>`<div class="li"><div class="n">${FI(b.I.c)}</div><div class="t">${b.name}<small>${TEAM(b.I.c)}</small></div><button data-i="${b.net}">${lb.inv[b.net]?'Invite again':'Invite'}</button></div>`).join(''):'<p>Nobody else is online right now. Send a friend the link of the game.</p>'}<button class="btn alt" data-x>Close</button>`);
+ $('#sin').onclick=e=>{const k=e.target.closest('[data-i]');if(!k||!lb.id)return;const u=k.dataset.i,iv=INV.find(i=>i.u==u&&i.g==lb.g);if(iv&&lb.list.length==1){invYes(iv);return}k.disabled=true;k.textContent='Sent ✓';askTo(lb,u,(LIVE.dogs[u]||{}).name||'').catch(x=>{k.disabled=false;k.textContent='Invite';fx(NET.errText(x))})}}
 function netGo(lb){lb.gone=1;closeSheet();$('#lobby').classList.remove('on');const r=lb.r,L=lb.list;LB=null;
- if(PK=='ring'){lb.off();RUN.room=lb.id;ringPeople(L);return}SG=lb.g;if(PK=='coop'){startCoop(lb.g,L,{id:lb.id,seed:r.i.s,start:r.i.b,lb});return}startRace(L,{id:lb.id,seed:r.i.s,start:r.i.b,lb,sent:0,last:''})}
+ if(PK=='ring'){lb.off();RUN.room=roomNow=lb.id;ringPeople(L);return}SG=lb.g;if(PK=='coop'){startCoop(lb.g,L,{id:lb.id,seed:r.i.s,start:r.i.b,lb});return}startRace(L,{id:lb.id,seed:r.i.s,start:r.i.b,lb,sent:0,last:''})}
+// a player who is missing for a moment only lost the network; after 7 s the others do not wait any more
+function roomGone(o,u,pl){const m=o.miss=o.miss||{};if(pl[u]){delete m[u];return false}m[u]=m[u]||Date.now();return Date.now()-m[u]>7000}
 function netRaceStep(dt){const R=RC2,N=R.net,r=N.lb.r||{},mp=R.list.find(p=>p.me);N.sent-=dt;if(N.sent<=0){N.sent=.2;const v=[mp.x.toFixed(2),mp.z.toFixed(2),mp.y.toFixed(2),mp.d.yaw.toFixed(2)].join();if(v!=N.last){N.last=v;NET.room.live(N.id,v)}}
  for(const p of R.list)if(p.net){const v=(r.live||{})[p.net];if(v&&v!=p.raw){p.raw=v;const a=String(v).split(',').map(Number);if(a.every(isFinite)&&a.length==4){p.tx=a[0];p.tz=a[1];p.ty=a[2];p.tw=a[3]}}}
- if(R.end&&!R.over){const res=r.res||{},pl=r.pl||{},left=R.list.filter(p=>p.net&&res[p.net]===undefined&&pl[p.net]);N.wait=(N.wait||0)+dt;
-  if(!left.length||(NET.room.now()-N.start)/1000>LIMIT[R.g]+6){R.over=1;const val=p=>p.me?N.v:typeof res[p.net]=='number'?res[p.net]:9999;if(R.g=='lure')R.list.forEach(p=>{if(p.net)p.close=Math.max(0,Math.min(LIMIT.lure,-val(p)))});[...R.list].sort((a,b)=>val(a)-val(b)).forEach((p,i)=>p.fin=i+1);N.lb.off();NET.room.leave(N.id);setTimeout(()=>RC2==R&&endRace(),500)}}}
+ if(R.end&&!R.over){const res=r.res||{},pl=r.pl||{},left=R.list.filter(p=>p.net&&res[p.net]===undefined&&!roomGone(N,p.net,pl));N.wait=(N.wait||0)+dt;
+  if(!left.length||(NET.room.now()-N.start)/1000>LIMIT[R.g]+6){R.over=1;const val=p=>p.me?N.v:typeof res[p.net]=='number'?res[p.net]:9999;if(R.g=='lure')R.list.forEach(p=>{if(p.net||p.me)p.close=Math.max(0,Math.min(LIMIT.lure,-val(p)))});[...R.list].sort((a,b)=>val(a)-val(b)).forEach((p,i)=>p.fin=i+1);N.lb.off();NET.room.leave(N.id);setTimeout(()=>RC2==R&&endRace(),500)}}}
 function netEnd(v){const R=RC2;R.end=1;R.net.v=Math.round(v*100)/100;NET.room.res(R.net.id,R.net.v).catch(()=>{});$('#sp').textContent='Finished! Waiting for the others…'}
 function netRacer(p,dt,t){if(p.tx!==undefined){const k=Math.min(1,dt*7),x0=p.x,z0=p.z;p.x+=(p.tx-p.x)*k;p.z+=(p.tz-p.z)*k;p.y+=(p.ty-p.y)*Math.min(1,dt*12);p.v=Math.hypot(p.x-x0,p.z-z0)/Math.max(dt,.001);p.d.yaw=p.tw}p.d.y=p.y;p.d.root.position.set(p.x,0,p.z);p.d.root.rotation.y=p.d.yaw;if(p.cart)p.cart.position.set(p.x-1.15,0,p.z);animDog(p.d,dt,p.v>.25,p.v>3,t)}
 // the class of a show with people: everybody shows the dog, then the real scores are compared
-function netRound(){const id=RUN.room,mine=myRoundScore(),run=RUN;let off=null,done=false;const fin=r=>{if(done||RUN!=run)return;done=true;if(off)off();const res=r&&r.res||{};RUN.opp=RUN.opp.filter(o=>!o.u||typeof res[o.u]=='number');RUN.opp.forEach(o=>{if(o.u)o.sc=int(res[o.u],100)});RUN.got=1;NET.room.leave(id);saveRun();roundResult()};
+function netRound(){const id=RUN.room,mine=myRoundScore(),run=RUN;let off=null,done=false,tm=0;const G={},fin=r=>{if(done||RUN!=run)return;done=true;clearInterval(tm);if(off)off();const res=r&&r.res||{};RUN.opp=RUN.opp.filter(o=>!o.u||typeof res[o.u]=='number');RUN.opp.forEach(o=>{if(o.u)o.sc=int(res[o.u],100)});RUN.got=1;NET.room.leave(id);saveRun();roundResult()};
  let last=null;sheet('<h2>The judge is thinking…</h2><p>You are done. Now the other dogs finish their class.</p><div id="nr-l"></div><button class="btn alt" id="nr-go">Do not wait</button><p style="font-size:12px">Dogs that are not ready are left out of your result.</p>',true);$('#nr-go').onclick=()=>fin(last);
- if(!LIVE.on){fin(null);return}NET.room.res(id,mine).catch(()=>{});off=NET.room.listen(id,r=>{last=r;const res=r&&r.res||{},pl=r&&r.pl||{},P=run.opp.filter(o=>o.u);if($('#nr-l'))$('#nr-l').innerHTML=P.map(o=>`<div class="li ${res[o.u]!==undefined?'done':''}"><div class="n">${res[o.u]!==undefined?'✓':'…'}</div><div class="t">${FI(o.c)}${o.n}<small>${res[o.u]!==undefined?'finished':pl[o.u]?'still in the ring':'left the show'}</small></div></div>`).join('');if(P.every(o=>res[o.u]!==undefined||!pl[o.u]))setTimeout(()=>fin(r),600)})}
-function netAsked(v,n){const g=String(v.g||''),ring=/^ring-([0-2])-(\d)$/.exec(g);if(!GAMES[g]&&!ring&&!COOP[g])return;if(mode!='walk'||$('#sheet').classList.contains('on')){fx(n+' invites you to '+gName(g),3000);return}
- if(ring&&(olv()<RINGLV[ring[1]]||(+ring[1]&&!OPENALL&&!ST.titles[ring[1]-1])||!TIERS[ring[1]].shows[ring[2]])){fx(n+' invites you to the Show Ring, but your dog is not ready for this show yet',3200);return}
- sheet(`<h2>${esc(n)} invites you</h2><p>Play <b>${gName(g)}</b> together?${ring&&RUN?' Your started show will be replaced.':''}</p><button class="btn" id="ra-y">Join</button><button class="btn alt" data-x>Not now</button>`);
- $('#ra-y').onclick=async()=>{closeSheet();let r=null;try{r=await NET.room.info(v.r)}catch(e){}if(mode!='walk')return;if(!r||!r.i||r.i.g!=g||!/\|wait$/.test(r.i.k)||Object.keys(r.pl||{}).length>=NET.room.MAX||!r.pl){fx('This game has already started',2200);return}
-  target=null;if(ring){PK='ring';RUN={t:+ring[1],s:+ring[2],r:0,i:0,sc:[],ev:null,opp:[]}}else{PK=COOP[g]?'coop':'sports';SG=g}netLobby(v.r)}}
+ if(!LIVE.on){fin(null);return}NET.room.res(id,mine).catch(()=>{});const see=r=>{last=r;const res=r&&r.res||{},pl=r&&r.pl||{},P=run.opp.filter(o=>o.u),W=P.map(o=>res[o.u]!==undefined?1:roomGone(G,o.u,pl)?2:0);if($('#nr-l'))$('#nr-l').innerHTML=P.map(o=>`<div class="li ${res[o.u]!==undefined?'done':''}"><div class="n">${res[o.u]!==undefined?'✓':'…'}</div><div class="t">${FI(o.c)}${o.n}<small>${res[o.u]!==undefined?'finished':G.miss&&Date.now()-G.miss[o.u]>7000?'left the show':'still in the ring'}</small></div></div>`).join('');if(W.every(x=>x))setTimeout(()=>fin(last),600)};off=NET.room.listen(id,see);tm=setInterval(()=>{if(done||RUN!=run){clearInterval(tm);return}if(last)see(last)},1500)}
+/* ---- notifications on the phone: only after a yes, the switch is in the menu ---- */
+async function noteSet(on){try{if(on){await NET.note.start(LNG);fx('We will call you when there are people in the park',3200)}else{await NET.note.stop();fx('Notifications are off',2000)}}catch(e){fx(e&&e.code=='ios'?'First add the game to your Home Screen (Share → Add to Home Screen) and open it from there':e&&e.code=='deny'?'Your phone does not allow notifications for this game. Turn them on in the settings of the phone':NET.errText(e),5200)}}
+function noteAsk(){if(!NET.note.on()||!NET.note.can()||NET.note.is()||localStorage.getItem('staffy3d-note-q'))return;const t=setInterval(()=>{if(mode!='walk'||sheetOn()||INV.length||document.hidden)return;clearInterval(t);localStorage.setItem('staffy3d-note-q','1');
+  sheet('<h2>Shall we call you?</h2><p>When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.</p><button class="btn" id="nq-y">Yes, call me</button><button class="btn alt" data-x>No, thank you</button>');$('#nq-y').onclick=()=>{closeSheet();noteSet(true)}},90000)}
+/* ---- invitations: a card over everything, also in the middle of a game. It stays until the player answers ---- */
+// st: ask = no answer yet, queued = accepted, waits for the end of the game with other people, going = on the way
+let INV=[],invKey='',invBusy=false;const INVK='staffy3d-inv',invEl=$('#invs');
+const invSave=()=>{try{localStorage.setItem(INVK,JSON.stringify({u:NET.me.uid,l:INV}))}catch(e){}};
+function invLoad(){try{const o=JSON.parse(localStorage.getItem(INVK));if(o&&o.u==NET.me.uid)INV=o.l.filter(i=>Date.now()-i.at<6e5&&!blocked(i.u)).map(i=>Object.assign(i,{st:i.st=='going'?'queued':i.st}))}catch(e){}invUI()}
+const ringOf=g=>/^ring-([0-2])-(\d)$/.exec(g),ringNo=g=>{const r=ringOf(g);return r&&(olv()<RINGLV[r[1]]||(+r[1]&&!OPENALL&&!ST.titles[r[1]-1])||!TIERS[r[1]].shows[r[2]])};
+// I am in a game with real people: what was accepted first is always played first
+const withPeople=()=>!!(LB&&LB.net&&(LB.acc||LB.list.length>1)||mode=='race'&&RC2&&RC2.net&&!RC2.over||mode=='mis'&&MS&&MS.co&&MS.co.net&&!MS.done||RUN&&RUN.room&&RUN.room==roomNow&&!RUN.got&&(mode=='ring3'||sheetOn()));
+const invTell=(i,a)=>NET.room.invite(i.u,NAME,i.r,a).catch(()=>{}),invDrop=i=>{INV=INV.filter(x=>x!=i);invSave();invUI()};
+function netAsked(v,n,k=0){const g=String(v.g||'');
+ if(!NET.room.synced()&&k<12){setTimeout(()=>netAsked(v,n,k+1),400);return}if(NET.room.now()-v.t>6e5)return;if(LB&&LB.id&&LB.id==v.r)return; // already there
+
+ if(g=='no'||g=='later'){const i=LB&&LB.net&&LB.inv[v.u];if(i){i.s=g;lUI()}fx(n+(g=='no'?' does not want to play now':' comes after the other game'),3200);return}
+ if(!GAMES[g]&&!ringOf(g)&&!COOP[g])return;
+ // we invited each other to the same game at the same moment: one stays, the other goes there
+ if(LB&&LB.net&&LB.g==g&&LB.list.length==1&&LB.inv[v.u]&&LB.inv[v.u].s=='wait'&&NET.me.uid<v.u)return;
+ const both=LB&&LB.net&&LB.g==g&&LB.list.length==1&&LB.inv[v.u]&&LB.inv[v.u].s=='wait';
+ let i=INV.find(x=>x.u==v.u);if(i&&i.st!='ask'&&i.g==g){i.r=String(v.r);invSave();return}
+ if(i)Object.assign(i,{n,g,r:String(v.r),st:'ask',at:Date.now()});else{if(INV.length>=6){const o=INV.find(x=>x.st=='ask');if(!o)return;INV=INV.filter(x=>x!=o)}INV.push(i={u:v.u,n,g,r:String(v.r),st:'ask',at:Date.now()})}
+ if(both){invYes(i);return}i.sh=Date.now();invSave();invUI();SND.play('level');if(ST.vib&&navigator.vibrate)try{navigator.vibrate([200,100,200])}catch(e){}}
+function invUI(){const wp=withPeople(),free=mode=='walk'&&!sheetOn(),solo=PLAYING.includes(mode)||mode=='emb';
+ const h=INV.filter(i=>i.st!='going').map(i=>{const k='data-u="'+esc(i.u)+'"',T='<b>'+esc(i.n)+' invites you to '+gName(i.g)+'</b>';
+  if(i.st=='queued')return'<div class="iv">'+T+'<p>'+(wp?'Accepted ✓ You go there right after this game.':'Accepted ✓ This game is over, you can go.')+'</p><div>'+(wp?'':'<button data-a="go" '+k+'>Go now</button>')+'<button class="no" data-a="no" '+k+'>Cancel</button></div></div>';
+  if(ringNo(i.g))return'<div class="iv">'+T+'<p>Your dog is not ready for this show yet.</p><div><button data-a="no" '+k+'>OK</button></div></div>';
+  const p=wp?'You are playing with people now. If you accept, you go there after this game.':solo?'If you accept, the game you are in now stops.':ringOf(i.g)&&RUN?'Your started show will be replaced.':'';
+  return'<div class="iv">'+T+(p?'<p>'+p+'</p>':'')+'<div><button data-a="yes" '+k+'>Accept</button><button class="no" data-a="no" '+k+'>Decline</button></div></div>'}).join('');
+ if(h!=invKey){invKey=h;invEl.innerHTML=h}}
+function invYes(i){if(i.st=='ask'){i.st='queued';i.at=Date.now();if(withPeople())invTell(i,'later')}invSave();invUI();invGo(true)}
+async function invGo(now){if(invBusy||!LIVE.on)return;const i=INV.filter(x=>x.st=='queued').sort((a,b)=>a.at-b.at)[0];if(!i||withPeople()||(!now&&(mode!='walk'||sheetOn())))return;
+ invBusy=true;i.st='going';invUI();try{let r,bad,r0;
+  // the inviter may have moved to another room a moment ago: then the new room comes with a new message
+  for(let k=0;k<2;k++){r0=i.r;r=await NET.room.info(i.r);bad=!r||!r.i||r.i.g!=i.g||!/\|wait$/.test(r.i.k)||!r.pl;if(!bad)break;await new Promise(ok=>setTimeout(ok,1500));if(i.r==r0)break}
+  if(!INV.includes(i))return;if(withPeople()){i.st='queued';return}
+  const full=!bad&&Object.keys(r.pl).length>=NET.room.max(i.g);
+  if(full){fx('All places in this game are taken',3200);invTell(i,'no');invDrop(i);return}
+  if(bad&&!LIVE.dogs[i.u]){fx(i.n+' is not in the game any more',3200);invDrop(i);return}
+  if(EMB)close2D();if(PLAYING.includes(mode))stopGame();if(MS)misClear();closeSheet();if(mode!='walk'){i.st='queued';return}
+  target=null;const q=ringOf(i.g);if(q){PK='ring';RUN={t:+q[1],s:+q[2],r:0,i:0,sc:[],ev:null,opp:[]}}else{PK=COOP[i.g]?'coop':'sports';SG=i.g}
+  INV=INV.filter(x=>x!=i);if(bad){fx('That game has already started. Here is a new one, we are calling '+i.n,3600);netLobby(null,{fresh:1,ask:i})}else netLobby(i.r,{acc:1})}
+ catch(e){i.st='ask';fx(NET.errText(e),2600)}finally{invBusy=false;invSave();invUI()}}
+{const act=e=>{const b=e.target.closest('[data-a]');if(!b)return;const i=INV.find(x=>x.u==b.dataset.u);if(!i||i.st=='going')return;
+  // a card that has just appeared under a playing finger does not take that touch as an answer
+  if(i.sh&&Date.now()-i.sh<700)return;const a=b.dataset.a;if(a=='no'){invTell(i,'no');invDrop(i)}else if(a=='yes'&&i.st=='ask'||a=='go')invYes(i)};
+ tap2(invEl,act);for(const k of['pointerdown','pointerup','touchstart','touchend','mousedown','click'])invEl.addEventListener(k,e=>e.stopPropagation());setInterval(()=>{if(INV.length){invUI();invGo(false)}},700)}
 function contact(uid,n,c){ST.dmw=ST.dmw||{};const o=ST.dmw[uid]=ST.dmw[uid]||{};if(n)o.n=String(n).slice(0,30);const b=LIVE.dogs[uid];if(b)o.c=b.I.c;else if(c)o.c=c;o.t=Date.now();return o}
 function netAdd(uid,v){if(LIVE.dogs[uid]||LIVE.off[uid])return;let first=true;LIVE.off[uid]=NET.live.dog(uid,d=>{const I=dogInfo(d);if(!I||!LIVE.off[uid])return;let b=LIVE.dogs[uid];const k=JSON.stringify([I.L,I.f]);
   if(b&&b.k!=k){const p=b.root.position.clone();dropDog(b);b=null;v={p:[p.x,p.z,0,'',0].join()}}
@@ -1636,7 +1705,7 @@ function netAdd(uid,v){if(LIVE.dogs[uid]||LIVE.off[uid])return;let first=true;LI
   if(first){first=false;netBots();if(LIVE.t0&&Date.now()-LIVE.t0>4000)fx(b.name+' came to the park 🐾',2200)}});LIVE.t0=LIVE.t0||Date.now()}
 function netMove(uid,v){(LIVE.lastV=LIVE.lastV||{})[uid]=v;const b=LIVE.dogs[uid];if(!b||!v)return;const a=String(v.p||'').split(','),x=+a[0],z=+a[1];b.nx=isFinite(x)?Math.max(-300,Math.min(300,x)):0;b.nz=isFinite(z)?Math.max(-60,Math.min(60,z)):0;b.nyaw=+a[2]||0;b.nact=/^[a-z]{1,8}$/.test(a[3])?a[3]:null;b.away=a[4]=='1';
  if(v.s&&v.s!=b.lastS&&!blocked(uid)){const i=String(v.s).lastIndexOf('|');if(b.lastS!==undefined||Date.now()-(+v.s.slice(i+1))<5000)say(b,esc(v.s.slice(0,i)),4)}b.lastS=v.s||''}
-function dropDog(b){scene.remove(b.root);b.lab.remove();if(b.sayEl)b.sayEl.remove();const i=bots.indexOf(b);if(i>=0)bots.splice(i,1);delete LIVE.dogs[b.net]}
+function dropDog(b){scene.remove(b.root);scrap(b.root);b.lab.remove();if(b.sayEl)b.sayEl.remove();const i=bots.indexOf(b);if(i>=0)bots.splice(i,1);delete LIVE.dogs[b.net]}
 function netGone(uid){if(LIVE.off[uid])LIVE.off[uid]();delete LIVE.off[uid];if(LIVE.lastV)delete LIVE.lastV[uid];const b=LIVE.dogs[uid];if(!b)return;if(meetB==b){G=null;endMeet()}dropDog(b);netBots()}
 // the computer dogs keep you company only while nobody else is online
 // the dogs of the park stay; one of them goes home for every real player who is in the park now
@@ -1691,7 +1760,7 @@ function openProfile(){const fr=Object.keys(ST.friends),okInv=!NET.ON||/^STF-.{8
  <h3 style="margin-top:14px">Language</h3><select id="p-lang" data-nt style="width:100%;padding:10px;border-radius:12px;border:1px solid #d6e2da;font:inherit;margin-top:6px">${LANGS.map(([k,n])=>`<option value="${k}" ${LNG==k?'selected':''}>${n}</option>`).join('')}</select><p style="font-size:12px">The game opens again in the language you choose.</p>
  <button class="btn alt" id="p-out">Log out</button><button class="btn" data-x>Close</button>`);
  $('#p-shop').onclick=openShop;$('#p-edit').onclick=()=>openMaker('edit');$('#p-lang').onchange=e=>setLang(e.target.value);
- $('#p-out').onclick=()=>{if(NET.ON){sheet(`<h2>Log out?</h2><p>${NAME} is saved online. Log in again with your email and password, on this phone or another one.</p><p id="au-err" style="color:#c0392b;font-weight:600"></p><button class="btn" id="p-out2">Log out</button><button class="btn alt" data-x>Cancel</button>`);$('#p-out2').onclick=async()=>{try{await cloud();await NET.live.leave();await NET.logOut();leaving=true;localStorage.removeItem(KEY);localStorage.removeItem(CHK);location.reload()}catch(e){$('#au-err').textContent='Not saved online yet, so you stay logged in. '+NET.errText(e)}};return}sheet(`<h2>Log out?</h2><p>In the full game you log in with <b>Google or your email</b>. Your dog is kept on the server, so you can log out, change phones and log in again: nothing is lost.</p><p>In this demo the dog lives only on this phone. Logging out here <b>deletes the demo dog</b>.</p><button class="btn" id="p-out2" style="background:#e05a47">Log out and delete the demo dog</button><button class="btn alt" data-x>Cancel</button>`);$('#p-out2').onclick=()=>{localStorage.removeItem(KEY);localStorage.removeItem(CHK);location.reload()}};
+ $('#p-out').onclick=()=>{if(NET.ON){sheet(`<h2>Log out?</h2><p>${NAME} is saved online. Log in again with your email and password, on this phone or another one.</p><p id="au-err" style="color:#c0392b;font-weight:600"></p><button class="btn" id="p-out2">Log out</button><button class="btn alt" data-x>Cancel</button>`);$('#p-out2').onclick=async()=>{try{await cloud();await NET.live.leave();await NET.logOut();leaving=true;localStorage.setItem(KEY,JSON.stringify({lang2:LNG}));localStorage.removeItem(CHK);location.reload()}catch(e){$('#au-err').textContent='Not saved online yet, so you stay logged in. '+NET.errText(e)}};return}sheet(`<h2>Log out?</h2><p>In the full game you log in with <b>Google or your email</b>. Your dog is kept on the server, so you can log out, change phones and log in again: nothing is lost.</p><p>In this demo the dog lives only on this phone. Logging out here <b>deletes the demo dog</b>.</p><button class="btn" id="p-out2" style="background:#e05a47">Log out and delete the demo dog</button><button class="btn alt" data-x>Cancel</button>`);$('#p-out2').onclick=()=>{localStorage.removeItem(KEY);localStorage.removeItem(CHK);location.reload()}};
  $('#sin').onclick=e=>{const b=e.target.closest('[data-inv]');if(!b)return;shareInv(ST.inv[+b.dataset.inv])};
  if($('#p-share'))$('#p-share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:'Staffy Family',url:SHARE_URL});else{await navigator.clipboard.writeText(SHARE_URL);fx('Link copied: send it to your friends',2400)}}catch(e){if(e.name!='AbortError')sheet(`<h2>The link of the game</h2><p>${SHARE_URL}</p><button class="btn" data-x>Close</button>`)}};
  if($('#p-more'))$('#p-more').onclick=e=>{e.target.disabled=true;NET.extraInvite().then(c=>shareInv({c},1),x=>{fx(NET.errText(x),2600);e.target.disabled=false})}}
@@ -1705,7 +1774,7 @@ function openShop(){sheet(`<h2>Shop</h2><p>You have <b>${ST.bones}</b> 🦴. Wha
 $('#top .t').onclick=()=>gate(openProfile)||openProfile();
 
 /* ================= HUD ================= */
-function hud(){const L=lv();$('#nm').textContent=NAME;const a=LVPTS[L-1],b=LVPTS[L]||a+1;$('#lv').textContent=L>=30?`Level 30 · ${ST.legend?'Legend 👑':age()[1]}`:`Level ${L} · ${age()[1]} · ${ST.pts-a}/${b-a}${L<10?" to level "+(L+1):""}`;$('#lvb').style.width=(L>=30?100:(ST.pts-a)/(b-a)*100)+'%';$('#bn').textContent=ST.bones+' 🦴';joy()}
+function hud(){const L=lv();$('#nm').textContent=NAME;const a=LVPTS[L-1],b=LVPTS[L]||a+1;$('#lv').textContent=L>=30?`Level 30 · ${ST.legend?'Legend 👑':age()[1]}`:`Level ${L} · ${age()[1]} · ${ST.pts-a}/${b-a}`;$('#lvb').style.width=(L>=30?100:(ST.pts-a)/(b-a)*100)+'%';$('#bn').textContent=ST.bones+' 🦴';joy()}
 /* ---- rewards you can feel: bones fly to the counter, confetti, a happy dog ---- */
 let JY=null;const CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function joy(){const L=lv(),o=JY;JY={b:ST.bones,l:L};if(!o||document.hidden)return;if(L>o.l){party(70);hops=3}if(ST.bones>o.b)flyBones(ST.bones-o.b)}
@@ -1784,7 +1853,7 @@ for(const q of PUD){const e=lay(new THREE.CircleGeometry(q.r*1.13,32),M('#b59b6c
 function boneMesh(col='#ffffff'){const g=new THREE.Group(),m=M(col,{flatShading:false});mesh(new THREE.CylinderGeometry(.05,.05,.36,8),m,0,.08,0,g).rotation.z=Math.PI/2;for(const sx of[-1,1])for(const sz of[-1,1])mesh(new THREE.SphereGeometry(.065,8,6),m,sx*.18,.08,sz*.05,g);scene.add(g);return g}
 for(let i=0;i<8;i++){const[x,z]=parkSpot(),m=boneMesh();m.position.set(x,0,z);m.rotation.y=Math.random()*6;GB.push({x,z,m,r:0})}
 const barkP=d=>(d===me?(lv()<4?1.45:lv()<8?1.2:1):1.1)*(d.fem?1.12:1);
-function say(d,txt,sec=2.8){if(/^(Woof|:woof:|Chase me)/i.test(txt)&&(d===me||Math.hypot(d.root.position.x-me.root.position.x,d.root.position.z-me.root.position.z)<12))SND.play('bark',barkP(d));if(!d.sayEl){d.sayEl=document.createElement('div');d.sayEl.className='bub';if(d.net)d.sayEl.dataset.nt=1;$('#labs').appendChild(d.sayEl)}d.sayEl.innerHTML=/^data:image/.test(txt)?'📷':msgText(String(txt).length>60?String(txt).slice(0,58)+'…':txt,d);d.sayT=sec}
+function say(d,txt,sec=2.8){if(/^(Woof|:woof:|Chase me)/i.test(txt)&&(d===me||Math.hypot(d.root.position.x-me.root.position.x,d.root.position.z-me.root.position.z)<12))SND.play('bark',barkP(d));if(d.net&&/^(Chase me\?|Woof!|Who plays .{1,40} with me\?)$/.test(txt))txt=TR(txt);if(!d.sayEl){d.sayEl=document.createElement('div');d.sayEl.className='bub';if(d.net)d.sayEl.dataset.nt=1;$('#labs').appendChild(d.sayEl)}d.sayEl.innerHTML=/^data:image/.test(txt)?'📷':msgText(String(txt).length>60?String(txt).slice(0,58)+'…':txt,d);d.sayT=sec}
 function bubStep(dt){const W=cv.clientWidth,H_=cv.clientHeight;for(const d of[me,...bots]){if(!d.sayEl)continue;if(d.sayT>0)d.sayT-=dt;const q=d.root.position,v=new THREE.Vector3(q.x,2.35*(d.root.scale.y||1),q.z).project(cam),show=d.sayT>0&&v.z<1&&!d.inShow&&(mode=='walk'||mode=='meet');d.sayEl.style.display=show?'block':'none';if(show){d.sayEl.style.left=((v.x+1)/2*W)+'px';d.sayEl.style.top=((1-v.y)/2*H_)+'px'}}}
 function parkStep(dt,t){bubStep(dt);if(mode!='walk')return;const p=me.root.position,D=daily();
  // bones on the grass
@@ -2121,11 +2190,11 @@ function misStart(id,M0,kind,idx){
    else if(k=='t'){const m=mesh(new THREE.CylinderGeometry(1.1,1.1,.06,20),M('#f5b301'),0,.03,0,o);m.receiveShadow=true}
    else{const c=i%2?'#2f6fd6':'#e05a47';for(const s of[-1,1])box(.1,k=='w'?1.1:1.7,.1,c,s*(k=='w'?.7:1.05),k=='w'?.55:.85,0,o);if(k!='w')box(2.2,.3,.06,c,0,1.75,0,o)}
    pr=q;return{x:q.x,z:q.z,k,o}});MS.cpR=ringMark('#f5b301',1.35);g.add(MS.cpR);MS.hd=0;MS.cprog=()=>`${MS.got}/${MS.cps.length}`;
-  if(M_.rival){const b=BOTS.find(x=>x[0]==M_.rival)||BOTS[0],d=makeDog(b[2],!!b[3]);g.add(d.root);MS.rv={d,x:MS.start.x+1.4,z:MS.start.z,name:b[0],i:0,go:1.2,yaw:0,y:0}}
+  if(M_.rival){const b=BOTS.find(x=>x[0]==M_.rival)||BOTS[0],d=makeDog(b[2],!!b[3]);g.add(d.root);MS.rv={d,x:MS.start.x+(MS.start.x+1.4>ABOX(id).x1-.7?-1.4:1.4),z:MS.start.z,name:b[0],i:0,go:1.2,yaw:0,y:0}}
   if(kind=='l'){MS.fans=BOTS.map((b,i)=>{const d=makeDog(b[2],!!b[3]);const q=AP(id,.12+i*.15,.5+(i%2)*.06);d.root.position.set(q.x,0,q.z);d.root.rotation.y=i;g.add(d.root);return d})}}
  if(M_.type=='herd'){const q=P(M_.pen||[.78,.24]);MS.pen={x:q.x,z:q.z,r:2.9};const r=ringMark('#1f9d55',2.9,.8);r.position.set(q.x,.07,q.z);g.add(r);for(let i=0;i<14;i++){const a=i/14*6.283;if(Math.cos(a-Math.atan2(MS.start.z-q.z,MS.start.x-q.x))>.35)continue;box(.12,.8,.12,'#8a5a2e',q.x+Math.cos(a)*3.1,.4,q.z+Math.sin(a)*3.1,g)}
   MS.shp=[];for(let i=0;i<M_.k;i++){let s,n=0;do s=misSpot({far:4});while(n++<60&&(Math.hypot(s.x-q.x,s.z-q.z)<6||s.x<ABOX(id).x0+3||s.x>ABOX(id).x1-3||s.z<ABOX(id).z0+3||s.z>ABOX(id).z1-3));const m=makeRunner('sheep');g.add(m);MS.shp.push({x:s.x,z:s.z,m,wa:Math.random()*6,yaw:0,in:false})}}
- if(M_.type=='guard'){const q=P([.5,.5]);MS.coop=q;const c=new THREE.Group();c.position.set(q.x,0,q.z);g.add(c);box(1.3,.9,1,'#e8a06a',0,.6,0,c);const r1=box(1,.1,1.2,'#c0453a',-.36,1.25,0,c);r1.rotation.z=.7;const r2=box(1,.1,1.2,'#c0453a',.36,1.25,0,c);r2.rotation.z=-.7;MS.hens=[0,1,2].map(i=>{const m=makeRunner('chicken');m.position.set(q.x-.9+i*.9,0,q.z+1.1);g.add(m);return m});const R_=ringMark('#1f9d55',2,.7);R_.position.set(q.x,.06,q.z);g.add(R_);
+ if(M_.type=='guard'){const q=P([.5,.5]);MS.coop=q;const c=new THREE.Group();c.position.set(q.x,0,q.z);g.add(c);box(1.3,.9,1,'#e8a06a',0,.6,0,c);XW.push({x:q.x,z:q.z,hx:.7,hz:.6});const r1=box(1,.1,1.2,'#c0453a',-.36,1.25,0,c);r1.rotation.z=.7;const r2=box(1,.1,1.2,'#c0453a',.36,1.25,0,c);r2.rotation.z=-.7;MS.hens=[0,1,2].map(i=>{const m=makeRunner('chicken');m.position.set(q.x-.9+i*.9,0,q.z+1.1);g.add(m);return m});const R_=ringMark('#1f9d55',2,.7);R_.position.set(q.x,.06,q.z);g.add(R_);
   MS.fx=[];for(let i=0;i<M_.k;i++){const m=makeRunner('fox');g.add(m);MS.fx.push({m,w:1.5+i*2.5,x:0,z:0,on:false})}MS.cprog=()=>`${Math.floor(MS.prog)}/${M_.hold} s · 🐔 ${3-MS.hits}`}
  if(M_.type=='rescue'){MS.dst=M_.to?P(M_.to):{x:MS.start.x,z:MS.start.z};const r=ringMark('#1f9d55',1.9);r.position.set(MS.dst.x,.07,MS.dst.z);g.add(r);MS.crumb=[];MS.pups=[];for(let i=0;i<M_.k;i++){let s,n=0;if(M_.lead){s=freeAt({x:MS.start.x+1.2+i*.9,z:MS.start.z-.8})}else do s=misSpot({far:7});while(n++<40&&MS.pups.some(q=>Math.hypot(q.x-s.x,q.z-s.z)<5));let m,d=null;if(M_.lamb){m=makeRunner('sheep');m.scale.setScalar(.6)}else{const b=BOTS[(i*2+1)%BOTS.length];d=makeDog(b[2],!!b[3]);d.root.scale.setScalar(.5);m=d.root}m.position.set(s.x,0,s.z);g.add(m);MS.pups.push({x:s.x,z:s.z,m,d,st:'lost',yaw:0,ci:0})}}
  if(M_.rain||M_.snow){const N=M_.rain?240:300,H=9,P_=[];for(let i=0;i<N;i++){const x=(Math.random()-.5)*26,y=Math.random()*H,z=(Math.random()-.5)*26;for(const h of[0,H]){P_.push(x,y+h,z);if(M_.rain)P_.push(x+.04,y+h+.5,z)}}const G_=new THREE.BufferGeometry();G_.setAttribute('position',new THREE.Float32BufferAttribute(P_,3));MS.wx=M_.rain?new THREE.LineSegments(G_,new THREE.LineBasicMaterial({color:'#e4f0f8',transparent:true,opacity:.6})):new THREE.Points(G_,new THREE.PointsMaterial({color:'#ffffff',size:.13,transparent:true,opacity:.95}));MS.wx.frustumCulled=false;MS.wxH=H;g.add(MS.wx);
@@ -2146,7 +2215,7 @@ function misStart(id,M0,kind,idx){
  if(M_.catcher){const B=ABOX(id),c=makePerson({skin:2,hair:0,hs:0,shirt:2});g.add(c.root);const pole=mesh(new THREE.CylinderGeometry(.03,.03,1.6,6),M('#6b4a2a'),0,0,0,c.root);pole.position.set(.45,1.2,.5);pole.rotation.x=.9;const net=mesh(new THREE.TorusGeometry(.32,.03,6,14),M('#333333'),0,0,0,c.root);net.position.set(.45,1.75,1.15);
   MS.ctc={P:c,x:B.x0+1.5,z:B.z0+1.5,wait:1.2,home:{x:B.x0+1.5,z:B.z0+1.5}};c.root.position.set(MS.ctc.x,0,MS.ctc.z)}
  if(MS.owns.length){const s=ringMark('#1f9d55',2,.6);s.position.set(MS.start.x,.06,MS.start.z);g.add(s)}
- if(M_.type=='race'){MS.dst=P(M_.to);const f=flagMesh();f.position.set(MS.dst.x,0,MS.dst.z);g.add(f);const b=BOTS.find(x=>x[0]==M_.rival)||BOTS[0];const d=makeDog(b[2],!!b[3]);g.add(d.root);MS.rv={d,x:MS.start.x+1.4,z:MS.start.z,name:b[0],go:1.2,yaw:0}}
+ if(M_.type=='race'){MS.dst=P(M_.to);const f=flagMesh();f.position.set(MS.dst.x,0,MS.dst.z);g.add(f);const b=BOTS.find(x=>x[0]==M_.rival)||BOTS[0];const d=makeDog(b[2],!!b[3]);g.add(d.root);MS.rv={d,x:MS.start.x+(MS.start.x+1.4>ABOX(id).x1-.7?-1.4:1.4),z:MS.start.z,name:b[0],go:1.2,yaw:0}}
  if(M_.type=='chase'){const s=misSpot({far:6.5}),m=makeRunner(M_.runner);g.add(m);MS.run={x:s.x,z:s.z,m,wa:Math.random()*6}}
  if(M_.type=='seek')for(let i=0;i<M_.k;i++){const s=misSpot({far:6});const b=BOTS[(i*3+2)%BOTS.length];const d=makeDog(b[2],!!b[3]);if(M_.pup)d.root.scale.setScalar(.55);d.root.position.set(s.x,0,s.z);d.root.rotation.y=Math.random()*6;g.add(d.root);const bu=mesh(new THREE.IcosahedronGeometry(.75,0),M('#4f9a4a'),s.x+.7,.5,s.z+.5,g);const r=ringMark('#f5b301',.9);r.position.set(s.x,.07,s.z);r.visible=false;g.add(r);MS.hidden.push({x:s.x,z:s.z,d,r,name:M_.pup?'the puppy':b[0],got:false})}
  if(M_.type=='calm'){MS.calm=1;MS.zone=id=='lake'?{x:DOCK.x,z:DOCK.z+1.9}:P([.5,id=='beach'?.74:.45]);MS.start={x:MS.zone.x,z:MS.zone.z+.3};const r=ringMark('#1f9d55',3.4,.75);r.position.set(MS.zone.x,.07,MS.zone.z);g.add(r);for(let i=0;i<3;i++){const an=i*2.1,m=itemMesh('sausage');const x=MS.zone.x+Math.cos(an)*2,z=MS.zone.z+Math.sin(an)*2;m.position.set(x,0,z);g.add(m);MS.treats.push({x,z,m})}}
@@ -2162,10 +2231,10 @@ function misStart(id,M0,kind,idx){
 
  if(id!='city'&&!BUS[id])edgeFence(id,g);
  if(['lick','post','scent','mud','heist','roofcat','rhythm'].includes(M_.type))cityGame(M_,g,P);
- const how={collect:M_.catcher?'The dog catcher is after you with his net! Pick up the 4 bus tickets and keep running. If he catches you, you go back to the start.':M_.owner?'Walk over them to pick them up. Stay out of the yellow views.':M_.current?'Walk over them to pick them up. The current pushes you while you swim.':M_.water?'They float in the water: swim to them.':'Walk over them to pick them up.',
+ const how={collect:M_.catcher?'The dog catcher is after you with his net! Pick up everything and keep running. If he catches you, you go back to the start.':M_.owner?'Walk over them to pick them up. Stay out of the yellow views.':M_.current?'Walk over them to pick them up. The current pushes you while you swim.':M_.water?'They float in the water: swim to them.':'Walk over them to pick them up.',
   deliver:M_.fisher?'It is night. The current pushes you while you swim. The fisherman on the dock sweeps the lake with his torch: stay out of the yellow light, or you go back to the start.':M_.owner?`The owner walks around the yard${M_.owner==2?' and Grandma watches from her chair':''}. If you walk into a yellow view, you are seen and go back to the start. The green circle at the start is safe.`:M_.current?'The current pushes you while you swim.':M_.cats?'Pick up the paper at the yellow circle and take it to the green circle. If a cat touches you, you drop it. Jump over the cats!':M_.trail?'Tap Sniff to see Bella\'s paw prints. Follow them to the ball, then bring it back to the green circle. Jump over the logs.':'Pick it up at the yellow circle, then take it to the green circle.',
   sneak:`Stand still on a hole until the green circle fills. Stay out of the yellow view${M_.owner==2?'s of the owner and Grandma':' of the owner'}.`,race:'Run to the red flag before your rival. Go!'+(id=='forest'?' Jump over the logs!':id=='lake'?' Swimming is slower: swim the shortest way.':''),chase:'Run after it until you catch it.',seek:'They are hiding behind bushes. Walk around; Sniff shows them for a moment.',calm:'Stay inside the green circle and keep away from the sausages. They slide towards you!',cross:'Get to the green side without being hit. A hit sends you back.'+(M_.catchBus?` The bus waits on the other side, but only for ${M_.catchBus} seconds. Miss it and you wait for the next one (+8 s).`:''),freeze:'Grandma stands at the back gate. When she turns her back, RUN: hold your finger on the screen. When she starts to turn, let go and FREEZE. If she sees you move, you go back to the start. The owner walks in the yard too: stay out of his yellow view.'}[M_.type]+(M_.night?' It is night: it is dark, and the owner sees further but narrower.':'');
- sheet(`<h2>${kind=='b'?'Boss: '+BOSSES[BI].n:kind=='d'?'Daily mission':kind=='r'?'🛟 Rescue Team':kind=='l'?'👑 Level 30':kind=='c'?'🤝 With a friend':`${A.n} · chapter ${Math.floor(idx/5)+1}, mission ${idx%5+1} of 5`}</h2><p><b>${M_.n}</b></p><p>${M_.how||CG_HOW[M_.type]||how}${M_.fog?' There is thick fog: you only see what is near.':''}${M_.rain?' It rains: the ground is slippery, turn early.':''}${M_.snow?' It snows: everybody runs slower.':''}</p>${kind=='b'?`<p>One run, 4 scenes. The clock keeps going: 3 stars under <b>${M_.t3} s</b> in total.</p>`:M_.type=='race'?'<p>Win by 2 seconds or more for 3 stars.</p>':M_.type=='guard'?'<p>⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.</p>':`<p>⭐⭐⭐ under <b>${M_.t3} s</b>, ⭐⭐ under <b>${M_.t2} s</b>.${M_.limit?` Time limit: <b>${M_.limit} s</b>.`:''}</p>`}<button class="btn" id="ms-go">Start</button><button class="btn alt" id="ms-no">Not now</button>`,true);
+ sheet(`<h2>${kind=='b'?'Boss: '+BOSSES[BI].n:kind=='d'?'Daily mission':kind=='r'?'🛟 Rescue Team':kind=='l'?'👑 Level 30':kind=='c'?'🤝 With a friend':`${A.n} · chapter ${Math.floor(idx/5)+1}, mission ${idx%5+1} of 5`}</h2><p><b>${M_.n}</b></p><p>${M_.how||CG_HOW[M_.type]||how}${M_.fog?' There is thick fog: you only see what is near.':''}${M_.rain?' It rains: the ground is slippery, turn early.':''}${M_.snow?' It snows: everybody runs slower.':''}</p>${kind=='b'?`<p>One run, 4 scenes. The clock keeps going: 3 stars under <b>${M_.t3} s</b> in total.</p>`:M_.type=='race'?'<p>Win clearly, by half a second or more, for 3 stars.</p>':M_.type=='guard'?'<p>⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.</p>':`<p>⭐⭐⭐ under <b>${M_.t3} s</b>, ⭐⭐ under <b>${M_.t2} s</b>.${M_.limit?` Time limit: <b>${M_.limit} s</b>.`:''}</p>`}<button class="btn" id="ms-go">Start</button><button class="btn alt" id="ms-no">Not now</button>`,true);
  $('#ms-go').onclick=()=>{closeSheet();misGo_()};$('#ms-no').onclick=()=>{closeSheet();misClear()}}
 
 /* ---- city games: helpers ---- */
@@ -2264,9 +2333,9 @@ function rhyUI(on){let r=$('#rhy');if(!on){if(r)r.style.display='none';return}
   $('#rhyb').addEventListener('pointerdown',e=>{e.preventDefault();rhyTap()})}
  r.style.display='block';r.querySelector('.nt').innerHTML='';r.querySelector('.cb').textContent='Get ready…'}
 const RHY_LEAD=2.2;// seconds a note takes to slide to the circle
-function rhyTap(){if(!MS||MS.M.type!='rhythm'||!MS.go||MS.done)return;SND.play('bark',barkP(me));me.act='bark';me.actT=.25;const now=MS.rt;let best=null,bd=9;for(let i=MS.ni;i<Math.min(MS.notes.length,MS.ni+3);i++){const n=MS.notes[i];if(n.res)continue;const d=Math.abs(n.t-now);if(d<bd){bd=d;best=n}}
+function rhyTap(){if(!MS||MS.M.type!='rhythm'||!MS.go||MS.done||MS.rt<(MS.lock||-9))return;SND.play('bark',barkP(me));me.act='bark';me.actT=.25;const now=MS.rt;let best=null,bd=9;for(let i=MS.ni;i<Math.min(MS.notes.length,MS.ni+3);i++){const n=MS.notes[i];if(n.res)continue;const d=Math.abs(n.t-now);if(d<bd){bd=d;best=n}}
  const cb=$('#rhy .cb');if(best&&bd<.2){best.res=1;MS.combo++;let n=MS.combo>=5&&MS.combo%5==0?2:1;for(let k=0;k<n;k++){const pg=MS.pig.find(q=>!q.fly);if(pg){pg.fly=1;const a=Math.random()*6.28;pg.vx=Math.cos(a)*2;pg.vz=Math.sin(a)*2;MS.got++}}cb.textContent=(bd<.09?'Perfect!':'Good!')+(MS.combo>1?` Combo ${MS.combo}`:'')+(n>1?' · 2 pigeons!':'');cb.style.color='#1f9d55';if(MS.got>=MS.M.k)setTimeout(()=>misFinish(true),300)}
- else{MS.combo=0;cb.textContent='Miss! Wait for the circle';cb.style.color='#d64534'}}
+ else{MS.combo=0;MS.lock=MS.rt+.65;cb.textContent='Miss! Wait for the circle';cb.style.color='#d64534'}}
 function cityStep(M_,dt,t,p,near){const ty=M_.type;
  if(ty=='lick'){let st='away',seen=null;for(const K of MS.kids){const s=wStep(K.W,dt);if(s=='look')st='look';else if(s=='turn'&&st!='look')st='turn';if(!seen&&wSees(K.W,p,MS.cover))seen=K;
    const o=K.W.o;K.up=Math.max(0,K.up-dt);K.ic.position.y+=((K.up>0?2.05:1.05)-K.ic.position.y)*Math.min(1,dt*7);
@@ -2277,7 +2346,7 @@ function cityStep(M_,dt,t,p,near){const ty=M_.type;
   if(!MS||MS.done)return;cgBadge(...W_LAB[st]);goalUI();
   if(seen&&MS.cool<=0){MS.cool=1.5;MS.spotted++;MS.got=Math.max(0,MS.got-2);MS.kids.forEach(k=>{k.sc.scale.setScalar(Math.max(.3,1-MS.got/M_.k*.7));k.lk=0});fx('Waaah! The kid saw you: 2 licks less',2400);toStart();misFace()}return}
  if(ty=='post'){const dd=MS.doors.find(d=>Math.hypot(p.x-d.x,p.z-d.z)<1.1);
-  if(dd&&MS.cool<=0){if(dd.n===MS.letter){MS.got++;MS.cool=1;fx(`Delivered to No. ${dd.n}! ${MS.got}/${M_.k}`,1500);if(MS.got>=M_.k){carry(null);misFinish(true);return}MS.newLetter()}else{MS.cool=1.6;MS.hits++;fx(`Wrong door! This is No. ${dd.n}`,1500)}}
+  if(dd&&MS.cool<=0){if(dd.n===MS.letter){MS.got++;MS.cool=1;fx(`Delivered to No. ${dd.n}! ${MS.got}/${M_.k}`,1500);if(MS.got>=M_.k){carry(null);misFinish(true);return}MS.newLetter()}else{MS.cool=1.6;fx(`Wrong door! This is No. ${dd.n}`,1500)}}
   const s=MS.sniffT>0;if(MS.lpk!==s){MS.lpk=s;lastG='';goalUI()}cgBadge(`✉️ Letter for No. ${MS.letter}`,'#2f6fd6');return}
  if(ty=='scent'){MS.crowd.forEach(c=>{const dx=c.tg.x-c.x,dz=c.tg.z-c.z;if(Math.hypot(dx,dz)<.4)c.tg=misSpot({far:1});const a=steer(c,dx,dz,c.sp,dt);if(a!=null)c.P.root.rotation.y=a;else c.tg=misSpot({far:1});c.P.root.position.set(c.x,0,c.z);animPerson(c.P,dt,true,0)});
   const o=MS.own,d=Math.hypot(p.x-o.x,p.z-o.z);cgBadge(...(d<3?['🔥 HOT!','#d64534']:d<6?['🌡 Warm','#e07a20']:d<10?['🙂 Cool','#3a8fd6']:['❄️ Cold','#5a6b80']));
@@ -2316,7 +2385,7 @@ function cityStep(M_,dt,t,p,near){const ty=M_.type;
 function mkOwner(wp,H,sp,rng,fov,gran){const P_=makePerson(H);MS.g.add(P_.root);const cg=new THREE.Group();MS.g.add(cg);const R_=rng*MK*1.3;const cm=new THREE.Mesh(new THREE.CircleGeometry(R_,28,-fov,fov*2),new THREE.MeshBasicMaterial({color:MS.M.night?'#ffec96':'#ffd640',transparent:true,opacity:MS.M.night?.42:.32,depthWrite:false,side:THREE.DoubleSide}));cm.rotation.x=-Math.PI/2;cg.add(cm);cg.position.y=.05;
  return{wp,i:0,x:wp[0].x,z:wp[0].z,ang:gran?-Math.PI/2:0,wait:gran?2:1,look:0,sp:sp*MK*1.15,rng:R_,fov,P:P_,cg,gran}}
 function misGo_(){if(!MS)return;MS.go=true;if(MS.fz){let b=$('#fzb');if(!b){b=document.createElement('div');b.id='fzb';$('#app').appendChild(b)}b.style.display='block'}mode='mis';hideBots(BOTS.map(b=>({n:b[0]})));$('#app').classList.add('mis');toStart();misFace();camYawC=camYaw;me.yaw=camYaw;SNAP=1;if(MS.M.night)night(1);if(MS.M.fog)fog(1);wxOn(MS.M);if(MS.M.fog&&MS.M.night){scene.background.set('#2a3550');scene.fog.color.set('#2a3550')}CX={k:'sniff',l:'Sniff'};actUI();lastG='';goalUI();misHud()}
-function misClear(){if(!MS)return;halt();XW.length=0;if(MS.onClear)MS.onClear();if($('#fzb'))$('#fzb').style.display='none';scene.remove(MS.g);if(MS.carryM)me.head.remove(MS.carryM);if(MS.M.night)night(0);if(MS.M.fog)fog(0);if(MS.M.rain||MS.M.snow)night(0);if(mode=='mis')mode='walk';backBots();$('#app').classList.remove('mis');MS=null;CX=ctx();actUI();lastG='';goalUI()}
+function misClear(){if(!MS)return;halt();XW.length=0;if(MS.onClear)MS.onClear();if($('#fzb'))$('#fzb').style.display='none';scene.remove(MS.g);if(MS.carryM)me.head.remove(MS.carryM);scrap(MS.g,MS.carryM);if(MS.M.night)night(0);if(MS.M.fog)fog(0);if(MS.M.rain||MS.M.snow)night(0);if(mode=='mis')mode='walk';backBots();$('#app').classList.remove('mis');MS=null;CX=ctx();actUI();lastG='';goalUI()}
 function misHud(){if(!MS)return;const M_=MS.M,pr=M_.type=='calm'?`${Math.floor(MS.prog)}/${M_.hold} s`:M_.type=='cross'||M_.type=='race'||M_.type=='freeze'?'':MS.cprog?MS.cprog():M_.type=='sneak'?`${MS.got}/${MS.spots.length}`:`${MS.got}/${M_.k}`;
  $('#mh1').textContent=`⏱ ${Math.floor(MS.t)} s${M_.limit?' / '+M_.limit:''}${pr?'  ·  '+pr:''}`;$('#mh2').textContent=M_.type=='race'?'⭐ win the race':M_.type=='guard'?'⭐⭐⭐ lose no hen':MS.co?'🤝 together':`⭐⭐⭐ under ${M_.t3} s`}
 tap2($('#mhq'),()=>{if(!MS)return;const id=MS.id;stopGame();fx('Mission stopped');openMis(id)});
@@ -2357,7 +2426,7 @@ function carry(item){MS.carry=item;if(MS.carryM){me.head.remove(MS.carryM);MS.ca
 function misFinish(win){if(!MS||MS.done)return;MS.done=true;setTimeout(()=>SND.play(win?'win':'lose'),win?250:450);const M_=MS.M,m={...MS};misClear();
  if(!win){setTimeout(()=>{sheet(`<h2>Not this time</h2><p>${M_.n}</p><p>${m.rv?`${m.rv.name} was faster.`:M_.type=='guard'?'The fox took all the hens.':'Time is up.'} Try again!</p><button class="btn" id="mr-again">Try again</button><button class="btn alt" id="mr-mis">Missions</button><button class="btn alt" data-x>Close</button>`,true);
   $('#mr-again').onclick=()=>{if(m.kind=='b'){bossT=0;misStart(BSC()[0].area,BSC()[0].M,'b',0)}else misStart(m.id,m.M0,m.kind,m.idx)};$('#mr-mis').onclick=()=>m.kind=='s'||m.kind=='d'?openMis(m.id):openBigMap();if(m.kind=='c')$('#mr-again').onclick=()=>openCoop(m.co.k)},500);return}
- let stars;if(m.kind=='b')stars=0;else if(M_.type=='race'){const rem=Math.hypot(m.dst.x-m.rv.x,m.dst.z-m.rv.z)/(5.6*SPD()*.9);stars=rem>2?3:2}else stars=m.t<=M_.t3?3:m.t<=M_.t2?2:1;
+ let stars;if(m.kind=='b')stars=0;else if(M_.type=='race'){const rem=Math.hypot(m.dst.x-m.rv.x,m.dst.z-m.rv.z)/(5.6*SPD()*.9);stars=rem>.5?3:2}else stars=m.t<=M_.t3?3:m.t<=M_.t2?2:1;
  stars=M_.type=='guard'?Math.max(1,3-m.hits):Math.max(1,stars-Math.floor((m.spotted+m.hits)/2));
  if(m.kind=='b'){bossT=m.t;
   if(m.idx<BSC().length-1){const nx=BSC()[m.idx+1];setTimeout(()=>{sheet(`<h2>Scene ${m.idx+1} of ${BSC().length} done!</h2><p>Time so far: <b>${Math.round(m.t)} s</b>.</p><p>Next: the ${AR[nx.area].n}.</p><button class="btn" id="mr-on">Go on</button>`,true);$('#mr-on').onclick=()=>misStart(nx.area,nx.M,'b',m.idx+1)},500);return}
@@ -2408,7 +2477,7 @@ function misStep(dt,t){const p=me.root.position;
  if(MS.wave)MS.wave.forEach((w,i)=>{w.position.x+=M_.current*MK*1.2*dt;if(id=='beach'){if(w.position.x>-77.5)w.position.x=-102.5;w.visible=inSea(w.position.x,w.position.z);return}if(w.position.x>lakeC.x+5.5)w.position.x=lakeC.x-5.5;w.visible=inLake(w.position.x,w.position.z)});
  if(MS.owns.length){MS.owns.forEach(o=>{let moving=false;if(o.wait>0){o.wait-=dt;o.look+=dt;o.ang+=Math.sin(o.look*(o.gran?1.3:2))*dt*(o.gran?1.8:1.4)}else{const tg=o.wp[o.i],dx=tg.x-o.x,dz=tg.z-o.z,d=Math.hypot(dx,dz);if(d<.15){o.i=(o.i+1)%o.wp.length;o.wait=1+Math.random()*1.4}else{o.x+=dx/d*o.sp*dt;o.z+=dz/d*o.sp*dt;moving=true;const ta=Math.atan2(dz,dx);let da=ta-o.ang;while(da>Math.PI)da-=2*Math.PI;while(da<-Math.PI)da+=2*Math.PI;o.ang+=da*Math.min(1,dt*5)}}
    o.P.root.position.set(o.x,0,o.z);o.P.root.rotation.y=Math.atan2(Math.cos(o.ang),Math.sin(o.ang));animPerson(o.P,dt,moving,0);o.cg.position.set(o.x,.05,o.z);o.cg.rotation.y=-o.ang});
-  const who=MS.cool<=0&&seen();if(who){MS.spotted++;MS.cool=1.5;carry(null);(MS.spots||[]).forEach(q=>{if(!q.ok)q.d=0});fx(who.gran?'Grandma saw you! Back to the start':'She saw you! Back to the start',2000);toStart();misFace()}}
+  const who=MS.cool<=0&&seen();if(who){MS.spotted++;MS.cool=1.5;carry(null);(MS.spots||[]).forEach(q=>{if(!q.ok)q.d=0});fx(who.gran?MS.id=='lake'?'The fisherman saw you! Back to the start':'Grandma saw you! Back to the start':'She saw you! Back to the start',2000);toStart();misFace()}}
  if(MS.ctc){const C=MS.ctc;if(C.wait>0)C.wait-=dt;else{const dx=p.x-C.x,dz=p.z-C.z,d=Math.hypot(dx,dz);const sp=4.5*WXS()*Math.min(1.2,.95+MS.got*.08);const a=steer(C,dx,dz,sp,dt);if(a!=null)C.P.root.rotation.y=a;animPerson(C.P,dt,true,0);
    if(d<.95&&MS.cool<=0){MS.cool=1.5;MS.hits++;fx('The dog catcher got you! Back to the start',2000);toStart();misFace();C.x=C.home.x;C.z=C.home.z;C.wait=2}}
   C.P.root.position.set(C.x,0,C.z)}
@@ -2428,7 +2497,7 @@ function misStep(dt,t){const p=me.root.position;
   else if(q.k=='t'){if(d<1.1&&!mv&&me.y<.2){MS.hd+=dt;if(MS.hd>=1){MS.hd=0;ok=true}}else MS.hd=0}
   else ok=d<(q.k=='w'?.85:1.15);
   if(ok){q.o.traverse(o=>{if(o.isMesh)o.material=M('#9fd9ae')});MS.got++;fx(`${MS.got}/${MS.cps.length}`,600);lastG='';if(MS.got>=MS.cps.length){misFinish(true);return}goalUI()}
-  const r=MS.rv;if(r){if(r.go>0){r.go-=dt;if(r.go<=0)fx('Go!',700)}else{const c=MS.cps[r.i],dx=c.x-r.x,dz=c.z-r.z,D_=Math.hypot(dx,dz);if(D_<.5){r.i++;if(r.i>=MS.cps.length){misFinish(false);return}}else{const y=steer(r,dx,dz,5.6*SPD()*.66*(M_.sp||1)*WXS(),dt,false);if(y!=null)r.yaw=y;r.y=c.k=='h'&&D_<1.6?Math.sin((1.6-D_)/3.2*Math.PI+.2)*.8:0}}r.d.root.position.set(r.x,r.y,r.z);r.d.root.rotation.y=r.yaw;animDog(r.d,dt,r.go<=0,true,t)}}
+  const r=MS.rv;if(r){if(r.go>0){r.go-=dt;if(r.go<=0)fx('Go!',700)}else{const c=MS.cps[r.i],dx=c.x-r.x,dz=c.z-r.z,D_=Math.hypot(dx,dz);if(D_<.5){r.i++;if(r.i>=MS.cps.length){misFinish(false);return}}else{const y=steer(r,dx,dz,5.6*SPD()*.66*(M_.sp||1)*WXS(),dt,false);if(y!=null)r.yaw=y;if(r.si!=r.i){r.si=r.i;r.st=0;r.bd=D_}r.st+=dt;if(r.st>1){if(r.bd-D_<.8){r.x+=dx/D_*Math.min(1.6,D_);r.z+=dz/D_*Math.min(1.6,D_)}r.st=0;r.bd=D_}r.y=c.k=='h'&&D_<1.6?Math.sin((1.6-D_)/3.2*Math.PI+.2)*.8:0}}r.d.root.position.set(r.x,r.y,r.z);r.d.root.rotation.y=r.yaw;animDog(r.d,dt,r.go<=0,true,t)}}
  if(M_.type=='herd'){const Q=MS.pen;MS.shp.forEach(s=>{const dx=s.x-p.x,dz=s.z-p.z,d=Math.hypot(dx,dz)||1,ex=Q.x-s.x,ez=Q.z-s.z,e=Math.hypot(ex,ez)||1;let y=null,run=false;if(!s.in&&e<Q.r-.5){s.in=true;MS.got++;fx(`Sheep in the pen: ${MS.got}/${M_.k}`,1100);lastG='';goalUI()}
    if(s.in){if(e>.9+(s.wa%1.2))y=steer(s,ex,ez,1.2,dt,true)}
    else if(d<4.2){run=true;y=steer(s,dx/d+ex/e*.55,dz/d+ez/e*.55,3.7,dt,true)}
@@ -2455,7 +2524,9 @@ function misStep(dt,t){const p=me.root.position;
    const f=Math.min(1,q.d/1.3),k=Math.round(f*20);if(k!=q.k){q.k=k;if(q.arc){MS.g.remove(q.arc);q.arc.geometry.dispose()}if(k>0){q.arc=new THREE.Mesh(new THREE.RingGeometry(.78,1,32,1,Math.PI/2,Math.PI*2*f),new THREE.MeshBasicMaterial({color:'#1f9d55',side:THREE.DoubleSide}));q.arc.rotation.x=-Math.PI/2;q.arc.position.set(q.p.x,.09,q.p.z);MS.g.add(q.arc)}else q.arc=null}
    q.r.visible=!q.ok});if(MS.got>=MS.spots.length)misFinish(true)}
  if(M_.type=='race'){const r=MS.rv;if(r.go>0){const c0=Math.ceil(r.go);r.go-=dt;if(Math.ceil(r.go)!=c0&&r.go>0)fx(String(Math.ceil(r.go)),500);if(r.go<=0)fx('Go!',700)}
-  else{const dx=MS.dst.x-r.x,dz=MS.dst.z-r.z,d=Math.hypot(dx,dz);if(d>.8){const sp=5.6*SPD()*(id=='forest'?.8:.88)*(M_.sp||1)*WXS()*(inWater(r.x,r.z)?.55:1);const y=steer(r,dx,dz,Math.min(sp,d/dt),dt,false);if(y!=null)r.yaw=y}else{misFinish(false);return}}
+  else{const dx=MS.dst.x-r.x,dz=MS.dst.z-r.z,d=Math.hypot(dx,dz);if(d>.8){const sp=5.6*SPD()*(id=='forest'?.8:.88)*(M_.sp||1)*WXS()*(inWater(r.x,r.z)?.55:1);const y=steer(r,dx,dz,Math.min(sp,d/dt),dt,false);if(y!=null)r.yaw=y;
+   // a rival that hangs on something for a second steps over it
+   r.st=(r.st||0)+dt;if(r.st>1){if(r.bd!=null&&r.bd-d<.8){r.x+=dx/d*1.6;r.z+=dz/d*1.6}r.st=0;r.bd=Math.hypot(MS.dst.x-r.x,MS.dst.z-r.z)}}else{misFinish(false);return}}
   r.d.root.position.set(r.x,inWater(r.x,r.z)?-.35:LOGS.some(b=>inB(r.x,r.z,b,.5))?.7:0,r.z);r.d.root.rotation.y=r.yaw;animDog(r.d,dt,r.go<=0,true,t);
   if(near(MS.dst,1.1)&&r.go<=0)misFinish(true)}
  if(M_.type=='chase'){const r=MS.run,dx=r.x-p.x,dz=r.z-p.z,d=Math.hypot(dx,dz)||1,sp={cat:130,squirrel:140,duck:110,gull:122,chicken:118,hare:138}[M_.runner]*MK*1.2*WXS()||4;let y;
@@ -2613,9 +2684,16 @@ buildPlaces();actUI();
 /* ================= SMOOTHNESS: if the game runs under ~40 frames a second, lower the resolution and the shadows step by step ================= */
 const LITE=/[?&]lite/.test(location.search),QL=[[2,1024],[1.6,1024],[1.25,512],[1,512],[1,0],[.8,0]];let qi=0,qS={n:0,s:0,bad:0,skip:3,b0:0,from:0,off:false};
 function qSet(i){qi=i;if(LITE)return;const[r,s]=QL[i];R.setPixelRatio(Math.min(r,devicePixelRatio||1));resize();const on=s>0;if(sun.castShadow!=on)sun.castShadow=on;if(on&&sun.shadow.mapSize.x!=s){sun.shadow.mapSize.set(s,s);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null}}}
+if(!ST.qv){ST.qv=1;delete ST.qi} // older versions took loading stops for a weak phone and kept the lowest picture for good
+const QTOP=matchMedia('(pointer:coarse)').matches?1:0; // the best step the game goes back to by itself
 function qMode(){const m=ST.qm||'auto';qSet(m=='high'?0:m=='low'?4:Math.max(0,Math.min(5,(ST.qi??(matchMedia('(pointer:coarse)').matches?2:0))-1)));qS={n:0,s:0,bad:0,skip:3,b0:0,from:qi,off:m!='auto'||LITE}}
-function qStep(ms){const q=qS;if(q.off||document.hidden||mode=='emb')return;if(mode=='race'&&RC2&&RC2.go<=0){q.n=q.s=0;return}if(ms>400){q.n=q.s=0;q.skip=Math.max(q.skip,1);return}q.s+=ms;q.n++;if(q.s<2000)return;const a=q.s/q.n;q.n=q.s=0;if(q.skip>0){q.skip--;return}
- if(a<25){q.bad=0;if(q.b0&&ST.qi!=qi){ST.qi=qi;save()}q.b0=0;q.from=qi;return}
+function qStep(ms){const q=qS;if(q.off||document.hidden||mode=='emb')return;if(mode=='race'&&RC2&&RC2.go<=0){q.n=q.s=0;return}if(ms>400){q.n=q.s=0;q.skip=Math.max(q.skip,1);return}q.s+=Math.min(ms,70);q.n++;if(q.s<2000)return;const a=q.s/q.n;q.n=q.s=0;if(q.skip>0){q.skip--;return}
+ if(a<25){q.bad=0;if(q.b0&&ST.qi!=qi){ST.qi=qi;save()}q.b0=0;q.from=qi;
+  // smooth for about 12 seconds: one step nicer again. If that was too much, it goes back and stays there until the next start
+  if(a>18.5||qi<=QTOP||q.cap){q.good=0;return}if(q.good=(q.good||0)+1,q.good<6)return;q.good=0;
+  if(QL[qi-1][1]&&!QL[qi][1]){if(ST.qi!=qi){ST.qi=qi;save()}return} // shadows come back at the next start, switching them on now would stop the picture
+  qSet(qi-1);q.up=1;q.skip=1;ST.qi=qi;save();return}
+ q.good=0;if(q.up)q.cap=1;
  const v=a>45;if(++q.bad<2&&!v)return;q.bad=0;if(!q.b0)q.b0=a;if(qi<QL.length-1){qSet(Math.min(QL.length-1,qi+(v?2:1)));q.skip=1;return}
  // the lowest step did not help (for example a battery saver that limits every page to 30 frames): give the nice picture back
  if(a>q.b0*.88)qSet(q.from);else{ST.qi=qi;save()}q.off=true}
@@ -2673,7 +2751,7 @@ function loop(now){DUCKS.forEach((d,i)=>{d.position.y=.12+Math.sin(now*.002+i*2)
  // labels
  const W=cv.clientWidth,Hh=cv.clientHeight;
  {const playing=['race','show','lobby','ring3','tug'].includes(mode);$('#app').classList.toggle('play',playing&&mode!='bones');
-  if(!window.meLab){window.meLab=document.createElement('div');meLab.className='lab me';meLab.textContent='YOU';$('#labs').appendChild(meLab)}
+  if(!window.meLab){window.meLab=document.createElement('div');meLab.className='lab me';meLab.textContent=TR('YOU');$('#labs').appendChild(meLab)}
   if(mode=='race'||mode=='show'||mode=='ring3'){const v=new THREE.Vector3(p.x,1.9+(me.y||0),p.z).project(cam);meLab.style.display='';meLab.style.left=((v.x+1)/2*W)+'px';meLab.style.top=((1-v.y)/2*Hh)+'px'}else meLab.style.display='none'}bots.forEach(b=>{if(b.inShow)return;const q=b.root.position;const v=new THREE.Vector3(q.x,1.9,q.z).project(cam);const far=Math.hypot(q.x-p.x,q.z-p.z)>16;
   if(v.z>1||far||mode=='show'||mode=='race'){if(b.lab.style.display!='none')b.lab.style.display='none';return}const L=b.lab,tx=`${FI(b.flag)}${b.name}${ST.friends[b.name]?' ♥':''}`;if(L.style.display)L.style.display='';if(L._t!=tx){L._t=tx;L.innerHTML=tx}L.style.transform=`translate(${((v.x+1)/2*W).toFixed(1)}px,${((1-v.y)/2*Hh).toFixed(1)}px) translate(-50%,-100%)`});
  // camera
@@ -2692,7 +2770,9 @@ function loop(now){DUCKS.forEach((d,i)=>{d.position.y=.12+Math.sin(now*.002+i*2)
  if(!cam.userData.l)cam.userData.l=camLook.clone();cam.userData.l.lerp(camLook,Math.min(1,dt*4));cam.lookAt(cam.userData.l);if(window.__camo){const o=window.__camo;cam.position.set(o[0],o[1],o[2]);cam.lookAt(o[3],o[4],o[5])}
  {let hid=inHouse(p.x,p.z);const c=cam.position;for(let i=0;i<12&&!hid;i++){const u=i/12;if(c.y+(p.y+.4-c.y)*u<5.5&&inHouse(c.x+(p.x-c.x)*u,c.z+(p.z-c.z)*u))hid=true}roof.visible=!hid}sun.position.set(p.x+13,15,p.z+9);sun.target.position.set(p.x,0,p.z);
  {const cx=cam.position.x,cz=cam.position.z,dx=p.x-cx,dz=p.z-cz,L2=dx*dx+dz*dz;[...trees,...FADES].forEach(tr=>{const u=((tr.x-cx)*dx+(tr.z-cz)*dz)/L2;let o=1;if(u>0&&u<1.05){const px=cx+dx*u,pz=cz+dz*u;if(Math.hypot(tr.x-px,tr.z-pz)<2.2)o=CX&&CX.t===tr?.6:.25}tr.mats.forEach(m=>{m.opacity+=(o-m.opacity)*Math.min(1,dt*8)})})}
- niceStep(dt,t,p);FAR.step();shF=!shF;R.shadowMap.needsUpdate=!qi||shF;R.render(scene,cam);LOAD.ok();requestAnimationFrame(loop)}
+ niceStep(dt,t,p);FAR.step();shF=!shF;R.shadowMap.needsUpdate=!qi||shF;R.render(scene,cam);if(LDW)shown();requestAnimationFrame(loop)}
+// the loading screen stays until the pictures are here and three frames in a row are quick (at most 2.5 s): the heavy first frames stay hidden
+function shown(){const n=performance.now();LDW.t0=LDW.t0||n;LDW.q=n-(LDW.l||0)<90?LDW.q+1:0;LDW.l=n;if((LDW.q>2&&(!REAL||REAL.ready()))||n-LDW.t0>2500){LDW=null;LOAD.ok()}}
 LX.name(NAME);setInterval(()=>LX.name(NAME),1500);LX.watch(document);
 needsUI();goalUI();
 if(!ST.me){if(ME_&&ME_.test){ST.me=ME_;save()}else if(!NET.ON)openMaker('new')}
@@ -2755,7 +2835,8 @@ const FAR=(()=>{const skip=new Set(RLIVE),B=new THREE.Box3(),sp=new THREE.Sphere
  for(const o of scene.children){if(skip.has(o)||o.isLight||!(o.isMesh||o.isGroup)||o.isInstancedMesh||o.isSkinnedMesh)continue;let inst=0;o.traverse(q=>{if(q.isInstancedMesh||q.isSkinnedMesh||q.isLight||q.frustumCulled===false)inst=1});if(inst)continue;B.setFromObject(o);if(B.isEmpty())continue;B.getBoundingSphere(sp);if(!(sp.radius<30))continue;L.push({o,x:sp.center.x-o.position.x,z:sp.center.z-o.position.z,r:sp.radius,on:true});own.add(o)}
  let n=0;return{step(){if(n++%15)return;const c=cam.position,p=me.root.position;let ch=0;for(const e of L){const x=e.o.position.x+e.x,z=e.o.position.z+e.z,R=e.r+(e.on?78:74),on=Math.hypot(x-c.x,z-c.z)<R||Math.hypot(x-p.x,z-p.z)<R;if(on!=e.on){e.on=on;ch=1}}
   if(ch)scene.children=scene.children.filter(o=>!own.has(o)).concat(L.filter(e=>e.on).map(e=>e.o))},L}})();
-requestAnimationFrame(loop);
+// every material of every place is prepared behind the loading screen (beside the game where the browser can), so walking into a new place does not stop the picture
+{let on=0;const go=()=>{if(!on){on=1;requestAnimationFrame(loop)}};R.debug.checkShaderErrors=false;if(LITE)go();else{setTimeout(go,4000);try{R.compileAsync(scene,cam).then(go,go)}catch(e){go()}}}
 </script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
 <script>/* room for the Netlify badge (bottom right), only when the host adds it */addEventListener('DOMContentLoaded',()=>{if(document.querySelector('script[data-nf-variant]')){document.documentElement.style.setProperty('--nb','62px');dispatchEvent(new Event('resize'))}})</script>

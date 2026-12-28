@@ -72,7 +72,7 @@ NEWS	ZIAR
 Sniff	Adulmecă
 Drink	Bea
 Eat	Mănâncă
-Sleep	Somn
+Sleep	Dormi
 Show	Expoziție
 Race	Cursă
 Throw	Aruncă
@@ -245,7 +245,7 @@ OK	OK
 Tug of War	Trasul de frânghie
 Tug of War with	Trasul de frânghie cu
 Tug of War is played on the grass in the park. Go there first.	Frânghia se trage pe iarba din parc. Mergi întâi acolo.
-{0} is busy now. Try again soon.	{0} e ocupat acum. Încearcă mai târziu.
+{0} is busy now. Try again soon.	{0} are altă treabă acum. Încearcă mai târziu.
 There is no room here. Go to an open place on the grass.	Nu e loc aici. Mergi într-un loc deschis pe iarbă.
 Tap fast while the button is green. When it turns red the other dog pulls: do not tap, hold still!	Apasă repede cât butonul e verde. Când devine roșu, trage celălalt câine: nu apăsa, ține-te bine!
 It is resting: tap, tap, tap!	Se odihnește: apasă, apasă, apasă!
@@ -253,7 +253,7 @@ Careful, it takes a breath…	Atenție, ia aer în piept…
 It pulls! Do not tap, hold still!	Trage! Nu apăsa, ține-te bine!
 HOLD!	ȚINE!
 {0} lets go of the rope.	{0} a dat drumul frânghiei.
-{0} was stronger. Tap only while the button is green.	{0} a fost mai puternic. Apasă doar cât butonul e verde.
+{0} was stronger. Tap only while the button is green.	{0} a tras mai tare. Apasă doar cât butonul e verde.
 Strength is now {0}	Forța e acum {0}
 +{0} points	+{0} puncte
 {0} points	{0} puncte
@@ -437,7 +437,7 @@ Block	Blochează
 Unblock	Deblochează
 Blocked	Blocați
 Block {0}?	Blochezi pe {0}?
-{0} is blocked	{0} e blocat
+{0} is blocked	Ai blocat jucătorul {0}
 block	blochează
 Block and report to the club	Blochează și raportează la club
 You will not see messages, photos, paws or invitations from this player any more. They are not told about it. You can unblock them in Barkline, under Private.	Nu vei mai vedea mesaje, poze, lăbuțe sau invitații de la acest jucător. El nu află. Îl poți debloca în Barkline, la Private.
@@ -463,7 +463,7 @@ at the Beach	pe plajă
 at the Agility Yard	la terenul de agility
 at the Farm	la fermă
 on the Mountain	pe munte
-Champion age	Vârsta de campion
+Champion age	Câine matur
 Daily missions	Misiuni zilnice
 The Lake is open (learn Swim in the Map)	Lacul e deschis (învață Înotul din Hartă)
 3 daily missions in every place	3 misiuni zilnice în fiecare loc
@@ -515,7 +515,7 @@ Find your 3 hidden toys	Găsește-ți cele 3 jucării ascunse
 Swim to the island and bring the stick back	Înoată până la insulă și adu bățul înapoi
 Take the newspaper to the green door, 3 times	Du ziarul la ușa verde, de 3 ori
 Find Bella's lost ball and bring it back	Găsește mingea pierdută a Bellei și adu-o înapoi
-Beach bus	Autobuz de plajă
+Beach bus	Autobuz plajă
 Shells, waves and buried treasure	Scoici, valuri și comori îngropate
 Agility Yard	Teren de agility
 Gates, bars, tunnels	Porți, bare, tuneluri
@@ -537,7 +537,7 @@ Take your dog outside to a tree	Scoate câinele afară, la un copac
 Go to the blue water bowl in the kitchen	Mergi la bolul albastru cu apă din bucătărie
 {0} is hungry	Lui {0} îi e foame
 Go to the red food bowl in the kitchen	Mergi la bolul roșu cu mâncare din bucătărie
-{0} is tired	{0} e obosit
+{0} is tired	{0} vrea să doarmă
 Go to the bed in your house	Mergi la patul din casa ta
 New place: the {0}!	Loc nou: {0}!
 Learn {0}: it opens the {1}	Învață {0}: deschide {1}
@@ -592,7 +592,7 @@ Woof!	Ham!
 WOOF!	HAM!
 Welcome to the park! :happy:	Bun venit în parc! :happy:
 Lure race anyone?	Cursă după momeală, cineva?
-Max is ready :grr:	Max e gata :grr:
+Max is ready :grr:	Max vă așteaptă :grr:
 No messages yet. Say woof!	Niciun mesaj încă. Zi ham!
 Park (everyone)	Parc (toți)
 ← All chats	Toate chaturile
@@ -687,9 +687,9 @@ Sent…	Trimis…
 {0} accepted!	{0} a acceptat!
 City Circuit	Circuitul orașelor
 City Winner	Câștigător de oraș
-Riverside City Show	Expoziția „Malul râului”
-Old Town City Show	Expoziția „Orașul vechi”
-Seaside City Show	Expoziția „La mare”
+Riverside City Show	Expoziția «Malul râului»
+Old Town City Show	Expoziția «Orașul vechi»
+Seaside City Show	Expoziția «La mare»
 National Circuit	Circuitul național
 National Champion	Campion național
 Spring National	Naționala de primăvară
@@ -764,7 +764,7 @@ Next round: {0}	Runda următoare: {0}
 Try again	Încearcă din nou
 Back to the park	Înapoi în parc
 {0} · result	{0} · rezultat
-{1} points to <b>{2}</b>.	{1} puncte până la <b>{2}</b>.
+{1} points to <b>{2}</b>.	{1} arată spre <b>{2}</b>.
 Stages: {8} · your dog's stats count 40%	Etape: {8} · statisticile câinelui contează 40%
 <b>+{10} points · +{11} 🦴</b>	<b>+{10} puncte · +{11} 🦴</b>
 shown in lovely condition	prezentat în formă minunată
@@ -827,7 +827,7 @@ after the yellow dot along the line	după punctul galben, pe linie
 Start at S	Pornește de la S
 Bait 🍖	Recompensă
 <b>alert</b>	<b>atent</b>
-Too much bait: your dog jumps!	Prea multe recompense: câinele sare!
+Too much bait: your dog jumps!	Prea multe: sare!
 Good dog	Bravo, cățel
 Easy now!	Ușurel!
 BEEP!	BIIP!
@@ -973,7 +973,7 @@ Friends {14}	Prieteni {14}
 Invite friends	Invită prieteni
 Log out	Deconectare
 Log out?	Te deconectezi?
-{0} is saved online. Log in again with your email and password, on this phone or another one.	{0} e salvat online. Conectează-te din nou cu emailul și parola, pe acest telefon sau pe altul.
+{0} is saved online. Log in again with your email and password, on this phone or another one.	Datele lui {0} sunt salvate online. Conectează-te din nou cu emailul și parola, pe acest telefon sau pe altul.
 Not saved online yet, so you stay logged in.	Încă nu e salvat online, așa că rămâi conectat.
 Link copied: send it to your friends	Link copiat: trimite-l prietenilor
 The link of the game	Linkul jocului
@@ -1115,7 +1115,7 @@ Snowballs! Cross {0} lanes	Bulgări de zăpadă! Traversează {0} benzi
 Cross the street: {0} lanes	Traversează strada: {0} benzi
 Dig {0} holes without the owner seeing you	Sapă {0} gropi fără să te vadă stăpânul
 Bring the slipper to your dog house without being seen	Du papucul în cușca ta fără să fii văzut
-The dog catcher is after you with his net! Pick up the 4 bus tickets and keep running. If he catches you, you go back to the start.	Hingherul te urmărește cu plasa! Ia cele 4 bilete de autobuz și nu te opri. Dacă te prinde, te întorci la start.
+The dog catcher is after you with his net! Pick up everything and keep running. If he catches you, you go back to the start.	Hingherul te urmărește cu plasa! Adună totul și nu te opri. Dacă te prinde, te întorci la start.
 Walk over them to pick them up. Stay out of the yellow views.	Treci peste ele ca să le iei. Ferește-te de privirile galbene.
 Walk over them to pick them up. The current pushes you while you swim.	Treci peste ele ca să le iei. Curentul te împinge când înoți.
 They float in the water: swim to them.	Plutesc pe apă: înoată la ele.
@@ -1150,7 +1150,7 @@ There is thick fog: you only see what is near.	E ceață deasă: vezi doar ce e 
 It rains: the ground is slippery, turn early.	Plouă: pământul alunecă, virează din timp.
 It snows: everybody runs slower.	Ninge: toți aleargă mai încet.
 One run, 4 scenes. The clock keeps going: 3 stars under <b>{0} s</b> in total.	O singură cursă, 4 scene. Ceasul merge mereu: 3 stele sub <b>{0} s</b> în total.
-Win by 2 seconds or more for 3 stars.	Câștigă la 2 secunde sau mai mult pentru 3 stele.
+Win clearly, by half a second or more, for 3 stars.	Câștigă la cel puțin jumătate de secundă pentru 3 stele.
 ⭐⭐⭐ if you lose no hen, ⭐⭐ if you lose one.	dacă nu pierzi nicio găină, ⭐⭐ dacă pierzi una.
 Time limit: <b>{0} s</b>.	Limită de timp: <b>{0} s</b>.
 ⭐⭐⭐ under <b>{0} s</b>, ⭐⭐ under <b>{1} s</b>.{2}	sub <b>{0} s</b>, ⭐⭐ sub <b>{1} s</b>.{2}
@@ -1177,8 +1177,8 @@ Combo {0}	Serie {0}
 Miss! Wait for the circle	Ratat! Așteaptă cercul
 Lick! {0}/{1}	A lins! {0}/{1}
 Waaah! The kid saw you: 2 licks less	Uaaa! Copilul te-a văzut: 2 lingeri mai puțin
-Delivered to No. {0}! {1}/{2}	Livrat la No. {0}! {1}/{2}
-Wrong door! This is No. {0}	Ușă greșită! Aici e No. {0}
+Delivered to No. {0}! {1}/{2}	Livrat la nr. {0}! {1}/{2}
+Wrong door! This is No. {0}	Ușă greșită! Aici e nr. {0}
 ✉️ Letter for No. {0}	Scrisoare pentru No. {0}
 ✉️ Letter for No. ??	Scrisoare pentru No. ??
 🔥 HOT!	FIERBINTE!
@@ -1238,7 +1238,7 @@ Follow the sign: Cold → Warm → HOT · safe {0}/{1}. Sniff shows the way	Urme
 Follow the sign: Cold → Warm → HOT → DIG · dug {0}/{1}. Sniff shows the way	Urmează semnul: Rece → Cald → FIERBINTE → SAPĂ · dezgropate {0}/{1}. Adulmecă arată drumul
 Stay in the green circle, dodge the sausages · {0}/{1} s	Stai în cercul verde, ferește-te de cârnați · {0}/{1} s
 Follow close behind the kid and lick · {0}/{1}	Mergi aproape în spatele copilului și linge · {0}/{1}
-Letter for No. {0}. Read the signs at the fences	Scrisoare pentru No. {0}. Citește semnele de pe garduri
+Letter for No. {0}. Read the signs at the fences	Scrisoare pentru nr. {0}. Citește semnele de pe garduri
 Which door was it? Sniff = look again (+3 s)	Care ușă era? Adulmecă = vezi din nou (+3 s)
 Follow the sign: Cold → Warm → HOT · found {0}/{1}. Sniff shows the way	Urmează semnul: Rece → Cald → FIERBINTE · găsit {0}/{1}. Adulmecă arată drumul
 1. Get muddy: stand in the brown puddle · {0}%	1. Murdărește-te: stai în balta maro · {0}%
@@ -1253,7 +1253,7 @@ Catch the bus! It leaves in {0} s	Prinde autobuzul! Pleacă în {0} s
 Get to the green side without being hit. Wait for a gap!	Ajungi în partea verde fără să fii lovit. Așteaptă un loc liber!
 The fence: this is the edge of the place	Gardul: aici se termină locul
 A log! Tap Jump to jump over it	Un buștean! Apasă Sari ca să treci peste el
-{0} was faster.	{0} a fost mai rapid.
+{0} was faster.	{0} te-a întrecut.
 The fox took all the hens.	Vulpea a luat toate găinile.
 Time is up.	Timpul a expirat.
 Not this time	Nu de data asta
@@ -1473,7 +1473,7 @@ alert	atent
 Down and back	Dus și întors
 free place	loc liber
 a game	un joc
-the puppy	puiul
+the puppy	cățelușul
 Go on	Continuă
 {0} joined	{0} a intrat
 Show Ring in 5 min, join me!	Ring în 5 minute, veniți cu mine!
@@ -1488,7 +1488,7 @@ What a smile!	Ce zâmbet!
 Wow!	Uau!
 Blocked and reported. Thank you!	Blocat și raportat. Mulțumim!
 Blocked, but the report was not sent.	Blocat, dar raportul nu s-a trimis.
-{0}'s handler	Conducătorul lui {0}
+{0}'s handler	Stăpânul lui {0}
 Getting the park ready… {0}%	Pregătim parcul… {0}%
 2D game	Joc 2D
 {0} points to {1}.	{0} arată spre {1}.
@@ -1507,4 +1507,153 @@ Strong head, steady on the table, correct bite, but {0}.	Cap puternic, liniștit
 {0} came to the park	{0} a venit în parc
 {0} invites you to {1}	{0} te invită la {1}
 Hello park, who wants to play?	Salut, parcule, cine vrea să se joace?
+Your email	Emailul tău
+You log in once on this phone. If it asks to save the password, say yes: next time you log in with your face or finger.	Pe acest telefon intri o singură dată. Dacă te întreabă dacă să salveze parola, spune da: data viitoare intri cu fața sau cu degetul.
+Accept	Accept
+Decline	Refuz
+Go now	Mergi acum
+Invite again	Invită din nou
+Accepted ✓ You go there right after this game.	Acceptat ✓ Mergi acolo imediat după acest joc.
+Accepted ✓ This game is over, you can go.	Acceptat ✓ Acest joc s-a terminat, poți merge.
+You are playing with people now. If you accept, you go there after this game.	Acum joci cu alți oameni. Dacă accepți, mergi acolo după acest joc.
+If you accept, the game you are in now stops.	Dacă accepți, jocul în care ești acum se oprește.
+Your dog is not ready for this show yet.	Câinele tău nu este încă pregătit pentru această expoziție.
+Waiting for an answer to your invitation…	Așteptăm răspunsul la invitația ta…
+Tap Start if you do not want to wait.	Apasă Începe acum dacă nu vrei să aștepți.
+Waiting for the others…	Îi așteptăm pe ceilalți…
+does not want to play now	nu vrea să joace acum
+comes after the other game	vine după celălalt joc
+invited, waiting for an answer…	invitat, așteptăm răspunsul…
+{0} does not want to play now	{0} nu vrea să joace acum
+{0} comes after the other game	{0} vine după celălalt joc
+All places in this game are taken	Toate locurile din acest joc sunt ocupate
+{0} is not in the game any more	{0} nu mai este în joc
+That game has already started. Here is a new one, we are calling {0}	Jocul acela a început deja. Iată unul nou, îl chemăm pe {0}
+Notifications	Notificări
+When there are people in the park	Când sunt oameni în parc
+We will call you when there are people in the park	Te chemăm când sunt oameni în parc
+Notifications are off	Notificările sunt oprite
+First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Mai întâi adaugă jocul pe ecranul principal (Partajează → Adaugă pe ecranul principal) și deschide-l de acolo
+Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Telefonul tău nu permite notificări pentru acest joc. Activează-le din setările telefonului
+Shall we call you?	Să te chemăm?
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Când sunt oameni în parc, telefonul te poate anunța, ca să vii și să vă jucați împreună. Cel mult o dată la 4 ore, niciodată noaptea. Poți opri oricând: Meniu → Mai mult → Notificări.
+Yes, call me	Da, chemați-mă
+No, thank you	Nu, mulțumesc
+Judge: Mr. Ivanov	Arbitru: Dl Ivanov
+Judge: Mrs. Hall	Arbitru: Dna Hall
+Judge: Ms. Rossi	Arbitru: Dna Rossi
+Judge: Mr. Ivanov. {0} counts double.	Arbitru: Dl Ivanov. {0} contează dublu.
+Mr. Ivanov: “Strong head, {0}, but {1}.”	Dl Ivanov: „Cap puternic, {0}, dar {1}.
+Dog's name	Numele câinelui
+Invite code, e.g. STF-AB12	Cod de invitație, ex. STF-AB12
+Demo: any code works.	Demo: merge orice cod.
+front (near)	din față (aproape)
+back (near)	din spate (aproape)
+front (far)	din față (departe)
+back (far)	din spate (departe)
+Legs set: ✓ {0} · {1} · {2} · {3}	Picioare așezate: ✓ {0} · {1} · {2} · {3}
+Legs set: {0}	Picioare așezate: {0}
+The judge checks: {0}	Arbitrul verifică: {0}
+Triangle	Triunghi
+L-pattern	Figura în L
+So you made it to the nationals. {0} doesn't lose twice.	Deci ai ajuns la naționale. {0} nu pierde de două ori.
+New place: the Home & Yard!	Loc nou: Casă și curte!
+New place: the Lake!	Loc nou: Lacul!
+New place: the City!	Loc nou: Orașul!
+New place: the Forest!	Loc nou: Pădurea!
+New place: the Beach!	Loc nou: Plaja!
+New place: the Agility Yard!	Loc nou: Terenul de agility!
+New place: the Farm!	Loc nou: Ferma!
+New place: the Mountain!	Loc nou: Muntele!
+{0} mission	{0}, misiune
+The National Circuit opens at level {0}.	Circuitul național se deschide la nivelul {0}.
+The World Show opens at level {0}.	Expoziția mondială se deschide la nivelul {0}.
+combo ×{0}	serie ×{0}
+Red brindle	Tigrat roșu
+Fawn brindle	Tigrat nisipiu
+Black brindle	Tigrat negru
+Blue brindle	Tigrat albastru
+White brindle	Tigrat alb
+Liver brindle	Tigrat maro
+finished	a terminat
+<b>{0} online</b>: you, {1}. Everyone in the game can read this.	<b>{0} online</b>: tu, {1}. Toți cei din joc pot citi asta.
+Bought: {0}	Cumpărat: {0}
+Invite link copied: {0}	Link de invitație copiat: {0}
+{0} invites you to the Show Ring, but your dog is not ready for this show yet	{0} te invită în ring, dar câinele tău nu e încă pregătit pentru această expoziție
+A crab! You dropped it. Go back for a new one	O, nu, un crab! Ai scăpat-o. Întoarce-te după alta
+A goat! You dropped it. Go back for a new one	O, nu, o capră! Ai vărsat-o. Întoarce-te după alta
+A cat! You dropped it. Go back for a new one	O, nu, o pisică! L-ai scăpat. Întoarce-te după altul
+Learned: {0} level {1}!	Învățat: {0}, nivelul {1}!
+Or look for the others first	Sau caută-i întâi pe ceilalți
+{0}/{1} CACs → {2}	{0}/{1} CAC → {2}
+No. {0}	nr. {0}
+Letter for No. {0}	Scrisoare pentru nr. {0}
+Letter for No. ??	Scrisoare pentru nr. ??
+{0} s / {1}	{0} s / {1}
+Mr. Ivanov: “{0}”	Dl Ivanov: „{0}
+Needs: {0}	Îți trebuie: {0}
+invited	invitație trimisă
+{0} is your friend now	Tu și {0} sunteți acum prieteni
+1 points	1 punct
++1 points	+1 punct
+<b>+1 points</b>	<b>+1 punct</b>
+1 bones	1 os
++1 bones	+1 os
+<b>+1 bones</b>	<b>+1 os</b>
+You have 1 bones.	Ai 1 os.
+1 paws	1 lăbuță
+1 new	1 nou
+Collect {0} potatoes in {1} seconds	Strânge {0} cartofi în {1} secunde
+Who plays Agility with me?	Cine joacă agility cu mine?
+Legs set: ✓ {0} ✓ {1} · {2} · {3}	Picioare așezate: ✓ {0} ✓ {1} · {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} · {3}	Picioare așezate: ✓ {0} ✓ {1} ✓ {2} · {3}
+Legs set: ✓ {0} ✓ {1} ✓ {2} ✓ {3}	Picioare așezate: ✓ {0} ✓ {1} ✓ {2} ✓ {3}
+New place: the Home & Yard!: {0}	Loc nou: Casă și curte!: {0}
+New place: the Lake!: {0}	Loc nou: Lacul!: {0}
+New place: the City!: {0}	Loc nou: Orașul!: {0}
+New place: the Forest!: {0}	Loc nou: Pădurea!: {0}
+New place: the Beach!: {0}	Loc nou: Plaja!: {0}
+New place: the Agility Yard!: {0}	Loc nou: Terenul de agility!: {0}
+New place: the Farm!: {0}	Loc nou: Ferma!: {0}
+New place: the Mountain!: {0}	Loc nou: Muntele!: {0}
+New: the Show Ring is open!: {0}	Nou: ringul e deschis!: {0}
+Mr. Ivanov points to <b>{0}</b>.	Dl Ivanov arată spre <b>{0}</b>.
+Mr. Ivanov points to {0}.	Dl Ivanov arată spre {0}.
+New place: the Home & Yard!: {0}. Follow the golden trail!	Loc nou: Casă și curte!: {0}. Urmează dâra de aur!
+New place: the Lake!: {0}. Follow the golden trail!	Loc nou: Lacul!: {0}. Urmează dâra de aur!
+New place: the City!: {0}. Follow the golden trail!	Loc nou: Orașul!: {0}. Urmează dâra de aur!
+New place: the Forest!: {0}. Follow the golden trail!	Loc nou: Pădurea!: {0}. Urmează dâra de aur!
+New place: the Beach!: {0}. Follow the golden trail!	Loc nou: Plaja!: {0}. Urmează dâra de aur!
+New place: the Agility Yard!: {0}. Follow the golden trail!	Loc nou: Terenul de agility!: {0}. Urmează dâra de aur!
+New place: the Farm!: {0}. Follow the golden trail!	Loc nou: Ferma!: {0}. Urmează dâra de aur!
+New place: the Mountain!: {0}. Follow the golden trail!	Loc nou: Muntele!: {0}. Urmează dâra de aur!
+New: the Show Ring is open!: {0}. Follow the golden trail!	Nou: ringul e deschis!: {0}. Urmează dâra de aur!
+Go to the YARD · TOYS sign and tap {0}	Mergi la semnul CURTE · JUCĂRII și apasă {0}
+Follow the trail to the YARD · TOYS sign and tap {0}	Urmează dâra până la semnul CURTE · JUCĂRII și apasă {0}
+Go to the dock and tap {0}	Mergi la ponton și apasă {0}
+Follow the trail to the dock and tap {0}	Urmează dâra până la ponton și apasă {0}
+Go to the CITY BUS stop and tap {0}	Mergi la stația AUTOBUZ ORAȘ și apasă {0}
+Follow the trail to the CITY BUS stop and tap {0}	Urmează dâra până la stația AUTOBUZ ORAȘ și apasă {0}
+Go to the FOREST TRAIL sign and tap {0}	Mergi la semnul POTECA PĂDURII și apasă {0}
+Follow the trail to the FOREST TRAIL sign and tap {0}	Urmează dâra până la semnul POTECA PĂDURII și apasă {0}
+Go to the BEACH BUS stop and tap {0}	Mergi la stația AUTOBUZ PLAJĂ și apasă {0}
+Follow the trail to the BEACH BUS stop and tap {0}	Urmează dâra până la stația AUTOBUZ PLAJĂ și apasă {0}
+Go to the BEACH & MORE BUS stop and tap {0}	Mergi la stația AUTOBUZ PLAJĂ ȘI ALTELE și apasă {0}
+Follow the trail to the BEACH & MORE BUS stop and tap {0}	Urmează dâra până la stația AUTOBUZ PLAJĂ ȘI ALTELE și apasă {0}
+Chase the cat {0} times	Fugărește pisica de {0} ori
+Catch the cat · {0}/{1}	Prinde pisica · {0}/{1}
+Chase the duck {0} times	Fugărește rața de {0} ori
+Catch the duck · {0}/{1}	Prinde rața · {0}/{1}
+Chase the squirrel {0} times	Fugărește veverița de {0} ori
+Catch the squirrel · {0}/{1}	Prinde veverița · {0}/{1}
+Chase the gull {0} times	Fugărește pescărușul de {0} ori
+Catch the gull · {0}/{1}	Prinde pescărușul · {0}/{1}
+Chase the chicken {0} times	Fugărește găina de {0} ori
+Catch the chicken · {0}/{1}	Prinde găina · {0}/{1}
+Chase the hare {0} times	Fugărește iepurele de {0} ori
+Catch the hare · {0}/{1}	Prinde iepurele · {0}/{1}
+Chase the fox {0} times	Fugărește vulpea de {0} ori
+Catch the fox · {0}/{1}	Prinde vulpea · {0}/{1}
+Hi!	Salut!
+The fisherman saw you! Back to the start	Pescarul te-a văzut! Înapoi la start
 `;
