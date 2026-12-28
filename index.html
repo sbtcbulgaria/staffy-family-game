@@ -129,7 +129,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='28.12-5',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='28.12-6',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
