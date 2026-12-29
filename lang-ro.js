@@ -1536,7 +1536,7 @@ Notifications are off	Notificările sunt oprite
 First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Mai întâi adaugă jocul pe ecranul principal (Partajează → Adaugă pe ecranul principal) și deschide-l de acolo
 Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Telefonul tău nu permite notificări pentru acest joc. Activează-le din setările telefonului
 Shall we call you?	Să te chemăm?
-When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Când sunt oameni în parc, telefonul te poate anunța, ca să vii și să vă jucați împreună. Cel mult o dată la 4 ore, niciodată noaptea. Poți opri oricând: Meniu → Mai mult → Notificări.
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 2 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Când sunt oameni în parc, telefonul te poate anunța, ca să vii și să vă jucați împreună. Cel mult o dată la 2 ore, niciodată noaptea. Poți opri oricând: Meniu → Mai mult → Notificări.
 Flying Island	Insula zburătoare
 Lost Temple	Templul pierdut
 Fly through the golden rings, faster and faster	Zbori prin inelele de aur, tot mai repede
@@ -1546,6 +1546,83 @@ Fly up	Zboară
 Only for Champions	Doar pentru campioni
 Only for Champions. Win Best in Show at the World Show, and it opens for you.	Doar pentru campioni. Câștigă Best in Show la World Show și se va deschide pentru tine.
 Loading…	Se încarcă…
+The Rooftops	Acoperișurile
+Run and jump over the roofs of the town at sunset	Alergi și sari pe acoperișurile orașului la apus
+The Crazy Bus	Autobuzul nebun
+You drive the bus: pick up the dogs, jump off the ramps	Tu conduci autobuzul: iei câinii și sari de pe rampe
+🌆 In the town	🌆 În oraș
+🗺️ Places	🗺️ Locuri
+City games	Jocuri în oraș
+Rooftops, skateboard, metro, detective, escape	Acoperișuri, skateboard, metrou, detectiv, evadare
+Bus games	Jocuri cu autobuzul
+Crazy bus, no brakes, flying bus, ghost line	Autobuz nebun, fără frâne, autobuz zburător, linia fantomă
+Skateboard	Skateboard
+The Metro	Metroul
+Night Detective	Detectivul de noapte
+The Rapids	Repezișurile
+Water Ski	Schi nautic
+Secret of the Lake	Secretul lacului
+King of the Waves	Regele valurilor
+The Sunken Ship	Corabia scufundată
+Dolphin Friend	Prietenul delfin
+⭐⭐⭐ with all 3 hearts	⭐⭐⭐ cu toate cele 3 inimi
+All Weather	Pe orice vreme
+The slalom in the rain at night	Slalomul noaptea în ploaie
+The last course: tables in the snow at night	Ultimul traseu: mese în zăpadă noaptea
+This game is coming very soon ✨	Jocul acesta vine foarte curând ✨
+The Tiny Dog	Câinele minuscul
+Night Burglars	Hoții din noapte
+Balloon Flight	Zbor cu baloane
+Firefly Night	Noaptea licuricilor
+The Treetops	Vârfurile copacilor
+The Spirit Stag	Cerbul fermecat
+Crazy Tractor	Tractorul nebun
+The Corn Maze	Labirintul de porumb
+Tornado!	Tornadă!
+Sunset Sled	Sania la apus
+The Eagle's Nest	Cuibul vulturului
+The Ice Cave	Peștera de gheață
+Snow, sleds and ice	Zăpadă, sănii și gheață
+🚉 The Station	🚉 Gara
+The Station	Gara
+Where do we go?	Unde mergem?
+The Night Train waits at the Station	Trenul de noapte așteaptă la gară
+New trips with the Night Train	Călătorii noi cu trenul de noapte
+The Flying Island opens at level 30	Insula Zburătoare se deschide la nivelul 30
+The Flying Island opens at level 30. The bosses hold the three golden keys.	Insula Zburătoare se deschide la nivelul 30. Șefii păzesc cele trei chei de aur.
+Night Train	Trenul de noapte
+🚂 Night Train	🚂 Trenul de noapte
+Wagon roofs, avalanche, circus and the moon	Acoperișurile vagoanelor, avalanșă, circ și luna
+🔑 The three bosses	🔑 Cei trei șefi
+The Iron Catcher	Hingherul de fier
+The Kraken	Krakenul
+The Stone Giant	Uriașul de piatră
+A giant machine hunts you through the night city	O mașină uriașă te urmărește prin orașul noaptea
+A ship in the storm, eight arms and one glowing eye	O corabie în furtună, opt brațe și un ochi care strălucește
+Climb the mountain that walks	Urcă pe muntele care merge
+A golden key!	O cheie de aur!
+Bone Drop: who catches more bones	Bone Drop: cine prinde mai multe oase
+The skateboard race	Cursa cu skateboardul
+The race through the rainbow rings	Cursa prin inelele curcubeu
+One more level to the Flying Island	Încă un nivel până la Insula Zburătoare
+The Flying Island, the golden collar and the Hall of Fame	Insula Zburătoare, zgarda de aur și Sala Faimei
+Boss: The Iron Catcher	Șef: Hingherul de fier
+Boss: The Kraken	Șef: Krakenul
+Mountain chapter 2 and the boss: The Stone Giant	Munte capitolul 2 și șeful: Uriașul de piatră
+Pirates of the Lake	Pirații lacului
+The Lake Monster	Monstrul lacului
+Poo	Caca
+Clean up	Curăță
+Good dog! Now clean it up with a bag	Bravo! Acum curăță cu o pungă
+All clean! You are a good owner. +3 bones	E curat! Ești un stăpân bun. +3 oase
+Clean up after your dog	Curăță după câinele tău
+Black Gate	Poarta Neagră
+Shadows, eyes in the dark, stolen voices and the beast with three heads	Umbre, ochi în întuneric, voci furate și fiara cu trei capete
+Focus +{0}	Concentrare +{0}
+🚌 The {0}! Golden bones are hidden here too. The green button takes you back.	🚌 {0}! Și aici sunt oase de aur ascunse. Butonul verde te duce înapoi.
+The Airport	Aeroportul
+Fly a plane, run on the wings, save the bags, dive from the sky	Pilotează un avion, aleargă pe aripi, salvează valizele, sari din cer
+The Airport opens. Legend chapters with gold stars in every place	Aeroportul se deschide. Capitole legendare cu stele de aur în fiecare loc
 Yes, call me	Da, chemați-mă
 No, thank you	Nu, mulțumesc
 Judge: Mr. Ivanov	Arbitru: Dl Ivanov
@@ -1703,8 +1780,8 @@ The crowd is loud. Some things make your dog happy, others upset it.	Publicul e 
 Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.	Apasă doar ce supără câinele: 🐈 🎈 📢. Nu atinge 👏 ❤️ 📷.
 Tap only what upsets your dog	Apasă doar ce supără câinele
 Ring book	Cartea ringului
-Ring book · {0} of 54 ★	Cartea ringului · {0} din 54 ★
-Stars: <b>{0} of 54</b>. Every new star gives 3 bones. Other shows have other games.	Stele: <b>{0} din 54</b>. Fiecare stea nouă dă 3 oase. Alte expoziții au alte jocuri.
+Ring book · {0} of 66 ★	Cartea ringului · {0} din 66 ★
+Stars: <b>{0} of 66</b>. Every new star gives 3 bones. Other shows have other games.	Stele: <b>{0} din 66</b>. Fiecare stea nouă dă 3 oase. Alte expoziții au alte jocuri.
 not played yet	încă nejucat
 best result: {0}	cel mai bun rezultat: {0}
 Back to the shows	Înapoi la expoziții
@@ -1764,4 +1841,84 @@ The judge is not here: let go	Arbitrul nu e aici: dă drumul
 Rest until the judge comes	Odihnește-te până vine arbitrul
 That was a friend!	Acela era un prieten!
 Topline	Spate
+START	START
+FINISH	SOSIRE
+The levels open with the title Champion	Nivelurile se deschid cu titlul de Campion
+Only for Champions: the levels open with the title Champion	Doar pentru campioni: nivelurile se deschid cu titlul de Campion
+STATION	GARA
+Station	Gara
+The Flying Island	Insula zburătoare
+The Flying Island opens at level 30	Insula zburătoare se deschide la nivelul 30
+Foam and Shine	Spumă și strălucire
+Bath time under the spotlights! Foam, warm water, one great shake, and the coat shines like a mirror.	Baie sub reflectoare! Spumă, apă caldă, o scuturare zdravănă și blana strălucește ca o oglindă.
+Rub your dog until it is full of foam. Rinse the foam away. Then swipe left and right: shake!	Freacă-ți câinele până e plin de spumă. Clătește spuma. Apoi glisează stânga-dreapta: scutură!
+The Golden Statue	Statuia de aur
+Your dog stands on the golden stand. Wind, birds and cameras try to move it. The longer it stands still, the more golden it gets.	Câinele tău stă pe podiumul de aur. Vântul, păsările și blițurile încearcă să-l miște. Cu cât stă mai mult nemișcat, cu atât devine mai auriu.
+Hold the left or the right side to keep the marker in the green. Tap a bird to send it away.	Ține apăsată partea stângă sau dreaptă ca semnul să rămână în verde. Atinge pasărea ca să plece.
+Heart of a Champion	Inimă de campion
+The hall is quiet and you can hear the heart of your dog. Stroke it in time with the heart and it gets calm while the judge examines it.	E liniște și se aude inima câinelui tău. Mângâie-l în ritmul inimii și se liniștește cât îl examinează arbitrul.
+Tap Stroke on every heartbeat: when the peak reaches the golden line.	Apasă Mângâie la fiecare bătaie: când vârful ajunge la linia aurie.
+The Ring of Lights	Ringul luminilor
+The lights go out. Only your dog can light the gates round the ring.	Luminile se sting. Doar câinele tău poate aprinde porțile din jurul ringului.
+Tap at the moment your dog runs through the bright gate.	Apasă în clipa în care câinele trece prin poarta luminoasă.
+The Trail of Light	Dâra de lumină
+Your dog leaves a golden trail. Draw the figure for the judge and the whole ring lights up.	Câinele tău lasă o dâră aurie. Desenează figura pentru arbitru și tot ringul se luminează.
+Put your finger on the ring at S and lead your dog along the figure.	Pune degetul pe ring la S și condu câinele de-a lungul figurii.
+Star of the Show	Vedeta expoziției
+The photographer needs one picture for the cover. Your dog looks everywhere, and only for a moment right at you.	Fotograful vrea o poză pentru copertă. Câinele se uită peste tot și doar o clipă drept la tine.
+Tap Photo when the frame turns gold. Do not trust the silver frame.	Apasă Poză când rama devine aurie. Nu te încrede în rama argintie.
+1 of 3 · Rub: foam everywhere!	1 din 3 · Freacă: spumă peste tot!
+2 of 3 · Rinse the foam away	2 din 3 · Clătește spuma
+3 of 3 · Swipe left and right: shake!	3 din 3 · Glisează stânga-dreapta: scutură!
+Foam party!	Petrecere cu spumă!
+What a shine!	Ce strălucire!
+Fly away!	Zboară!
+A bird! Tap it	O pasăre! Atinge-o
+Wind! Hold against it	Vânt! Ține contra lui
+Like a statue…	Ca o statuie…
+Back to the green	Înapoi în verde
+Hold the left or the right side	Ține partea stângă sau dreaptă
+Stroke 🤲	Mângâie 🤲
+Almost	Aproape
+Not in time	Nu în ritm
+Listen to the heart…	Ascultă inima…
+Calm as a champion	Calm ca un campion
+Getting calmer	Se liniștește
+Nervous	Agitat
+Calm as a champion · {0} s	Calm ca un campion · {0} s
+Getting calmer · {0} s	Se liniștește · {0} s
+Nervous · {0} s	Agitat · {0} s
+Light it! ✨	Aprinde! ✨
+Too early	Prea devreme
+Missed	Ratat
+The whole ring shines!	Tot ringul strălucește!
+Tap when your dog is in the bright gate	Apasă când câinele e în poarta luminoasă
+Lights in a row: {0}	Lumini la rând: {0}
+Wait for the bright gate…	Așteaptă poarta luminoasă…
+Gates {0} of {1}	Porți {0} din {1}
+Score {0}	Scor {0}
+Heart	Inimă
+Star	Stea
+Crown	Coroană
+Butterfly	Fluture
+Beautiful!	Minunat!
+Time is up	Timpul a expirat
+Start at S and follow the arrow	Începe de la S și urmează săgeata
+Figure {0} of {1} · {2}%	Figura {0} din {1} · {2}%
+Photo! 📷	Poză! 📷
+What a photo!	Ce poză!
+Looking away!	Se uită în altă parte!
+The judge and the photographer come to you	Arbitrul și fotograful vin la tine
+NOW!	ACUM!
+Wait for the golden frame…	Așteaptă rama aurie…
+Photo {0} of {1}	Poza {0} din {1}
+Blue lights by the river	Lumini albastre lângă râu
+Lanterns of the old town	Felinarele orașului vechi
+Sea of light	Mare de lumină
+Blossom night	Noaptea florilor
+Golden summer evening	Seară aurie de vară
+Falling leaves	Frunze în cădere
+Snow and ice	Zăpadă și gheață
+The world under one roof	Lumea într-un singur loc
+Every evening has other games. Tonight's mix is new.	În fiecare seară sunt alte jocuri. Programul de azi este nou.
 `;

@@ -1,8 +1,8 @@
 // Network first, so every new deploy shows at once; the saved copy is used offline or on a very slow network.
-const CACHE='staffy-v22',FONTS=['fonts.googleapis.com','fonts.gstatic.com'];
+const CACHE='staffy-v23',FONTS=['fonts.googleapis.com','fonts.gstatic.com'];
 const HOME=new URL('./',location.href).pathname;  // the game may live in a subfolder
 // the pictures of the far places (real/*.webp that are not in this list) are kept after the first visit
-const FILES=['./','./online.js','./firebase.js','./models.js','./people.js','./world.bin','./meshopt_decoder.js','./sound.js','./sounds.m4a','./lang.js','./lang-bg.js','./lang-it.js','./lang-ro.js','./lang-es.js','./three.module.min.js','./real.js','./real/grass.webp','./real/grass_n.webp','./real/path.webp','./real/path_n.webp','./real/dirt.webp','./real/bark.webp','./real/bark_n.webp','./real/wood.webp','./real/roof.webp','./real/rock.webp','./real/leaf.webp','./real/leaf_a.webp','./real/sky_m.webp','./real/env.webp','./2d/index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/head.webp','./icons/head-blink.webp'];
+const FILES=['./','./online.js','./firebase.js','./models.js','./people.js','./world.bin','./meshopt_decoder.js','./sound.js','./sounds.m4a','./lang.js','./lang-bg.js','./lang-it.js','./lang-ro.js','./lang-es.js','./three.module.min.js','./real.js','./magic.js','./arena.js','./home.js','./scenery.js','./real/grass.webp','./real/grass_n.webp','./real/path.webp','./real/path_n.webp','./real/dirt.webp','./real/bark.webp','./real/bark_n.webp','./real/wood.webp','./real/roof.webp','./real/rock.webp','./real/leaf.webp','./real/leaf_a.webp','./real/sky_m.webp','./real/env.webp','./2d/index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/head.webp','./icons/head-blink.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('staffy-')&&n!=CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

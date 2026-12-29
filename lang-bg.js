@@ -1561,7 +1561,7 @@ Notifications are off	Известията са спрени
 First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Първо добави играта на началния екран (Сподели → Към начален екран) и я отвори оттам
 Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Телефонът ти не позволява известия за тази игра. Включи ги от настройките на телефона
 Shall we call you?	Да те викаме ли?
-When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Когато в парка има хора, телефонът може да ти казва, за да дойдеш и да играете заедно. Най-много веднъж на 4 часа и никога нощем. Можеш да го спреш по всяко време: Меню → Още → Известия.
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 2 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Когато в парка има хора, телефонът може да ти казва, за да дойдеш и да играете заедно. Най-много веднъж на 2 часа и никога нощем. Можеш да го спреш по всяко време: Меню → Още → Известия.
 Flying Island	Летящият остров
 Lost Temple	Изгубеният храм
 Fly through the golden rings, faster and faster	Летиш през златните пръстени, все по-бързо
@@ -1571,6 +1571,83 @@ Fly up	Излети
 Only for Champions	Само за шампиони
 Only for Champions. Win Best in Show at the World Show, and it opens for you.	Само за шампиони. Спечели Best in Show на Световното изложение и ще се отвори за теб.
 Loading…	Зарежда…
+The Rooftops	Покривите
+Run and jump over the roofs of the town at sunset	Тичаш и скачаш по покривите на града по залез
+The Crazy Bus	Лудият автобус
+You drive the bus: pick up the dogs, jump off the ramps	Ти караш автобуса: взимаш кучетата и скачаш от рампите
+🌆 In the town	🌆 В града
+🗺️ Places	🗺️ Места
+City games	Игри в града
+Rooftops, skateboard, metro, detective, escape	Покриви, скейтборд, метро, детектив, бягство
+Bus games	Игри с автобуса
+Crazy bus, no brakes, flying bus, ghost line	Луд автобус, без спирачки, летящ автобус, призрачна линия
+Skateboard	Скейтборд
+The Metro	Метрото
+Night Detective	Нощният детектив
+The Rapids	Бързеите
+Water Ski	Водни ски
+Secret of the Lake	Тайната на езерото
+King of the Waves	Кралят на вълните
+The Sunken Ship	Потъналият кораб
+Dolphin Friend	Приятел делфин
+⭐⭐⭐ with all 3 hearts	⭐⭐⭐ с всичките 3 сърца
+All Weather	Във всяко време
+The slalom in the rain at night	Слалом в дъжда през нощта
+The last course: tables in the snow at night	Последното трасе: маси в снега през нощта
+This game is coming very soon ✨	Тази игра идва съвсем скоро ✨
+The Tiny Dog	Мъничкото куче
+Night Burglars	Нощни крадци
+Balloon Flight	Полет с балони
+Firefly Night	Нощта на светулките
+The Treetops	Върховете на дърветата
+The Spirit Stag	Вълшебният елен
+Crazy Tractor	Лудият трактор
+The Corn Maze	Царевичният лабиринт
+Tornado!	Торнадо!
+Sunset Sled	Шейна по залез
+The Eagle's Nest	Орловото гнездо
+The Ice Cave	Ледената пещера
+Snow, sleds and ice	Сняг, шейни и лед
+🚉 The Station	🚉 Гарата
+The Station	Гарата
+Where do we go?	Накъде тръгваме?
+The Night Train waits at the Station	Нощният влак чака на гарата
+New trips with the Night Train	Нови пътувания с нощния влак
+The Flying Island opens at level 30	Летящият остров се отваря на ниво 30
+The Flying Island opens at level 30. The bosses hold the three golden keys.	Летящият остров се отваря на ниво 30. Шефовете пазят трите златни ключа.
+Night Train	Нощният влак
+🚂 Night Train	🚂 Нощният влак
+Wagon roofs, avalanche, circus and the moon	Покривите на вагоните, лавина, цирк и луната
+🔑 The three bosses	🔑 Тримата шефове
+The Iron Catcher	Железният кучкар
+The Kraken	Кракенът
+The Stone Giant	Каменният великан
+A giant machine hunts you through the night city	Огромна машина те гони през нощния град
+A ship in the storm, eight arms and one glowing eye	Кораб в бурята, осем пипала и едно светещо око
+Climb the mountain that walks	Катери се по планината, която ходи
+A golden key!	Златен ключ!
+Bone Drop: who catches more bones	Bone Drop: кой ще хване повече кости
+The skateboard race	Състезание със скейтборд
+The race through the rainbow rings	Състезание през дъговите пръстени
+One more level to the Flying Island	Още едно ниво до Летящия остров
+The Flying Island, the golden collar and the Hall of Fame	Летящият остров, златната каишка и Залата на славата
+Boss: The Iron Catcher	Шеф: Железният кучкар
+Boss: The Kraken	Шеф: Кракенът
+Mountain chapter 2 and the boss: The Stone Giant	Планина, глава 2 и шефът Каменният великан
+Pirates of the Lake	Пиратите от езерото
+The Lake Monster	Чудовището от езерото
+Poo	Ака
+Clean up	Почисти
+Good dog! Now clean it up with a bag	Браво! Сега почисти с торбичка
+All clean! You are a good owner. +3 bones	Чисто е! Ти си добър стопанин. +3 кокала
+Clean up after your dog	Почисти след кучето си
+Black Gate	Черната порта
+Shadows, eyes in the dark, stolen voices and the beast with three heads	Сенки, очи в мрака, откраднати гласове и триглавият звяр
+Focus +{0}	Фокус +{0}
+🚌 The {0}! Golden bones are hidden here too. The green button takes you back.	🚌 {0}! И тук има скрити златни кокали. Зеленият бутон те връща обратно.
+The Airport	Летището
+Fly a plane, run on the wings, save the bags, dive from the sky	Караш самолет, тичаш по крилата, спасяваш куфарите, скачаш от небето
+The Airport opens. Legend chapters with gold stars in every place	Летището отваря. Легендарни глави със златни звезди на всяко място
 Yes, call me	Да, викайте ме
 No, thank you	Не, благодаря
 Judge: Mr. Ivanov	Съдия: Г-н Иванов
@@ -1728,8 +1805,8 @@ The crowd is loud. Some things make your dog happy, others upset it.	Публи�
 Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.	Натискай само това, което изнервя кучето: 🐈 🎈 📢. Не пипай 👏 ❤️ 📷.
 Tap only what upsets your dog	Натискай само това, което изнервя кучето
 Ring book	Книга на ринга
-Ring book · {0} of 54 ★	Книга на ринга · {0} от 54 ★
-Stars: <b>{0} of 54</b>. Every new star gives 3 bones. Other shows have other games.	Звезди: <b>{0} от 54</b>. Всяка нова звезда дава 3 кокала. В другите изложби има други игри.
+Ring book · {0} of 66 ★	Книга на ринга · {0} от 66 ★
+Stars: <b>{0} of 66</b>. Every new star gives 3 bones. Other shows have other games.	Звезди: <b>{0} от 66</b>. Всяка нова звезда дава 3 кокала. В другите изложби има други игри.
 not played yet	още не е играна
 best result: {0}	най-добър резултат: {0}
 Back to the shows	Назад към изложбите
@@ -1789,4 +1866,84 @@ The judge is not here: let go	Съдията не е тук: пусни
 Rest until the judge comes	Почивай, докато дойде съдията
 That was a friend!	Това беше приятел!
 Topline	Гръб
+START	СТАРТ
+FINISH	ФИНАЛ
+The levels open with the title Champion	Нивата се отключват с титла Шампион
+Only for Champions: the levels open with the title Champion	Само за шампиони: нивата се отключват с титла Шампион
+STATION	ГАРА
+Station	Гара
+The Flying Island	Летящият остров
+The Flying Island opens at level 30	Летящият остров отваря на ниво 30
+Foam and Shine	Пяна и блясък
+Bath time under the spotlights! Foam, warm water, one great shake, and the coat shines like a mirror.	Баня под прожекторите! Пяна, топла вода, едно голямо изтръскване и козината блести като огледало.
+Rub your dog until it is full of foam. Rinse the foam away. Then swipe left and right: shake!	Търкай кучето, докато стане цялото в пяна. Изплакни пяната. После плъзгай наляво и надясно: изтръскване!
+The Golden Statue	Златната статуя
+Your dog stands on the golden stand. Wind, birds and cameras try to move it. The longer it stands still, the more golden it gets.	Кучето стои на златния подиум. Вятър, птици и светкавици се опитват да го помръднат. Колкото по-дълго стои мирно, толкова по-златно става.
+Hold the left or the right side to keep the marker in the green. Tap a bird to send it away.	Дръж лявата или дясната страна, за да остане белегът в зеленото. Докосни птицата, за да отлети.
+Heart of a Champion	Сърце на шампион
+The hall is quiet and you can hear the heart of your dog. Stroke it in time with the heart and it gets calm while the judge examines it.	Тихо е и се чува сърцето на кучето. Гали го в ритъма на сърцето и то се успокоява, докато съдията го преглежда.
+Tap Stroke on every heartbeat: when the peak reaches the golden line.	Натискай Погали на всеки удар: когато върхът стигне златната линия.
+The Ring of Lights	Рингът на светлините
+The lights go out. Only your dog can light the gates round the ring.	Светлините угасват. Само твоето куче може да запали портите около ринга.
+Tap at the moment your dog runs through the bright gate.	Натисни в мига, в който кучето минава през светещата порта.
+The Trail of Light	Светлинната следа
+Your dog leaves a golden trail. Draw the figure for the judge and the whole ring lights up.	Кучето оставя златна следа. Нарисувай фигурата за съдията и целият ринг светва.
+Put your finger on the ring at S and lead your dog along the figure.	Сложи пръст на ринга при S и води кучето по фигурата.
+Star of the Show	Звездата на изложбата
+The photographer needs one picture for the cover. Your dog looks everywhere, and only for a moment right at you.	Фотографът иска снимка за корицата. Кучето гледа навсякъде и само за миг право в теб.
+Tap Photo when the frame turns gold. Do not trust the silver frame.	Натисни Снимка, когато рамката стане златна. Не вярвай на сребърната.
+1 of 3 · Rub: foam everywhere!	1 от 3 · Търкай: пяна навсякъде!
+2 of 3 · Rinse the foam away	2 от 3 · Изплакни пяната
+3 of 3 · Swipe left and right: shake!	3 от 3 · Плъзгай наляво-надясно: изтръскай!
+Foam party!	Парти с пяна!
+What a shine!	Какъв блясък!
+Fly away!	Лети си!
+A bird! Tap it	Птица! Докосни я
+Wind! Hold against it	Вятър! Дръж срещу него
+Like a statue…	Като статуя…
+Back to the green	Върни го в зеленото
+Hold the left or the right side	Дръж лявата или дясната страна
+Stroke 🤲	Погали 🤲
+Almost	Почти
+Not in time	Не в ритъм
+Listen to the heart…	Чуй сърцето…
+Calm as a champion	Спокоен шампион
+Getting calmer	Успокоява се
+Nervous	Неспокойно
+Calm as a champion · {0} s	Спокоен шампион · {0} сек
+Getting calmer · {0} s	Успокоява се · {0} сек
+Nervous · {0} s	Неспокойно · {0} сек
+Light it! ✨	Запали! ✨
+Too early	Рано
+Missed	Изпусна
+The whole ring shines!	Целият ринг свети!
+Tap when your dog is in the bright gate	Натисни, когато кучето е в светещата порта
+Lights in a row: {0}	Светлини поред: {0}
+Wait for the bright gate…	Изчакай светещата порта…
+Gates {0} of {1}	Порти {0} от {1}
+Score {0}	Резултат {0}
+Heart	Сърце
+Star	Звезда
+Crown	Корона
+Butterfly	Пеперуда
+Beautiful!	Прекрасно!
+Time is up	Времето изтече
+Start at S and follow the arrow	Започни от S и следвай стрелката
+Figure {0} of {1} · {2}%	Фигура {0} от {1} · {2}%
+Photo! 📷	Снимка! 📷
+What a photo!	Каква снимка!
+Looking away!	Гледа настрани!
+The judge and the photographer come to you	Съдията и фотографът идват при теб
+NOW!	СЕГА!
+Wait for the golden frame…	Изчакай златната рамка…
+Photo {0} of {1}	Снимка {0} от {1}
+Blue lights by the river	Сини светлини край реката
+Lanterns of the old town	Фенерите на стария град
+Sea of light	Море от светлина
+Blossom night	Нощ на цветовете
+Golden summer evening	Златна лятна вечер
+Falling leaves	Есенни листа
+Snow and ice	Сняг и лед
+The world under one roof	Светът на едно място
+Every evening has other games. Tonight's mix is new.	Всяка вечер има други игри. Тазвечерната програма е нова.
 `;

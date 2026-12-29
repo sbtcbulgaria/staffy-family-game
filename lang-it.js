@@ -1536,7 +1536,7 @@ Notifications are off	Le notifiche sono spente
 First add the game to your Home Screen (Share → Add to Home Screen) and open it from there	Prima aggiungi il gioco alla schermata Home (Condividi → Aggiungi alla schermata Home) e aprilo da lì
 Your phone does not allow notifications for this game. Turn them on in the settings of the phone	Il tuo telefono non permette le notifiche per questo gioco. Attivale nelle impostazioni del telefono
 Shall we call you?	Ti chiamiamo?
-When there are people in the park, your phone can tell you, so that you come and play together. At most once in 4 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Quando c’è gente al parco, il telefono può avvisarti, così vieni a giocare insieme. Al massimo una volta ogni 4 ore, mai di notte. Puoi fermarlo quando vuoi: Menu → Altro → Notifiche.
+When there are people in the park, your phone can tell you, so that you come and play together. At most once in 2 hours, never at night. You can stop it at any time: Menu → More → Notifications.	Quando c’è gente al parco, il telefono può avvisarti, così vieni a giocare insieme. Al massimo una volta ogni 2 ore, mai di notte. Puoi fermarlo quando vuoi: Menu → Altro → Notifiche.
 Flying Island	L’isola volante
 Lost Temple	Il tempio perduto
 Fly through the golden rings, faster and faster	Vola negli anelli d’oro, sempre più veloce
@@ -1546,6 +1546,83 @@ Fly up	Vola su
 Only for Champions	Solo per i campioni
 Only for Champions. Win Best in Show at the World Show, and it opens for you.	Solo per i campioni. Vinci il Best in Show al World Show e si aprirà per te.
 Loading…	Caricamento…
+The Rooftops	I tetti
+Run and jump over the roofs of the town at sunset	Corri e salta sui tetti della città al tramonto
+The Crazy Bus	L’autobus pazzo
+You drive the bus: pick up the dogs, jump off the ramps	Guidi tu l’autobus: prendi i cani e salta dalle rampe
+🌆 In the town	🌆 In città
+🗺️ Places	🗺️ Luoghi
+City games	Giochi in città
+Rooftops, skateboard, metro, detective, escape	Tetti, skateboard, metro, detective, fuga
+Bus games	Giochi con l’autobus
+Crazy bus, no brakes, flying bus, ghost line	Autobus pazzo, senza freni, autobus volante, linea fantasma
+Skateboard	Skateboard
+The Metro	La metro
+Night Detective	Il detective
+The Rapids	Le rapide
+Water Ski	Sci nautico
+Secret of the Lake	Il segreto del lago
+King of the Waves	Il re delle onde
+The Sunken Ship	La nave affondata
+Dolphin Friend	L’amico delfino
+⭐⭐⭐ with all 3 hearts	⭐⭐⭐ con tutti e 3 i cuori
+All Weather	Con ogni tempo
+The slalom in the rain at night	Lo slalom di notte sotto la pioggia
+The last course: tables in the snow at night	L’ultimo percorso: tavoli nella neve di notte
+This game is coming very soon ✨	Questo gioco arriva prestissimo ✨
+The Tiny Dog	Il cane minuscolo
+Night Burglars	Ladri di notte
+Balloon Flight	Volo con i palloncini
+Firefly Night	La notte delle lucciole
+The Treetops	Le cime degli alberi
+The Spirit Stag	Il cervo magico
+Crazy Tractor	Il trattore pazzo
+The Corn Maze	Il labirinto di mais
+Tornado!	Tornado!
+Sunset Sled	Slitta al tramonto
+The Eagle's Nest	Il nido dell’aquila
+The Ice Cave	La grotta di ghiaccio
+Snow, sleds and ice	Neve, slitte e ghiaccio
+🚉 The Station	🚉 La stazione
+The Station	La stazione
+Where do we go?	Dove andiamo?
+The Night Train waits at the Station	Il treno notturno aspetta alla stazione
+New trips with the Night Train	Nuovi viaggi con il treno notturno
+The Flying Island opens at level 30	L’Isola Volante si apre al livello 30
+The Flying Island opens at level 30. The bosses hold the three golden keys.	L’Isola Volante si apre al livello 30. I boss custodiscono le tre chiavi d’oro.
+Night Train	Treno notturno
+🚂 Night Train	🚂 Treno notturno
+Wagon roofs, avalanche, circus and the moon	Tetti dei vagoni, valanga, circo e la luna
+🔑 The three bosses	🔑 I tre boss
+The Iron Catcher	L’accalappiacani di ferro
+The Kraken	Il Kraken
+The Stone Giant	Il gigante di pietra
+A giant machine hunts you through the night city	Una macchina gigante ti insegue nella città di notte
+A ship in the storm, eight arms and one glowing eye	Una nave nella tempesta, otto braccia e un occhio che brilla
+Climb the mountain that walks	Scala la montagna che cammina
+A golden key!	Una chiave d’oro!
+Bone Drop: who catches more bones	Bone Drop: chi prende più ossa
+The skateboard race	La gara di skateboard
+The race through the rainbow rings	La gara negli anelli arcobaleno
+One more level to the Flying Island	Ancora un livello per l’Isola Volante
+The Flying Island, the golden collar and the Hall of Fame	L’Isola Volante, il collare d’oro e la Hall of Fame
+Boss: The Iron Catcher	Boss: L’accalappiacani di ferro
+Boss: The Kraken	Boss: Il Kraken
+Mountain chapter 2 and the boss: The Stone Giant	Montagna capitolo 2 e il boss: Il gigante di pietra
+Pirates of the Lake	I pirati del lago
+The Lake Monster	Il mostro del lago
+Poo	Cacca
+Clean up	Pulisci
+Good dog! Now clean it up with a bag	Bravo! Ora pulisci con un sacchetto
+All clean! You are a good owner. +3 bones	Tutto pulito! Sei un bravo padrone. +3 ossa
+Clean up after your dog	Pulisci dopo il tuo cane
+Black Gate	Porta Nera
+Shadows, eyes in the dark, stolen voices and the beast with three heads	Ombre, occhi nel buio, voci rubate e la bestia a tre teste
+Focus +{0}	Concentrazione +{0}
+🚌 The {0}! Golden bones are hidden here too. The green button takes you back.	🚌 {0}! Anche qui ci sono ossi d’oro nascosti. Il pulsante verde ti riporta indietro.
+The Airport	L’aeroporto
+Fly a plane, run on the wings, save the bags, dive from the sky	Pilota un aereo, corri sulle ali, salva le valigie, tuffati dal cielo
+The Airport opens. Legend chapters with gold stars in every place	L’aeroporto apre. Capitoli leggendari con stelle d'oro in ogni posto
 Yes, call me	Sì, chiamatemi
 No, thank you	No, grazie
 Judge: Mr. Ivanov	Giudice: Sig. Ivanov
@@ -1703,8 +1780,8 @@ The crowd is loud. Some things make your dog happy, others upset it.	Il pubblico
 Tap only what upsets your dog: 🐈 🎈 📢. Leave 👏 ❤️ 📷 alone.	Tocca solo ciò che disturba il cane: 🐈 🎈 📢. Lascia stare 👏 ❤️ 📷.
 Tap only what upsets your dog	Tocca solo ciò che disturba il cane
 Ring book	Libro del ring
-Ring book · {0} of 54 ★	Libro del ring · {0} di 54 ★
-Stars: <b>{0} of 54</b>. Every new star gives 3 bones. Other shows have other games.	Stelle: <b>{0} di 54</b>. Ogni nuova stella dà 3 ossi. Le altre esposizioni hanno altri giochi.
+Ring book · {0} of 66 ★	Libro del ring · {0} di 66 ★
+Stars: <b>{0} of 66</b>. Every new star gives 3 bones. Other shows have other games.	Stelle: <b>{0} di 66</b>. Ogni nuova stella dà 3 ossi. Le altre esposizioni hanno altri giochi.
 not played yet	non ancora giocato
 best result: {0}	miglior risultato: {0}
 Back to the shows	Torna alle esposizioni
@@ -1764,4 +1841,84 @@ The judge is not here: let go	Il giudice non è qui: lascia
 Rest until the judge comes	Riposa finché arriva il giudice
 That was a friend!	Quello era un amico!
 Topline	Schiena
+START	PARTENZA
+FINISH	ARRIVO
+The levels open with the title Champion	I livelli si aprono con il titolo di Campione
+Only for Champions: the levels open with the title Champion	Solo per campioni: i livelli si aprono con il titolo di Campione
+STATION	STAZIONE
+Station	Stazione
+The Flying Island	L’isola volante
+The Flying Island opens at level 30	L’isola volante si apre al livello 30
+Foam and Shine	Schiuma e splendore
+Bath time under the spotlights! Foam, warm water, one great shake, and the coat shines like a mirror.	Bagnetto sotto i riflettori! Schiuma, acqua calda, una bella scrollata e il pelo brilla come uno specchio.
+Rub your dog until it is full of foam. Rinse the foam away. Then swipe left and right: shake!	Strofina il cane finché è pieno di schiuma. Sciacqua la schiuma. Poi scorri a sinistra e a destra: scrollata!
+The Golden Statue	La statua d'oro
+Your dog stands on the golden stand. Wind, birds and cameras try to move it. The longer it stands still, the more golden it gets.	Il tuo cane sta sul podio d'oro. Vento, uccelli e flash cercano di smuoverlo. Più a lungo sta fermo, più diventa d'oro.
+Hold the left or the right side to keep the marker in the green. Tap a bird to send it away.	Tieni premuto il lato sinistro o destro per tenere il segno nel verde. Tocca l'uccello per mandarlo via.
+Heart of a Champion	Cuore di campione
+The hall is quiet and you can hear the heart of your dog. Stroke it in time with the heart and it gets calm while the judge examines it.	C'è silenzio e si sente il cuore del tuo cane. Accarezzalo a tempo con il cuore e si calma mentre il giudice lo esamina.
+Tap Stroke on every heartbeat: when the peak reaches the golden line.	Tocca Accarezza a ogni battito: quando il picco arriva alla linea d'oro.
+The Ring of Lights	Il ring delle luci
+The lights go out. Only your dog can light the gates round the ring.	Le luci si spengono. Solo il tuo cane può accendere le porte intorno al ring.
+Tap at the moment your dog runs through the bright gate.	Tocca nel momento in cui il cane passa dalla porta luminosa.
+The Trail of Light	La scia di luce
+Your dog leaves a golden trail. Draw the figure for the judge and the whole ring lights up.	Il tuo cane lascia una scia d'oro. Disegna la figura per il giudice e tutto il ring si illumina.
+Put your finger on the ring at S and lead your dog along the figure.	Metti il dito sul ring alla S e guida il cane lungo la figura.
+Star of the Show	La stella dello show
+The photographer needs one picture for the cover. Your dog looks everywhere, and only for a moment right at you.	Il fotografo vuole una foto per la copertina. Il cane guarda dappertutto e solo per un attimo proprio te.
+Tap Photo when the frame turns gold. Do not trust the silver frame.	Tocca Foto quando la cornice diventa d'oro. Non fidarti di quella d'argento.
+1 of 3 · Rub: foam everywhere!	1 di 3 · Strofina: schiuma ovunque!
+2 of 3 · Rinse the foam away	2 di 3 · Sciacqua la schiuma
+3 of 3 · Swipe left and right: shake!	3 di 3 · Scorri a sinistra e destra: scrolla!
+Foam party!	Schiuma party!
+What a shine!	Che splendore!
+Fly away!	Vola via!
+A bird! Tap it	Un uccello! Toccalo
+Wind! Hold against it	Vento! Resisti
+Like a statue…	Come una statua…
+Back to the green	Torna nel verde
+Hold the left or the right side	Tieni il lato sinistro o destro
+Stroke 🤲	Accarezza 🤲
+Almost	Quasi
+Not in time	Fuori tempo
+Listen to the heart…	Ascolta il cuore…
+Calm as a champion	Calmo come un campione
+Getting calmer	Si sta calmando
+Nervous	Nervoso
+Calm as a champion · {0} s	Calmo come un campione · {0} s
+Getting calmer · {0} s	Si sta calmando · {0} s
+Nervous · {0} s	Nervoso · {0} s
+Light it! ✨	Accendi! ✨
+Too early	Troppo presto
+Missed	Mancato
+The whole ring shines!	Tutto il ring brilla!
+Tap when your dog is in the bright gate	Tocca quando il cane è nella porta luminosa
+Lights in a row: {0}	Luci di fila: {0}
+Wait for the bright gate…	Aspetta la porta luminosa…
+Gates {0} of {1}	Porte {0} di {1}
+Score {0}	Punteggio {0}
+Heart	Cuore
+Star	Stella
+Crown	Corona
+Butterfly	Farfalla
+Beautiful!	Bellissimo!
+Time is up	Tempo scaduto
+Start at S and follow the arrow	Parti dalla S e segui la freccia
+Figure {0} of {1} · {2}%	Figura {0} di {1} · {2}%
+Photo! 📷	Foto! 📷
+What a photo!	Che foto!
+Looking away!	Guarda altrove!
+The judge and the photographer come to you	Il giudice e il fotografo vengono da te
+NOW!	ADESSO!
+Wait for the golden frame…	Aspetta la cornice d'oro…
+Photo {0} of {1}	Foto {0} di {1}
+Blue lights by the river	Luci blu sul fiume
+Lanterns of the old town	Le lanterne della città vecchia
+Sea of light	Mare di luce
+Blossom night	Notte in fiore
+Golden summer evening	Sera d'estate dorata
+Falling leaves	Foglie d'autunno
+Snow and ice	Neve e ghiaccio
+The world under one roof	Il mondo in un solo posto
+Every evening has other games. Tonight's mix is new.	Ogni sera ci sono altri giochi. Il programma di stasera è nuovo.
 `;

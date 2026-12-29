@@ -26,6 +26,8 @@ const seq=(L,st,d,v,type)=>L.forEach((f,i)=>f&&tone(f,now()+i*st,d,v,type));
 // name: [importance, play, vibration]
 const S={
  step:[0,o=>rec(any('step1','step2','step3','step4'),now(),.35*(o||1),vary(1.15,.2),1500)||noise(now(),.045,.05*(o||1),'lowpass',420,.7)],
+ beat:[1,()=>{tone(74,now(),.13,.5,'sine',46);tone(60,now()+.16,.12,.34,'sine',40)}],
+ note:[2,o=>{const f=[523,587,659,784,880,1047,1175,1319][(o||0)%8];tone(f,now(),.22,.14,'triangle');tone(f*2,now(),.3,.05)}],
  click:[1,()=>tone(620,now(),.05,.07,'triangle',480)],
  open:[1,()=>{tone(420,now(),.08,.07,'triangle',640)}],
  jump:[2,()=>rec('step2',now(),.55,.9,1200)||tone(260,now(),.16,.12,'triangle',620)],
