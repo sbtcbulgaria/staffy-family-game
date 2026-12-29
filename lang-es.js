@@ -460,7 +460,6 @@ Bosnia and Herzegovina	Bosnia y Herzegovina
 New Zealand	Nueva Zelanda
 South Africa	Sudáfrica
 at the Beach	en la playa
-at the Agility Yard	en el campo de agility
 at the Farm	en la granja
 on the Mountain	en la montaña
 Champion age	Perro maduro
@@ -477,7 +476,6 @@ City chapter 2: Rush Hour	Ciudad, capítulo 2: Hora punta
 The Beach is open: take the Beach bus in the park	La playa está abierta: toma el autobús de la playa en el parque
 Forest chapter 2: Fog	Bosque, capítulo 2: Niebla
 The National show	La exposición nacional
-The Agility Yard, Jump and Fast legs level 3	El campo de agility, Salto y Patas rápidas nivel 3
 Beach chapter 2: High Tide	Playa, capítulo 2: Marea alta
 Rain and snow in the daily missions	Lluvia y nieve en las misiones diarias
 The Farm is open	La granja está abierta
@@ -517,7 +515,6 @@ Take the newspaper to the green door, 3 times	Lleva el periódico a la puerta ve
 Find Bella's lost ball and bring it back	Encuentra la pelota perdida de Bella y tráela
 Beach bus	Bus playa
 Shells, waves and buried treasure	Conchas, olas y un tesoro enterrado
-Agility Yard	Campo de agility
 Gates, bars, tunnels	Puertas, vallas, túneles
 Sheep, hens and a fox	Ovejas, gallinas y un zorro
 Snow, snowballs, rescues	Nieve, bolas de nieve, rescates
@@ -1008,7 +1005,7 @@ the BEACH BUS stop	la parada BUS PLAYA
 the BEACH & MORE BUS stop	la parada BUS PLAYA Y MÁS
 level {0} (you are level {1})	nivel {0} (eres nivel {1})
 PARK BUS · MISSIONS	BUS PARQUE · MISIONES
-AGILITY YARD	CAMPO DE AGILITY
+NINJA PARK	PARQUE NINJA
 Steal the sock from the washing line and hide it in your dog house	Roba el calcetín del tendedero y escóndelo en tu caseta
 Dig in the flowerbed 3 times without being seen	Cava en el parterre 3 veces sin que te vean
 Sneak to the back door while the owner gardens	Cuélate hasta la puerta trasera mientras el dueño cuida el jardín
@@ -1107,7 +1104,6 @@ Guard the hens for {0} seconds	Protege a las gallinas durante {0} segundos
 Find the lost puppy	Encuentra al cachorro perdido
 Dig up {0} buried {1}	Desentierra {0} {1}
 Stay calm next to the treats for {0} seconds	Quédate tranquilo junto a las chuches durante {0} segundos
-Hide and seek: find {0} {1}	Escondite: encuentra {0} {1}
 Cross {0} lanes of tractors	Cruza {0} carriles de tractores
 Snowballs! Cross {0} lanes	¡Bolas de nieve! Cruza {0} carriles
 Cross the street: {0} lanes	Cruza la calle: {0} carriles
@@ -1184,7 +1180,6 @@ Wrong door! This is No. {0}	¡Puerta equivocada! Este es el n.º {0}
 🙂 Cool	Fresco
 ❄️ Cold	Frío
 Found you!	¡Te encontré!
-Found! {0}/{1}. Now your human hides again…	¡Encontrado! {0}/{1}. Ahora tu humano se esconde otra vez…
 🟢 He is washing the car	Está lavando el coche
 🟡 He looks up… hide!	Levanta la vista… ¡escóndete!
 🔴 He is looking around!	¡Está mirando alrededor!
@@ -1772,58 +1767,7 @@ Your team is first!	¡Tu equipo va primero!
 Keep playing, the others are right behind you!	Sigue jugando, ¡los demás están justo detrás de ti!
 The points of all dogs from one country make its team.	Los puntos de todos los perros de un país forman su equipo.
 Pop the balloons	Explota los globos
-Run under a balloon and jump	Corre bajo un globo y salta
-Golden butterflies	Mariposas doradas
-Catch the butterflies, they fly away from you	Atrapa las mariposas, huyen de ti
-Staffy scores!	¡Gol de Staffy!
-Push the ball into the goal with your nose	Mete la pelota en la portería con el hocico
-The path of light	El camino de luz
-Run through all the rings of light	Pasa por todos los anillos de luz
-Where is the mole?	¿Dónde está el topo?
-Be there before it hides again	Llega antes de que se esconda otra vez
-A friend is hiding. Cold, warm or hot?	Un amigo se esconde. ¿Frío, templado o caliente?
-Stop, thief!	¡Al ladrón!
-The hare has stolen a sock. Catch it!	La liebre ha robado un calcetín. ¡Atrápala!
-The living statue	La estatua viviente
-Go into the ring and do not move, whatever happens	Entra en el círculo y no te muevas, pase lo que pase
-The lost picnic	El picnic perdido
-Collect the sausages before they get cold	Recoge las salchichas antes de que se enfríen
-The morning post	El correo de la mañana
-Bring the newspapers to the door of the house	Lleva los periódicos a la puerta de casa
-The buried treasure	El tesoro enterrado
-Your nose knows where it is: cold, warm or hot?	Tu hocico sabe dónde está: ¿frío, templado o caliente?
-Falling stars	Estrellas fugaces
-Catch every star before it goes out	Atrapa cada estrella antes de que se apague
-The ducks ran away	Los patitos se escaparon
-Find all the rubber ducks	Encuentra todos los patitos de goma
 Zoomies!	¡A correr como loco!
-Run and run, do not stop	Corre, corre y no pares
-Tennis balls everywhere	Pelotas de tenis por todas partes
-Collect all the balls	Recoge todas las pelotas
-The sock hunter	El cazador de calcetines
-Find all the socks in the house	Encuentra todos los calcetines de la casa
-Crazy robot vacuum	El robot aspirador loco
-Catch the robot three times	Atrapa al robot tres veces
-The mouse in the house	El ratón en casa
-Slippers for my human	Zapatillas para mi humano
-Bring the slippers to the bed	Lleva las zapatillas a la cama
-Soap bubbles	Pompas de jabón
-Run under a bubble and jump	Corre bajo una pompa y salta
-Where is my toy?	¿Dónde está mi juguete?
-Cold, warm or hot?	¿Frío, templado o caliente?
-Do not wake my human	No despiertes a mi humano
-The red dot	El punto rojo
-Catch the red dot, it jumps all the time	Atrapa el punto rojo, salta todo el tiempo
-The birthday cake	La tarta de cumpleaños
-Bring the cakes to the toys, the party starts!	Lleva las tartas a los juguetes, ¡empieza la fiesta!
-Night run in the house	Carrera nocturna en casa
-Mini missions	Minimisiones
-🐾 Mini missions	🐾 Minimisiones
-🐾 Mini missions today	🐾 Minimisiones de hoy
-🐾 To the other mini missions	🐾 A las otras minimisiones
-🐾 Mini missions in the park and at home	🐾 Minimisiones en el parque y en casa
-Mini mission: {0}	Minimisión: {0}
-3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 en el parque y 2 en casa. Mañana habrá otras. Cada una da +15 puntos y +5 huesos, todas juntas +40 puntos y Vínculo +5.
 Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Pequeñas tareas en el parque para cada día. Cada una da +15 puntos y +5 huesos, todas juntas +40 puntos y Vínculo +5.
 All of today is done! +40 points, Bond +5	¡Todo listo por hoy! +40 puntos, Vínculo +5
 In the park	En el parque
@@ -1832,17 +1776,6 @@ Go to the fridge in the kitchen and tap Today's list	Ve a la nevera de la cocina
 Go to the board with the sun and choose it	Ve al tablón del sol y elígela
 Follow the golden trail to the board with the sun	Sigue el rastro dorado hasta el tablón del sol
 Time is up!	¡Se acabó el tiempo!
-🙂 Warm	🙂 Templado
-🔥 Hot!	🔥 ¡Caliente!
-🎯 Here it is!	🎯 ¡Aquí está!
-Now to the blue ring	Ahora al círculo azul
-You moved! Again from the start	¡Te has movido! Otra vez desde el principio
-Do not stop! Again from the start	¡No pares! Otra vez desde el principio
-🐦 Tweet!	🐦 ¡Pío, pío!
-🍖 It smells so good…	🍖 Huele tan bien…
-🎾 A ball rolls by…	🎾 Pasa una pelota…
-🐈 Meow!	🐈 ¡Miau!
-You found me!	¡Me encontraste!
 ☀️ Daily missions	☀️ Misiones del día
 Daily missions: {0} of 5	Misiones del día: {0} de 5
 5 new ones every day	5 nuevas cada día
@@ -1925,9 +1858,39 @@ Rings of light	Anillos de luz
 One heart, many tiles	Un corazón, muchas baldosas
 Rainbow rocket	Cohete arcoíris
 <b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misiones del día</b> (desde el nivel 4, en el tablón del sol y en el menú): 5 juegos pequeños cada día, cada uno con una sorpresa: turbo, espejo, gigante, mini, disco, película antigua, dorada o un corazón. Completa los 5 y se abre el <b>tesoro del día</b>. Ven cada día: el tesoro crece y cada 7 días trae algo de la tienda.
-<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Minimisiones</b> (en el menú): cada día 3 en el parque y 2 en casa, cortas, justo donde estás: globos, el escondite, el topo, calcetines perdidos, el ratón y muchas más. Mañana habrá otras.
 Level {0} · {1}/{2} · {3}	Nivel {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> pasó de cachorro a leyenda. El <b>collar de oro</b> es tuyo y tu nombre está en el <b>Salón de la Fama</b>.
+{0} points to level {1}	{0} puntos para el nivel {1}
+Settings	Ajustes
+Dogs and teams	Perros y equipos
+The Legends	Las leyendas
+Friends	Amigos
+🌐 Language:	🌐 Idioma:
+First steps	Primeros pasos
+Small tasks in the park for the first day. Each gives +15 points and +5 bones.	Pequeñas tareas en el parque para el primer día. Cada una da +15 puntos y +5 huesos.
+Race with Bruno	Carrera con Bruno
+Dog Ninja	Perro ninja
+Frisbee	Frisbee
+Flying Trampolines	Camas elásticas
+Ninja Park	Parque Ninja
+at the Ninja Park	en el Parque Ninja
+The Desert, Jump and Fast legs level 3	El desierto, Salto y Patas rápidas nivel 3
+The Ninja Park and the race through the rainbow rings	El Parque Ninja y la carrera por los aros arcoíris
+New place: the Ninja Park!	¡Nuevo lugar: el Parque Ninja!
+New place: the Desert!	¡Nuevo lugar: el desierto!
+Desert	Desierto
+Camel race, sliding down the dunes, the secret tomb and the three guards	Carrera de camellos, bajada por las dunas, la tumba secreta y los tres guardianes
+Ninja, frisbee, trampolines	Ninja, frisbee, trampolines
+Sunny Morning	Mañana de sol
+Sunset	Atardecer
+Rescue Dog	Perro socorrista
+Under the Ground	Bajo tierra
+Hen House Night	Noche en el gallinero
+The Avalanche	La avalancha
+New place: the Ninja Park!: {0}	¡Nuevo lugar: el Parque Ninja!: {0}
+New place: the Desert!: {0}	¡Nuevo lugar: el desierto!: {0}
+New place: the Ninja Park!: {0}. Follow the golden trail!	¡Nuevo lugar: el Parque Ninja!: {0}. ¡Sigue el rastro dorado!
+New place: the Desert!: {0}. Follow the golden trail!	¡Nuevo lugar: el desierto!: {0}. ¡Sigue el rastro dorado!
 Yes, call me	Sí, avisadme
 No, thank you	No, gracias
 Judge: Mr. Ivanov	Juez: Sr. Ivanov
@@ -1953,7 +1916,6 @@ New place: the Lake!	Nuevo lugar: ¡el Lago!
 New place: the City!	Nuevo lugar: ¡la Ciudad!
 New place: the Forest!	Nuevo lugar: ¡el Bosque!
 New place: the Beach!	Nuevo lugar: ¡la Playa!
-New place: the Agility Yard!	Nuevo lugar: ¡el Campo de agility!
 New place: the Farm!	Nuevo lugar: ¡la Granja!
 New place: the Mountain!	Nuevo lugar: ¡la Montaña!
 {0} mission	{0}, misión
@@ -2004,7 +1966,6 @@ New place: the Lake!: {0}	Nuevo lugar: ¡el Lago!: {0}
 New place: the City!: {0}	Nuevo lugar: ¡la Ciudad!: {0}
 New place: the Forest!: {0}	Nuevo lugar: ¡el Bosque!: {0}
 New place: the Beach!: {0}	Nuevo lugar: ¡la Playa!: {0}
-New place: the Agility Yard!: {0}	Nuevo lugar: ¡el Campo de agility!: {0}
 New place: the Farm!: {0}	Nuevo lugar: ¡la Granja!: {0}
 New place: the Mountain!: {0}	Nuevo lugar: ¡la Montaña!: {0}
 New: the Show Ring is open!: {0}	Nuevo: ¡el ring está abierto!: {0}
@@ -2015,7 +1976,6 @@ New place: the Lake!: {0}. Follow the golden trail!	Nuevo lugar: ¡el Lago!: {0}
 New place: the City!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Ciudad!: {0}. ¡Sigue el rastro dorado!
 New place: the Forest!: {0}. Follow the golden trail!	Nuevo lugar: ¡el Bosque!: {0}. ¡Sigue el rastro dorado!
 New place: the Beach!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Playa!: {0}. ¡Sigue el rastro dorado!
-New place: the Agility Yard!: {0}. Follow the golden trail!	Nuevo lugar: ¡el Campo de agility!: {0}. ¡Sigue el rastro dorado!
 New place: the Farm!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Granja!: {0}. ¡Sigue el rastro dorado!
 New place: the Mountain!: {0}. Follow the golden trail!	Nuevo lugar: ¡la Montaña!: {0}. ¡Sigue el rastro dorado!
 New: the Show Ring is open!: {0}. Follow the golden trail!	Nuevo: ¡el ring está abierto!: {0}. ¡Sigue el rastro dorado!

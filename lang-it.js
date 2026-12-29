@@ -460,7 +460,6 @@ Bosnia and Herzegovina	Bosnia ed Erzegovina
 New Zealand	Nuova Zelanda
 South Africa	Sudafrica
 at the Beach	in spiaggia
-at the Agility Yard	al campo di agility
 at the Farm	alla fattoria
 on the Mountain	in montagna
 Champion age	Cane maturo
@@ -477,7 +476,6 @@ City chapter 2: Rush Hour	Città, capitolo 2: Ora di punta
 The Beach is open: take the Beach bus in the park	La spiaggia è aperta: prendi l'autobus dal parco
 Forest chapter 2: Fog	Bosco, capitolo 2: Nebbia
 The National show	L'esposizione nazionale
-The Agility Yard, Jump and Fast legs level 3	Il campo di agility, Salto e Zampe veloci livello 3
 Beach chapter 2: High Tide	Spiaggia, capitolo 2: Alta marea
 Rain and snow in the daily missions	Pioggia e neve nelle missioni del giorno
 The Farm is open	La fattoria è aperta
@@ -517,7 +515,6 @@ Take the newspaper to the green door, 3 times	Porta il giornale alla porta verde
 Find Bella's lost ball and bring it back	Trova la palla persa di Bella e riportala
 Beach bus	Bus spiaggia
 Shells, waves and buried treasure	Conchiglie, onde e tesori sepolti
-Agility Yard	Campo di agility
 Gates, bars, tunnels	Porte, ostacoli, tunnel
 Sheep, hens and a fox	Pecore, galline e una volpe
 Snow, snowballs, rescues	Neve, palle di neve, salvataggi
@@ -1009,7 +1006,7 @@ the BEACH BUS stop	la fermata BUS SPIAGGIA
 the BEACH & MORE BUS stop	la fermata BUS SPIAGGIA E ALTRO
 level {0} (you are level {1})	livello {0} (sei al livello {1})
 PARK BUS · MISSIONS	BUS PARCO · MISSIONI
-AGILITY YARD	CAMPO DI AGILITY
+NINJA PARK	PARCO NINJA
 Steal the sock from the washing line and hide it in your dog house	Ruba il calzino dallo stendino e nascondilo nella tua cuccia
 Dig in the flowerbed 3 times without being seen	Scava nell'aiuola 3 volte senza farti vedere
 Sneak to the back door while the owner gardens	Sgattaiola alla porta sul retro mentre il padrone fa giardinaggio
@@ -1108,7 +1105,6 @@ Guard the hens for {0} seconds	Proteggi le galline per {0} secondi
 Find the lost puppy	Trova il cucciolo perso
 Dig up {0} buried {1}	Dissotterra {0} {1}
 Stay calm next to the treats for {0} seconds	Stai calmo vicino ai premietti per {0} secondi
-Hide and seek: find {0} {1}	Nascondino: trova {0} {1}
 Cross {0} lanes of tractors	Attraversa {0} corsie di trattori
 Snowballs! Cross {0} lanes	Palle di neve! Attraversa {0} corsie
 Cross the street: {0} lanes	Attraversa la strada: {0} corsie
@@ -1185,7 +1181,6 @@ Wrong door! This is No. {0}	Porta sbagliata! Questo è il n. {0}
 🙂 Cool	Fresco
 ❄️ Cold	Freddo
 Found you!	Mi hai trovato!
-Found! {0}/{1}. Now your human hides again…	Trovato! {0}/{1}. Ora il tuo umano si nasconde di nuovo…
 🟢 He is washing the car	Sta lavando l'auto
 🟡 He looks up… hide!	Alza lo sguardo… nasconditi!
 🔴 He is looking around!	Si guarda intorno!
@@ -1772,58 +1767,7 @@ Your team is first!	La tua squadra è prima!
 Keep playing, the others are right behind you!	Continua a giocare, gli altri sono proprio dietro di te!
 The points of all dogs from one country make its team.	I punti di tutti i cani di un paese formano la sua squadra.
 Pop the balloons	Fai scoppiare i palloncini
-Run under a balloon and jump	Corri sotto un palloncino e salta
-Golden butterflies	Farfalle dorate
-Catch the butterflies, they fly away from you	Prendi le farfalle, volano via da te
-Staffy scores!	Staffy segna!
-Push the ball into the goal with your nose	Spingi la palla in porta col naso
-The path of light	Il sentiero di luce
-Run through all the rings of light	Passa attraverso tutti gli anelli di luce
-Where is the mole?	Dov’è la talpa?
-Be there before it hides again	Arriva prima che si nasconda di nuovo
-A friend is hiding. Cold, warm or hot?	Un amico si nasconde. Acqua, fuochino o fuoco?
-Stop, thief!	Al ladro!
-The hare has stolen a sock. Catch it!	La lepre ha rubato un calzino. Prendila!
-The living statue	La statua vivente
-Go into the ring and do not move, whatever happens	Entra nel cerchio e non muoverti, qualunque cosa accada
-The lost picnic	Il picnic perduto
-Collect the sausages before they get cold	Raccogli le salsicce prima che si raffreddino
-The morning post	La posta del mattino
-Bring the newspapers to the door of the house	Porta i giornali alla porta di casa
-The buried treasure	Il tesoro sepolto
-Your nose knows where it is: cold, warm or hot?	Il tuo naso sa dov’è: acqua, fuochino o fuoco?
-Falling stars	Stelle cadenti
-Catch every star before it goes out	Prendi ogni stella prima che si spenga
-The ducks ran away	Le paperelle sono scappate
-Find all the rubber ducks	Trova tutte le paperelle di gomma
 Zoomies!	Corsa pazza!
-Run and run, do not stop	Corri, corri, non fermarti
-Tennis balls everywhere	Palline da tennis ovunque
-Collect all the balls	Raccogli tutte le palline
-The sock hunter	Il cacciatore di calzini
-Find all the socks in the house	Trova tutti i calzini in casa
-Crazy robot vacuum	Il robot aspirapolvere pazzo
-Catch the robot three times	Prendi il robot tre volte
-The mouse in the house	Il topo in casa
-Slippers for my human	Pantofole per il mio umano
-Bring the slippers to the bed	Porta le pantofole al letto
-Soap bubbles	Bolle di sapone
-Run under a bubble and jump	Corri sotto una bolla e salta
-Where is my toy?	Dov’è il mio gioco?
-Cold, warm or hot?	Acqua, fuochino o fuoco?
-Do not wake my human	Non svegliare il mio umano
-The red dot	Il puntino rosso
-Catch the red dot, it jumps all the time	Prendi il puntino rosso, salta di continuo
-The birthday cake	La torta di compleanno
-Bring the cakes to the toys, the party starts!	Porta le torte ai giochi, inizia la festa!
-Night run in the house	Corsa notturna in casa
-Mini missions	Mini missioni
-🐾 Mini missions	🐾 Mini missioni
-🐾 Mini missions today	🐾 Mini missioni di oggi
-🐾 To the other mini missions	🐾 Alle altre mini missioni
-🐾 Mini missions in the park and at home	🐾 Mini missioni nel parco e a casa
-Mini mission: {0}	Mini missione: {0}
-3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 nel parco e 2 a casa. Domani ce ne sono altre. Ognuna dà +15 punti e +5 ossi, tutte insieme +40 punti e Legame +5.
 Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Piccoli compiti nel parco per ogni giorno. Ognuno dà +15 punti e +5 ossi, tutti insieme +40 punti e Legame +5.
 All of today is done! +40 points, Bond +5	Tutto fatto per oggi! +40 punti, Legame +5
 In the park	Nel parco
@@ -1832,17 +1776,6 @@ Go to the fridge in the kitchen and tap Today's list	Vai al frigo in cucina e to
 Go to the board with the sun and choose it	Vai alla bacheca col sole e sceglila
 Follow the golden trail to the board with the sun	Segui la scia dorata fino alla bacheca col sole
 Time is up!	Tempo scaduto!
-🙂 Warm	🙂 Fuochino
-🔥 Hot!	🔥 Fuoco!
-🎯 Here it is!	🎯 Eccolo!
-Now to the blue ring	Ora al cerchio blu
-You moved! Again from the start	Ti sei mosso! Si ricomincia
-Do not stop! Again from the start	Non fermarti! Si ricomincia
-🐦 Tweet!	🐦 Cip cip!
-🍖 It smells so good…	🍖 Che buon profumino…
-🎾 A ball rolls by…	🎾 Passa una pallina…
-🐈 Meow!	🐈 Miao!
-You found me!	Mi hai trovato!
 ☀️ Daily missions	☀️ Missioni del giorno
 Daily missions: {0} of 5	Missioni del giorno: {0} di 5
 5 new ones every day	5 nuove ogni giorno
@@ -1925,9 +1858,39 @@ Rings of light	Anelli di luce
 One heart, many tiles	Un cuore, tante piastrelle
 Rainbow rocket	Razzo arcobaleno
 <b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Missioni del giorno</b> (dal livello 4, alla bacheca col sole e nel menu): 5 piccoli giochi ogni giorno, ognuno con una sorpresa: turbo, specchio, gigante, mini, disco, vecchio film, d’oro o un cuore. Completali tutti e 5 e si apre il <b>tesoro del giorno</b>. Torna ogni giorno: il tesoro cresce e ogni 7 giorni contiene qualcosa del negozio.
-<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Mini missioni</b> (nel menu): ogni giorno 3 nel parco e 2 a casa, brevi, proprio dove sei: palloncini, nascondino, la talpa, calzini perduti, il topo e tante altre. Domani ce ne sono altre.
 Level {0} · {1}/{2} · {3}	Livello {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> da piccolo cucciolo è diventato una leggenda. Il <b>collare d'oro</b> è tuo e il tuo nome è nella <b>Hall of Fame</b>.
+{0} points to level {1}	{0} punti al livello {1}
+Settings	Impostazioni
+Dogs and teams	Cani e squadre
+The Legends	Le leggende
+Friends	Amici
+🌐 Language:	🌐 Lingua:
+First steps	Primi passi
+Small tasks in the park for the first day. Each gives +15 points and +5 bones.	Piccoli compiti nel parco per il primo giorno. Ognuno dà +15 punti e +5 ossi.
+Race with Bruno	Gara con Bruno
+Dog Ninja	Cane ninja
+Frisbee	Frisbee
+Flying Trampolines	Trampolini volanti
+Ninja Park	Parco Ninja
+at the Ninja Park	al Parco Ninja
+The Desert, Jump and Fast legs level 3	Il deserto, Salto e Gambe veloci livello 3
+The Ninja Park and the race through the rainbow rings	Il Parco Ninja e la corsa tra gli anelli arcobaleno
+New place: the Ninja Park!	Nuovo posto: il Parco Ninja!
+New place: the Desert!	Nuovo posto: il deserto!
+Desert	Deserto
+Camel race, sliding down the dunes, the secret tomb and the three guards	Corsa sui cammelli, discesa dalle dune, la tomba segreta e i tre guardiani
+Ninja, frisbee, trampolines	Ninja, frisbee, trampolini
+Sunny Morning	Mattina di sole
+Sunset	Tramonto
+Rescue Dog	Cane bagnino
+Under the Ground	Sotto terra
+Hen House Night	Notte nel pollaio
+The Avalanche	La valanga
+New place: the Ninja Park!: {0}	Nuovo posto: il Parco Ninja!: {0}
+New place: the Desert!: {0}	Nuovo posto: il deserto!: {0}
+New place: the Ninja Park!: {0}. Follow the golden trail!	Nuovo posto: il Parco Ninja!: {0}. Segui la scia d'oro!
+New place: the Desert!: {0}. Follow the golden trail!	Nuovo posto: il deserto!: {0}. Segui la scia d'oro!
 Yes, call me	Sì, chiamatemi
 No, thank you	No, grazie
 Judge: Mr. Ivanov	Giudice: Sig. Ivanov
@@ -1953,7 +1916,6 @@ New place: the Lake!	Nuovo posto: il Lago!
 New place: the City!	Nuovo posto: la Città!
 New place: the Forest!	Nuovo posto: il Bosco!
 New place: the Beach!	Nuovo posto: la Spiaggia!
-New place: the Agility Yard!	Nuovo posto: il Campo di agility!
 New place: the Farm!	Nuovo posto: la Fattoria!
 New place: the Mountain!	Nuovo posto: la Montagna!
 {0} mission	{0}, missione
@@ -2004,7 +1966,6 @@ New place: the Lake!: {0}	Nuovo posto: il Lago!: {0}
 New place: the City!: {0}	Nuovo posto: la Città!: {0}
 New place: the Forest!: {0}	Nuovo posto: il Bosco!: {0}
 New place: the Beach!: {0}	Nuovo posto: la Spiaggia!: {0}
-New place: the Agility Yard!: {0}	Nuovo posto: il Campo di agility!: {0}
 New place: the Farm!: {0}	Nuovo posto: la Fattoria!: {0}
 New place: the Mountain!: {0}	Nuovo posto: la Montagna!: {0}
 New: the Show Ring is open!: {0}	Novità: il ring è aperto!: {0}
@@ -2015,7 +1976,6 @@ New place: the Lake!: {0}. Follow the golden trail!	Nuovo posto: il Lago!: {0}. 
 New place: the City!: {0}. Follow the golden trail!	Nuovo posto: la Città!: {0}. Segui la scia d'oro!
 New place: the Forest!: {0}. Follow the golden trail!	Nuovo posto: il Bosco!: {0}. Segui la scia d'oro!
 New place: the Beach!: {0}. Follow the golden trail!	Nuovo posto: la Spiaggia!: {0}. Segui la scia d'oro!
-New place: the Agility Yard!: {0}. Follow the golden trail!	Nuovo posto: il Campo di agility!: {0}. Segui la scia d'oro!
 New place: the Farm!: {0}. Follow the golden trail!	Nuovo posto: la Fattoria!: {0}. Segui la scia d'oro!
 New place: the Mountain!: {0}. Follow the golden trail!	Nuovo posto: la Montagna!: {0}. Segui la scia d'oro!
 New: the Show Ring is open!: {0}. Follow the golden trail!	Novità: il ring è aperto!: {0}. Segui la scia d'oro!

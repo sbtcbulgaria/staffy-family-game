@@ -114,7 +114,7 @@ Demo: make the dog hungry and needing to pee	Демо: кучето е глад�
 Cancel	Отказ
 Speed	Скорост
 Strength	Сила
-Agility	Аджилити
+Agility	Ловкост
 Confidence	Увереност
 Solo	Сам
 With people	С хора
@@ -451,7 +451,6 @@ Bosnia and Herzegovina	Босна и Херцеговина
 New Zealand	Нова Зеландия
 South Africa	Южна Африка
 at the Beach	на плажа
-at the Agility Yard	на аджилити площадката
 at the Farm	във фермата
 on the Mountain	в планината
 Champion age	Зряло куче
@@ -468,7 +467,6 @@ City chapter 2: Rush Hour	Град, глава 2: Час пик
 The Beach is open: take the Beach bus in the park	Плажът е отворен: хвани автобуса за плажа от парка
 Forest chapter 2: Fog	Гора, глава 2: Мъгла
 The National show	Националната изложба
-The Agility Yard, Jump and Fast legs level 3	Аджилити площадката, Скок и Бързи крака ниво 3
 Beach chapter 2: High Tide	Плаж, глава 2: Прилив
 Rain and snow in the daily missions	Дъжд и сняг в мисиите за деня
 The Farm is open	Фермата е отворена
@@ -508,7 +506,6 @@ Take the newspaper to the green door, 3 times	Занеси вестника до
 Find Bella's lost ball and bring it back	Намери изгубената топка на Bella и я върни
 Beach bus	Автобус плаж
 Shells, waves and buried treasure	Миди, вълни и заровено съкровище
-Agility Yard	Аджилити площадка
 Gates, bars, tunnels	Врати, препятствия, тунели
 Sheep, hens and a fox	Овце, кокошки и лисица
 Snow, snowballs, rescues	Сняг, снежни топки, спасяване
@@ -1025,7 +1022,7 @@ the BEACH BUS stop	спирката АВТОБУС ПЛАЖ
 the BEACH & MORE BUS stop	спирката АВТОБУС ПЛАЖ И ДРУГИ
 level {0} (you are level {1})	ниво {0} (ти си ниво {1})
 PARK BUS · MISSIONS	АВТОБУС ПАРК · МИСИИ
-AGILITY YARD	АДЖИЛИТИ
+NINJA PARK	НИНДЖА ПАРК
 Steal the sock from the washing line and hide it in your dog house	Открадни чорапа от простора и го скрий в къщичката си
 Dig in the flowerbed 3 times without being seen	Копай в цветната леха 3 пъти, без да те видят
 Sneak to the back door while the owner gardens	Промъкни се до задната врата, докато стопанинът работи в градината
@@ -1124,7 +1121,6 @@ Guard the hens for {0} seconds	Пази кокошките {0} секунди
 Find the lost puppy	Намери изгубеното кученце
 Dig up {0} buried {1}	Изкопай {0} заровени {1}
 Stay calm next to the treats for {0} seconds	Стой спокойно до лакомствата {0} секунди
-Hide and seek: find {0} {1}	Криеница: намери {0} {1}
 Cross {0} lanes of tractors	Пресечи {0} платна с трактори
 Snowballs! Cross {0} lanes	Снежни топки! Пресечи {0} пътеки
 Cross the street: {0} lanes	Пресечи улицата: {0} платна
@@ -1201,7 +1197,6 @@ Wrong door! This is No. {0}	Грешна врата! Това е № {0}
 🙂 Cool	Хладно
 ❄️ Cold	Студено
 Found you!	Намери ме!
-Found! {0}/{1}. Now your human hides again…	Намерен! {0}/{1}. Сега твоят човек пак се крие…
 🟢 He is washing the car	Мие колата
 🟡 He looks up… hide!	Поглежда… скрий се!
 🔴 He is looking around!	Оглежда се!
@@ -1772,58 +1767,7 @@ Your team is first!	Твоят отбор е първи!
 Keep playing, the others are right behind you!	Играй още, другите са точно зад теб!
 The points of all dogs from one country make its team.	Точките на всички кучета от една държава правят нейния отбор.
 Pop the balloons	Спукай балоните
-Run under a balloon and jump	Застани под балон и скочи
-Golden butterflies	Златни пеперуди
-Catch the butterflies, they fly away from you	Хвани пеперудите, те бягат от теб
-Staffy scores!	Гол на Стафи!
-Push the ball into the goal with your nose	Вкарай топката във вратата с нос
-The path of light	Пътят на светлината
-Run through all the rings of light	Мини през всички светещи кръгове
-Where is the mole?	Къде е къртицата?
-Be there before it hides again	Стигни, преди да се скрие пак
-A friend is hiding. Cold, warm or hot?	Приятел се е скрил. Студено, топло или горещо?
-Stop, thief!	Дръж крадеца!
-The hare has stolen a sock. Catch it!	Заекът открадна чорап. Хвани го!
-The living statue	Жива статуя
-Go into the ring and do not move, whatever happens	Влез в кръга и не мърдай, каквото и да стане
-The lost picnic	Изгубеният пикник
-Collect the sausages before they get cold	Събери наденичките, преди да изстинат
-The morning post	Сутрешната поща
-Bring the newspapers to the door of the house	Занеси вестниците до вратата на къщата
-The buried treasure	Заровеното съкровище
-Your nose knows where it is: cold, warm or hot?	Носът ти знае къде е: студено, топло или горещо?
-Falling stars	Падащи звезди
-Catch every star before it goes out	Хвани всяка звезда, преди да угасне
-The ducks ran away	Патетата избягаха
-Find all the rubber ducks	Намери всички гумени патета
 Zoomies!	Луди бягания!
-Run and run, do not stop	Тичай, тичай и не спирай
-Tennis balls everywhere	Тенис топки навсякъде
-Collect all the balls	Събери всички топки
-The sock hunter	Ловец на чорапи
-Find all the socks in the house	Намери всички чорапи вкъщи
-Crazy robot vacuum	Лудата прахосмукачка
-Catch the robot three times	Хвани робота три пъти
-The mouse in the house	Мишката вкъщи
-Slippers for my human	Чехли за моя човек
-Bring the slippers to the bed	Занеси чехлите до леглото
-Soap bubbles	Сапунени балони
-Run under a bubble and jump	Застани под балонче и скочи
-Where is my toy?	Къде ми е играчката?
-Cold, warm or hot?	Студено, топло или горещо?
-Do not wake my human	Не буди моя човек
-The red dot	Червената точка
-Catch the red dot, it jumps all the time	Хвани червената точка, тя все скача
-The birthday cake	Тортата за рождения ден
-Bring the cakes to the toys, the party starts!	Занеси тортите при играчките, купонът започва!
-Night run in the house	Нощно бягане вкъщи
-Mini missions	Мини мисии
-🐾 Mini missions	🐾 Мини мисии
-🐾 Mini missions today	🐾 Мини мисии за днес
-🐾 To the other mini missions	🐾 Към другите мини мисии
-🐾 Mini missions in the park and at home	🐾 Мини мисии в парка и вкъщи
-Mini mission: {0}	Мини мисия: {0}
-3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 в парка и 2 вкъщи. Утре ще са други. Всяка дава +15 точки и +5 кокала, а всичките заедно +40 точки и Връзка +5.
 Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Малки задачи в парка за всеки ден. Всяка дава +15 точки и +5 кокала, а всичките заедно +40 точки и Връзка +5.
 All of today is done! +40 points, Bond +5	Всичко за днес е готово! +40 точки, Връзка +5
 In the park	В парка
@@ -1832,17 +1776,6 @@ Go to the fridge in the kitchen and tap Today's list	Отиди до хлади�
 Go to the board with the sun and choose it	Отиди до таблото със слънцето и я избери
 Follow the golden trail to the board with the sun	Следвай златната диря до таблото със слънцето
 Time is up!	Времето свърши!
-🙂 Warm	🙂 Топло
-🔥 Hot!	🔥 Горещо!
-🎯 Here it is!	🎯 Тук е!
-Now to the blue ring	Сега към синия кръг
-You moved! Again from the start	Мръдна! Пак отначало
-Do not stop! Again from the start	Не спирай! Пак отначало
-🐦 Tweet!	🐦 Чик-чирик!
-🍖 It smells so good…	🍖 Мирише толкова хубаво…
-🎾 A ball rolls by…	🎾 Минава топка…
-🐈 Meow!	🐈 Мяу!
-You found me!	Намери ме!
 ☀️ Daily missions	☀️ Мисии за деня
 Daily missions: {0} of 5	Мисии за деня: {0} от 5
 5 new ones every day	5 нови всеки ден
@@ -1925,9 +1858,39 @@ Rings of light	Пръстени от светлина
 One heart, many tiles	Едно сърце, много плочки
 Rainbow rocket	Ракета по дъгата
 <b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Мисии за деня</b> (от ниво 4, на таблото със слънцето и в менюто): 5 малки игри всеки ден, всяка с изненада: турбо, огледало, гигант, мини, диско, стар филм, златна или едно сърце. Мини и петте и се отваря <b>съкровището на деня</b>. Идвай всеки ден: съкровището расте, а на всеки 7-ми ден в него има нещо от магазина.
-<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Мини мисии</b> (в менюто): всеки ден 3 в парка и 2 вкъщи, кратки, точно там, където си: балони, криеница, къртицата, изгубени чорапи, мишката и още много. Утре ще са други.
 Level {0} · {1}/{2} · {3}	Ниво {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> мина пътя от малко кученце до легенда. <b>Златният нашийник</b> е твой, а името ти е в <b>Залата на славата</b>.
+{0} points to level {1}	{0} точки до ниво {1}
+Settings	Настройки
+Dogs and teams	Кучета и отбори
+The Legends	Легендите
+Friends	Приятели
+🌐 Language:	🌐 Език:
+First steps	Първи стъпки
+Small tasks in the park for the first day. Each gives +15 points and +5 bones.	Малки задачи в парка за първия ден. Всяка дава +15 точки и +5 кокала.
+Race with Bruno	Състезание с Бруно
+Dog Ninja	Кучешка нинджа
+Frisbee	Фризби
+Flying Trampolines	Летящи батути
+Ninja Park	Нинджа парк
+at the Ninja Park	в Нинджа парка
+The Desert, Jump and Fast legs level 3	Пустинята, Скок и Бързи крака ниво 3
+The Ninja Park and the race through the rainbow rings	Нинджа паркът и състезанието през дъговите пръстени
+New place: the Ninja Park!	Ново място: Нинджа паркът!
+New place: the Desert!	Ново място: Пустинята!
+Desert	Пустинята
+Camel race, sliding down the dunes, the secret tomb and the three guards	Състезание с камили, спускане по дюните, тайната гробница и тримата пазачи
+Ninja, frisbee, trampolines	Нинджа, фризби, батути
+Sunny Morning	Слънчева сутрин
+Sunset	Залез
+Rescue Dog	Куче спасител
+Under the Ground	Под земята
+Hen House Night	Нощ в кокошарника
+The Avalanche	Лавината
+New place: the Ninja Park!: {0}	Ново място: Нинджа паркът!: {0}
+New place: the Desert!: {0}	Ново място: Пустинята!: {0}
+New place: the Ninja Park!: {0}. Follow the golden trail!	Ново място: Нинджа паркът!: {0}. Следвай златната следа!
+New place: the Desert!: {0}. Follow the golden trail!	Ново място: Пустинята!: {0}. Следвай златната следа!
 Yes, call me	Да, викайте ме
 No, thank you	Не, благодаря
 Judge: Mr. Ivanov	Съдия: Г-н Иванов
@@ -1953,7 +1916,6 @@ New place: the Lake!	Ново място: Езерото!
 New place: the City!	Ново място: Градът!
 New place: the Forest!	Ново място: Гората!
 New place: the Beach!	Ново място: Плажът!
-New place: the Agility Yard!	Ново място: Аджилити площадката!
 New place: the Farm!	Ново място: Фермата!
 New place: the Mountain!	Ново място: Планината!
 {0} mission	{0}, мисия
@@ -2004,7 +1966,6 @@ New place: the Lake!: {0}	Ново място: Езерото!: {0}
 New place: the City!: {0}	Ново място: Градът!: {0}
 New place: the Forest!: {0}	Ново място: Гората!: {0}
 New place: the Beach!: {0}	Ново място: Плажът!: {0}
-New place: the Agility Yard!: {0}	Ново място: Аджилити площадката!: {0}
 New place: the Farm!: {0}	Ново място: Фермата!: {0}
 New place: the Mountain!: {0}	Ново място: Планината!: {0}
 New: the Show Ring is open!: {0}	Ново: рингът е отворен!: {0}
@@ -2015,7 +1976,6 @@ New place: the Lake!: {0}. Follow the golden trail!	Ново място: Езе�
 New place: the City!: {0}. Follow the golden trail!	Ново място: Градът!: {0}. Следвай златната следа!
 New place: the Forest!: {0}. Follow the golden trail!	Ново място: Гората!: {0}. Следвай златната следа!
 New place: the Beach!: {0}. Follow the golden trail!	Ново място: Плажът!: {0}. Следвай златната следа!
-New place: the Agility Yard!: {0}. Follow the golden trail!	Ново място: Аджилити площадката!: {0}. Следвай златната следа!
 New place: the Farm!: {0}. Follow the golden trail!	Ново място: Фермата!: {0}. Следвай златната следа!
 New place: the Mountain!: {0}. Follow the golden trail!	Ново място: Планината!: {0}. Следвай златната следа!
 New: the Show Ring is open!: {0}. Follow the golden trail!	Ново: рингът е отворен!: {0}. Следвай златната следа!

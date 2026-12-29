@@ -460,7 +460,6 @@ Bosnia and Herzegovina	Bosnia și Herțegovina
 New Zealand	Noua Zeelandă
 South Africa	Africa de Sud
 at the Beach	pe plajă
-at the Agility Yard	la terenul de agility
 at the Farm	la fermă
 on the Mountain	pe munte
 Champion age	Câine matur
@@ -477,7 +476,6 @@ City chapter 2: Rush Hour	Oraș, capitolul 2: Oră de vârf
 The Beach is open: take the Beach bus in the park	Plaja e deschisă: ia autobuzul de plajă din parc
 Forest chapter 2: Fog	Pădure, capitolul 2: Ceață
 The National show	Expoziția națională
-The Agility Yard, Jump and Fast legs level 3	Terenul de agility, Săritură și Picioare iuți nivel 3
 Beach chapter 2: High Tide	Plajă, capitolul 2: Flux
 Rain and snow in the daily missions	Ploaie și ninsoare în misiunile zilnice
 The Farm is open	Ferma e deschisă
@@ -517,7 +515,6 @@ Take the newspaper to the green door, 3 times	Du ziarul la ușa verde, de 3 ori
 Find Bella's lost ball and bring it back	Găsește mingea pierdută a Bellei și adu-o înapoi
 Beach bus	Autobuz plajă
 Shells, waves and buried treasure	Scoici, valuri și comori îngropate
-Agility Yard	Teren de agility
 Gates, bars, tunnels	Porți, bare, tuneluri
 Sheep, hens and a fox	Oi, găini și o vulpe
 Snow, snowballs, rescues	Zăpadă, bulgări, salvări
@@ -1009,7 +1006,7 @@ the BEACH BUS stop	stația AUTOBUZ PLAJĂ
 the BEACH & MORE BUS stop	stația AUTOBUZ PLAJĂ ȘI ALTELE
 level {0} (you are level {1})	nivelul {0} (ai nivelul {1})
 PARK BUS · MISSIONS	AUTOBUZ PARC · MISIUNI
-AGILITY YARD	TEREN DE AGILITY
+NINJA PARK	PARCUL NINJA
 Steal the sock from the washing line and hide it in your dog house	Fură șoseta de pe sârmă și ascunde-o în cușca ta
 Dig in the flowerbed 3 times without being seen	Sapă în stratul de flori de 3 ori fără să fii văzut
 Sneak to the back door while the owner gardens	Strecoară-te la ușa din spate cât stăpânul grădinărește
@@ -1108,7 +1105,6 @@ Guard the hens for {0} seconds	Păzește găinile {0} secunde
 Find the lost puppy	Găsește cățelușul pierdut
 Dig up {0} buried {1}	Dezgroapă {0} {1}
 Stay calm next to the treats for {0} seconds	Stai liniștit lângă recompense {0} secunde
-Hide and seek: find {0} {1}	De-a v-ați ascunselea: găsește {0} {1}
 Cross {0} lanes of tractors	Traversează {0} benzi cu tractoare
 Snowballs! Cross {0} lanes	Bulgări de zăpadă! Traversează {0} benzi
 Cross the street: {0} lanes	Traversează strada: {0} benzi
@@ -1185,7 +1181,6 @@ Wrong door! This is No. {0}	Ușă greșită! Aici e nr. {0}
 🙂 Cool	Răcoros
 ❄️ Cold	Rece
 Found you!	M-ai găsit!
-Found! {0}/{1}. Now your human hides again…	Găsit! {0}/{1}. Acum omul tău se ascunde din nou…
 🟢 He is washing the car	Spală mașina
 🟡 He looks up… hide!	Ridică privirea… ascunde-te!
 🔴 He is looking around!	Se uită în jur!
@@ -1772,58 +1767,7 @@ Your team is first!	Echipa ta este prima!
 Keep playing, the others are right behind you!	Joacă mai departe, ceilalți sunt chiar în spatele tău!
 The points of all dogs from one country make its team.	Punctele tuturor câinilor dintr-o țară formează echipa ei.
 Pop the balloons	Sparge baloanele
-Run under a balloon and jump	Aleargă sub un balon și sari
-Golden butterflies	Fluturi aurii
-Catch the butterflies, they fly away from you	Prinde fluturii, ei zboară de tine
-Staffy scores!	Staffy marchează!
-Push the ball into the goal with your nose	Împinge mingea în poartă cu nasul
-The path of light	Drumul luminii
-Run through all the rings of light	Treci prin toate inelele de lumină
-Where is the mole?	Unde e cârtița?
-Be there before it hides again	Ajungi înainte să se ascundă iar
-A friend is hiding. Cold, warm or hot?	Un prieten s-a ascuns. Rece, cald sau fierbinte?
-Stop, thief!	Stai, hoțule!
-The hare has stolen a sock. Catch it!	Iepurele a furat o șosetă. Prinde-l!
-The living statue	Statuia vie
-Go into the ring and do not move, whatever happens	Intră în cerc și nu te mișca, orice s-ar întâmpla
-The lost picnic	Picnicul pierdut
-Collect the sausages before they get cold	Adună cârnații înainte să se răcească
-The morning post	Poșta de dimineață
-Bring the newspapers to the door of the house	Du ziarele la ușa casei
-The buried treasure	Comoara îngropată
-Your nose knows where it is: cold, warm or hot?	Nasul tău știe unde e: rece, cald sau fierbinte?
-Falling stars	Stele căzătoare
-Catch every star before it goes out	Prinde fiecare stea înainte să se stingă
-The ducks ran away	Rățuștele au fugit
-Find all the rubber ducks	Găsește toate rățuștele de cauciuc
 Zoomies!	Alergare nebună!
-Run and run, do not stop	Aleargă, aleargă, nu te opri
-Tennis balls everywhere	Mingi de tenis peste tot
-Collect all the balls	Adună toate mingile
-The sock hunter	Vânătorul de șosete
-Find all the socks in the house	Găsește toate șosetele din casă
-Crazy robot vacuum	Aspiratorul robot nebun
-Catch the robot three times	Prinde robotul de trei ori
-The mouse in the house	Șoarecele din casă
-Slippers for my human	Papuci pentru omul meu
-Bring the slippers to the bed	Du papucii la pat
-Soap bubbles	Baloane de săpun
-Run under a bubble and jump	Aleargă sub un balon de săpun și sari
-Where is my toy?	Unde e jucăria mea?
-Cold, warm or hot?	Rece, cald sau fierbinte?
-Do not wake my human	Nu-l trezi pe omul meu
-The red dot	Punctul roșu
-Catch the red dot, it jumps all the time	Prinde punctul roșu, sare mereu
-The birthday cake	Tortul aniversar
-Bring the cakes to the toys, the party starts!	Du torturile la jucării, începe petrecerea!
-Night run in the house	Alergare de noapte în casă
-Mini missions	Mini misiuni
-🐾 Mini missions	🐾 Mini misiuni
-🐾 Mini missions today	🐾 Mini misiunile de azi
-🐾 To the other mini missions	🐾 La celelalte mini misiuni
-🐾 Mini missions in the park and at home	🐾 Mini misiuni în parc și acasă
-Mini mission: {0}	Mini misiune: {0}
-3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 în parc și 2 acasă. Mâine vor fi altele. Fiecare dă +15 puncte și +5 oase, toate împreună +40 de puncte și Legătură +5.
 Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Sarcini mici în parc pentru fiecare zi. Fiecare dă +15 puncte și +5 oase, toate împreună +40 de puncte și Legătură +5.
 All of today is done! +40 points, Bond +5	Totul e gata pe azi! +40 de puncte, Legătură +5
 In the park	În parc
@@ -1832,17 +1776,6 @@ Go to the fridge in the kitchen and tap Today's list	Mergi la frigiderul din buc
 Go to the board with the sun and choose it	Mergi la panoul cu soare și alege-o
 Follow the golden trail to the board with the sun	Urmează dâra aurie până la panoul cu soare
 Time is up!	Timpul a expirat!
-🙂 Warm	🙂 Cald
-🔥 Hot!	🔥 Fierbinte!
-🎯 Here it is!	🎯 Aici e!
-Now to the blue ring	Acum la cercul albastru
-You moved! Again from the start	Te-ai mișcat! De la început
-Do not stop! Again from the start	Nu te opri! De la început
-🐦 Tweet!	🐦 Cip-cirip!
-🍖 It smells so good…	🍖 Miroase atât de bine…
-🎾 A ball rolls by…	🎾 Trece o minge…
-🐈 Meow!	🐈 Miau!
-You found me!	M-ai găsit!
 ☀️ Daily missions	☀️ Misiunile zilei
 Daily missions: {0} of 5	Misiunile zilei: {0} din 5
 5 new ones every day	5 noi în fiecare zi
@@ -1925,9 +1858,39 @@ Rings of light	Inele de lumină
 One heart, many tiles	O inimă, multe plăci
 Rainbow rocket	Racheta curcubeu
 <b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misiunile zilei</b> (de la nivelul 4, la panoul cu soare și în meniu): 5 jocuri mici în fiecare zi, fiecare cu o surpriză: turbo, oglindă, uriaș, mini, disco, film vechi, de aur sau o inimă. Termină-le pe toate 5 și se deschide <b>comoara zilei</b>. Vino în fiecare zi: comoara crește, iar în fiecare a 7-a zi are ceva din magazin.
-<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Mini misiuni</b> (în meniu): în fiecare zi 3 în parc și 2 acasă, scurte, chiar acolo unde ești: baloane, de-a v-ați ascunselea, cârtița, șosete pierdute, șoarecele și multe altele. Mâine vor fi altele.
 Level {0} · {1}/{2} · {3}	Nivelul {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> a ajuns din cățeluș mic o legendă. <b>Zgarda de aur</b> e a ta, iar numele tău e în <b>Sala celebrităților</b>.
+{0} points to level {1}	{0} puncte până la nivelul {1}
+Settings	Setări
+Dogs and teams	Câini și echipe
+The Legends	Legendele
+Friends	Prieteni
+🌐 Language:	🌐 Limba:
+First steps	Primii pași
+Small tasks in the park for the first day. Each gives +15 points and +5 bones.	Sarcini mici în parc pentru prima zi. Fiecare dă +15 puncte și +5 oase.
+Race with Bruno	Cursă cu Bruno
+Dog Ninja	Câinele ninja
+Frisbee	Frisbee
+Flying Trampolines	Trambuline zburătoare
+Ninja Park	Parcul Ninja
+at the Ninja Park	la Parcul Ninja
+The Desert, Jump and Fast legs level 3	Deșertul, Săritură și Picioare rapide nivel 3
+The Ninja Park and the race through the rainbow rings	Parcul Ninja și cursa prin inelele curcubeu
+New place: the Ninja Park!	Loc nou: Parcul Ninja!
+New place: the Desert!	Loc nou: Deșertul!
+Desert	Deșertul
+Camel race, sliding down the dunes, the secret tomb and the three guards	Cursă pe cămile, alunecare pe dune, mormântul secret și cei trei paznici
+Ninja, frisbee, trampolines	Ninja, frisbee, trambuline
+Sunny Morning	Dimineață însorită
+Sunset	Apus
+Rescue Dog	Câine salvamar
+Under the Ground	Sub pământ
+Hen House Night	Noapte la coteț
+The Avalanche	Avalanșa
+New place: the Ninja Park!: {0}	Loc nou: Parcul Ninja!: {0}
+New place: the Desert!: {0}	Loc nou: Deșertul!: {0}
+New place: the Ninja Park!: {0}. Follow the golden trail!	Loc nou: Parcul Ninja!: {0}. Urmează dâra de aur!
+New place: the Desert!: {0}. Follow the golden trail!	Loc nou: Deșertul!: {0}. Urmează dâra de aur!
 Yes, call me	Da, chemați-mă
 No, thank you	Nu, mulțumesc
 Judge: Mr. Ivanov	Arbitru: Dl Ivanov
@@ -1953,7 +1916,6 @@ New place: the Lake!	Loc nou: Lacul!
 New place: the City!	Loc nou: Orașul!
 New place: the Forest!	Loc nou: Pădurea!
 New place: the Beach!	Loc nou: Plaja!
-New place: the Agility Yard!	Loc nou: Terenul de agility!
 New place: the Farm!	Loc nou: Ferma!
 New place: the Mountain!	Loc nou: Muntele!
 {0} mission	{0}, misiune
@@ -2004,7 +1966,6 @@ New place: the Lake!: {0}	Loc nou: Lacul!: {0}
 New place: the City!: {0}	Loc nou: Orașul!: {0}
 New place: the Forest!: {0}	Loc nou: Pădurea!: {0}
 New place: the Beach!: {0}	Loc nou: Plaja!: {0}
-New place: the Agility Yard!: {0}	Loc nou: Terenul de agility!: {0}
 New place: the Farm!: {0}	Loc nou: Ferma!: {0}
 New place: the Mountain!: {0}	Loc nou: Muntele!: {0}
 New: the Show Ring is open!: {0}	Nou: ringul e deschis!: {0}
@@ -2015,7 +1976,6 @@ New place: the Lake!: {0}. Follow the golden trail!	Loc nou: Lacul!: {0}. Urmeaz
 New place: the City!: {0}. Follow the golden trail!	Loc nou: Orașul!: {0}. Urmează dâra de aur!
 New place: the Forest!: {0}. Follow the golden trail!	Loc nou: Pădurea!: {0}. Urmează dâra de aur!
 New place: the Beach!: {0}. Follow the golden trail!	Loc nou: Plaja!: {0}. Urmează dâra de aur!
-New place: the Agility Yard!: {0}. Follow the golden trail!	Loc nou: Terenul de agility!: {0}. Urmează dâra de aur!
 New place: the Farm!: {0}. Follow the golden trail!	Loc nou: Ferma!: {0}. Urmează dâra de aur!
 New place: the Mountain!: {0}. Follow the golden trail!	Loc nou: Muntele!: {0}. Urmează dâra de aur!
 New: the Show Ring is open!: {0}. Follow the golden trail!	Nou: ringul e deschis!: {0}. Urmează dâra de aur!

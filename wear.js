@@ -49,7 +49,7 @@ export function init(T,SG,ctx={}){
   set('coat',w.coat|0,()=>{const L=[sk(geo(w.coat==5?'dress':'coat'),cloth('coat',w.coat))];if(w.coat==8){const g=new T.Group();g.position.set(0,.03,.245);d.bn.chest.add(g);for(const s of[-1,1]){const o=mk(new T.ConeGeometry(.05,.1,4),S('#c8202c'),g,s*.045,0,0);o.rotation.set(0,0,s*Math.PI/2);o.scale.z=.5}mk(new T.SphereGeometry(.024,10,8),S('#a01822'),g);L.push(g)}return L});
   set('band',w.band|0,()=>[sk(geo('band'),cloth('band',w.band))]);
   set('scarf',w.scarf|0,()=>{const g=new T.Group();g.position.set(.12,-.1,.235);g.rotation.set(-.22,.25,.06);d.bn.chest.add(g);const m=cloth2(w.scarf);for(const[x,l,z]of[[0,.34,.02],[-.075,.26,-.005]]){const o=mk(new T.BoxGeometry(.085,l,.028),m,g,x,-l/2+.13,z);o.rotation.z=x?-.12:.05}return[sk(geo('scarf'),cloth('scarf',w.scarf)),g]});
-  set('glass',w.glass|0,()=>{const g=glasses(w.glass);g.scale.setScalar(1.1);g.position.set(0,w.glass==5?-.075:-.066,-.012);d.head.add(g);return[g]})}
+  set('glass',w.glass|0,()=>{const g=glasses(w.glass);g.scale.setScalar(1.1);g.position.set(0,w.glass==5?-.078:-.066,w.glass==5?-.108:-.084);d.head.add(g);return[g]})}
  const cloth2=i=>MAT['t'+i]||(MAT['t'+i]=new T.MeshStandardMaterial({map:tex('scarf'+i,SP[i]),roughness:.9}));
  return{dress,geo}}
 // online: four digits, one for each kind (band, scarf, glasses, clothes)

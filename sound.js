@@ -1,5 +1,6 @@
 // Animals, water, food and steps are real recordings (sounds.m4a, 80 KB, fetched after the first touch); tunes and buttons are made here.
 // Recordings: opengameart.org, all CC0 (free for any use): dog-growl, dog-grunt, meow, 6-short-water-splashes, 7-eating-crunches, fantozzis-footsteps-grasssand-stone; freesound.org, CC0: /s/795812 (bark of Gloria, a pit bull), /s/118965 (sniffing)
+// sounds2.m4a (wind, waves, engines, cannons, monsters), opengameart.org, all CC0: beach-ocean-waves, storm-arwen-2022, rain-long-thunder, ambient-bird-sounds, crickets-ambient-noise-loopable, 100-cc0-sfx, 100-cc0-sfx-2, 80-cc0-creature-sfx, racing-car-engine-sound-loops, steamboat-engine-sound, cc0-deep-monster-roar, chunky-explosion, battle-at-sea, swishes-sound-pack, sheep-baa, solo-seagull-sound-effects
 let A=null,OUT=null,NB=null,on=true,vib=true,last={},cur=0,curT=0;
 const now=()=>A.currentTime;
 // name: [start, length] in sounds.m4a. Some browsers add a short silence in front: SH is that shift, measured on the first bark
@@ -10,7 +11,7 @@ async function fetchRec(){try{const b=await(await fetch(globalThis.SOUNDS_URL||'
 function rec(k,t,v=1,rate=1,lp=0){if(!RB)return false;const[s,d]=REC[k],q=A.createBufferSource(),g=A.createGain();q.buffer=RB;q.playbackRate.value=rate;g.gain.value=v;q.connect(g);if(lp){const f=A.createBiquadFilter();f.type='lowpass';f.frequency.value=lp;g.connect(f);f.connect(OUT)}else g.connect(OUT);q.start(t,s+SH,d);return true}
 const any=(...L)=>L[Math.random()*L.length|0],vary=(r,w=.06)=>r*(1-w/2+Math.random()*w),size=p=>1+((p||1)-1)*.55;
 function make(){if(A)return;const C=window.AudioContext||window.webkitAudioContext;if(!C)return;A=new C();OUT=A.createGain();OUT.gain.value=.55;const c=A.createDynamicsCompressor();OUT.connect(c);c.connect(A.destination);
- NB=A.createBuffer(1,A.sampleRate,A.sampleRate);const d=NB.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;fetchRec()}
+ NB=A.createBuffer(1,A.sampleRate,A.sampleRate);const d=NB.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;fetchRec();if(AMBL.length){fetch2();ambGo()}}
 // browsers allow sound only after a touch; iPhone can stop it again after a call or when the app was away
 function wake(){if(!on)return;make();if(A&&A.state!='running'&&!document.hidden)A.resume().catch(()=>{})}
 for(const e of['pointerdown','touchend','click','keydown'])addEventListener(e,wake,{passive:true,capture:true});
@@ -54,14 +55,44 @@ const S={
  dig:[2,()=>[0,.17,.34,.51,.68].forEach((t,i)=>rec('step'+(i%4+1),now()+t,.55,vary(.85,.15),2600)||noise(now()+t,.12,.2,'bandpass',800,.8,400))],
  pull:[3,()=>rec('huff',now(),.55,vary(1.05,.15))||voice(now(),120,100,.16,.3,30),8],
  msg:[3,()=>seq([880,1175],.08,.15,.1)],
+ whistle:[4,()=>{for(const f of[740,880,1108])tone(f,now(),.75,.055,'triangle',f*.985);noise(now(),.75,.03,'bandpass',2400,1)}],
+ air:[2,()=>noise(now(),.32,.16,'bandpass',500,.8,1500,.07)],
+ fall:[3,()=>tone(620,now(),.5,.1,'triangle',160)],
+ tick:[1,()=>tone(1500,now(),.03,.05,'square')],
+ drip:[1,()=>tone(900,now(),.09,.05,'sine',1500)],
+ zap:[3,()=>{tone(1400,now(),.16,.07,'sawtooth',220)}],
  horn:[4,()=>{tone(392,now(),.4,.12,'square');tone(494,now(),.4,.12,'square')}]};
 export function play(k,o){const s=S[k];if(!s)return;const t=performance.now();if(k!='step'){if(t-curT<90&&s[0]<cur)return;if(t-(last[k]||-1e9)<(k=='splash'?2500:70))return;last[k]=t;cur=s[0];curT=t;log.push(k);if(log.length>200)log.shift()}
  if(vib&&s[2]&&navigator.vibrate)try{navigator.vibrate(s[2])}catch(e){}
  if(!on||!A||A.state!='running')return;try{s[1](o)}catch(e){}}
 export const log=[],canVibrate=()=>!!navigator.vibrate&&/Mobi|Android/i.test(navigator.userAgent),state=()=>A?A.state:'none';
-export function set(s,v){on=!!s;vib=!!v;if(OUT)OUT.gain.value=on?.55:0;if(on)wake()}
+export function set(s,v){on=!!s;vib=!!v;if(OUT)OUT.gain.value=on?.55:0;if(on)wake();ambGoLater()}
 // the game says what happened in English: the sound is chosen from that text
 const RULES=[[/^Level \d/,'level'],[/^✓|All five tasks/,'task'],[/Golden bone|All 15 stars/,'gold'],[/^\+1 bone|^\+\d+ .*bones/,'bone'],[/Splash! He hosed|washed you back/,'bad'],[/Splash/,'splash'],[/^GRRR/,'growl'],[/fox runs away/,'bark'],[/Meow|Meeow/,'meow'],[/^Beep/,'horn'],
  [/[Bb]ack to the start|^Missed|^Miss!|^Wrong|^Slipped|Knocked|Too much bait|dropped it|Distracted|^Pinch|Jumped on the tunnel|took a hen|bus left|−3 seconds|Meh-eh|hosed|cried|No internet|^🔒|backs down this time/,'bad'],
  [/^Fetch/,'bark'],[/^Zzz/,'sleep'],[/^Pull!/,'pull'],[/^Get ready/,'count'],[/Good dog|Nice jump|Through the tunnel|^Good|Perfect|Clear|^Got |^Found|Delivered|^Safe|^Caught|^Dug|^Lick|friend now|Good to see|Zoomies|Rested|marked|Bought|^Learned|You found|Speed|backs down|in the pen|Walk done|Smooth|Nice and close|Sent|Sheep/,'good']];
 export function forText(t){for(const[r,k]of RULES)if(r.test(t)){play(k);return}}
+
+const ambGoLater=()=>{if(!A)return;on?ambGo():ambStop()};
+/* ---- the second file: places and big games. It comes only when a place asks for it ---- */
+const R2={"waves":[0.06,3.2,1],"wind":[3.46,6,1],"rain":[9.66,5,1],"birds":[14.86,9,1],"crick":[24.06,4,1],"river":[28.26,4,1],"road":[32.46,5,1],"eng":[37.66,0.6025,1],"steam":[38.4625,4,1],"mach":[42.6625,3,1],"thund":[45.8025,3],"roar":[48.8825,2.6],"roar2":[51.5625,0.2627],"roar3":[51.9053,0.9507],"howl":[52.936,0.4929],"boom":[53.5089,1.8],"cannon":[55.3889,1.3883],"hit1":[56.8573,0.1752],"hit2":[57.1125,0.1224],"wood":[57.3149,0.1999],"metal":[57.5948,0.4737],"glass":[58.1485,0.2688],"stone":[58.4973,0.3495],"spring":[58.9268,0.4987],"plop":[59.5055,0.0516],"bell":[59.6371,0.9515],"gong":[60.6686,1.1051],"door":[61.8537,0.293],"box":[62.2267,0.275],"sw1":[62.5817,0.0897],"sw2":[62.7514,0.0806],"sw3":[62.912,0.1073],"splash":[63.0993,0.5259],"ghost":[63.7052,0.2493],"cute":[64.0345,0.5],"baa":[64.6145,0.7866],"gull":[65.4811,2],"wet":[67.5611,0.2251],"wstep":[67.8662,0.185],"mstep":[68.1311,0.3997]};
+let B2=null,S2=0,ask2=0;
+async function fetch2(){if(ask2||!A)return;ask2=1;try{const b=await(await fetch((globalThis.SOUNDS_URL||'./sounds.m4a').replace('sounds.m4a','sounds2.m4a'))).arrayBuffer();const x=await new Promise((y,n)=>{const p=A.decodeAudioData(b,y,n);if(p&&p.catch)p.catch(n)});
+ // the shift of this browser, measured on the thunder's neighbour: the first loud sample after the silence before the cannon
+ const d=x.getChannelData(0),r=x.sampleRate,a=(R2.cannon[0]-.07)*r|0;let i=a;while(i<a+r*.4&&Math.abs(d[i])<.03)i++;S2=Math.max(0,Math.min(.1,i/r-R2.cannon[0]));B2=x;ambGo()}catch(e){ask2=0}}
+// one recording of the second file: loudness, speed, left/right (-1..1), muffled below, later by
+export function fx(k,v=1,rate=1,pan=0,lp=0,late=0){if(!on||!A||A.state!='running'||!B2||!R2[k])return false;const t=performance.now();if(t-(last['2'+k]||-1e9)<60)return true;last['2'+k]=t;log.push(k);if(log.length>200)log.shift();
+ const[s,d]=R2[k],q=A.createBufferSource(),g=A.createGain();q.buffer=B2;q.playbackRate.value=rate;g.gain.value=v;let e=q;if(lp){const f=A.createBiquadFilter();f.type='lowpass';f.frequency.value=lp;e.connect(f);e=f}e.connect(g);if(pan&&A.createStereoPanner){const p=A.createStereoPanner();p.pan.value=Math.max(-1,Math.min(1,pan));g.connect(p);p.connect(OUT)}else g.connect(OUT);q.start(now()+late,s+S2,d);return true}
+// the air of a place: [[name, loudness, speed, muffled below], …]; a new list fades the old one out
+let AMB=[],AMBL=[],AMBK='';
+function ambStop(){for(const a of AMB)try{a.g.gain.cancelScheduledValues(now());a.g.gain.setTargetAtTime(0,now(),.25);a.q.stop(now()+1.4)}catch(e){}AMB=[]}
+function ambGo(){if(!A||!on)return;ambStop();for(const[k,v,r=1,lp]of AMBL){const q=A.createBufferSource(),g=A.createGain();if(k=='crowd'){q.buffer=NB;q.loop=true;const f=A.createBiquadFilter(),l=A.createOscillator(),lg=A.createGain();f.type='bandpass';f.frequency.value=620;f.Q.value=.7;l.frequency.value=.23;lg.gain.value=v*.35;l.connect(lg);lg.connect(g.gain);l.start();q.connect(f);f.connect(g)}else{if(!B2||!R2[k]){q.disconnect();continue}const[s,d]=R2[k];q.buffer=B2;q.loop=true;q.loopStart=s+S2;q.loopEnd=s+S2+d;let e=q;if(lp){const f=A.createBiquadFilter();f.type='lowpass';f.frequency.value=lp;q.connect(f);e=f}e.connect(g)}
+ q.playbackRate.value=r;g.gain.value=0;g.gain.setTargetAtTime(v,now(),.6);g.connect(OUT);k=='crowd'||!R2[k]?q.start():q.start(0,R2[k][0]+S2);AMB.push({q,g,k,v,r})}}
+export function amb(L){const k=JSON.stringify(L||[]);if(k==AMBK)return;AMBK=k;AMBL=L||[];if(AMBL.length)fetch2();ambGo()}
+// an engine or the wind follows the speed: loudness and speed of one sound of the air (1 = as given)
+export function ambSet(k,vol=1,rate=1){const a=AMB.find(a=>a.k==k);if(a){a.g.gain.setTargetAtTime(a.v*vol,now(),.12);a.q.playbackRate.setTargetAtTime(a.r*rate,now(),.12)}}
+// loud people: the win on a stadium
+export function cheer(v=.5,d=1.6){if(!on||!A||A.state!='running')return;noise(now(),d,v*.5,'bandpass',760,.6,980,.18);noise(now()+.15,d*.8,v*.3,'bandpass',1500,.8,1250,.25)}
+export const yelp=(p=1)=>{if(!on||!A||A.state!='running')return;log.push('yelp');rec('bark2',now(),.5,vary(1.75*size(p)),2600)||voice(now(),900,520,.16,.2)};
+export const barkAt=(v=1,pan=0,r=1)=>{if(!on||!A||A.state!='running'||!RB)return;log.push('bark');const[s,d]=REC[any('bark1','bark2','bark3','bark4')],q=A.createBufferSource(),g=A.createGain();q.buffer=RB;q.playbackRate.value=r;g.gain.value=v;q.connect(g);if(A.createStereoPanner){const p=A.createStereoPanner();p.pan.value=Math.max(-1,Math.min(1,pan));g.connect(p);p.connect(OUT)}else g.connect(OUT);q.start(0,s+SH,d)};
+export const ambient=()=>AMB.map(a=>a.k),ready2=()=>!!B2;
