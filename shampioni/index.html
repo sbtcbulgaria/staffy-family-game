@@ -14,7 +14,7 @@
 <div id="lv" class="off"></div>
 <div id="menu"><h1>👑</h1><p id="ld">…</p></div>
 <script>/* what broke in the big games: technical facts only, same list as in the park, which sends it. A game that the phone closed by itself is found at the next start */
-(function(){var V='29.12-3',K='staffy3d-log',O='champ-on',n=0,seen={},q=new URLSearchParams(location.search),t0=Date.now();
+(function(){var V='29.12-4',K='staffy3d-log',O='champ-on',n=0,seen={},q=new URLSearchParams(location.search),t0=Date.now();
 function w(){var g='';try{g=__c.W().name+(__c.W().st=='end'?' end':'')}catch(e){g='loading'}return'big '+(q.get('go')||'')+(window.__lv||'')+' '+g}
 function add(k,m,at,f){m=String(m||'-').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);if(seen[k+m]||n>7)return;seen[k+m]=1;n++;try{var Q=JSON.parse(localStorage.getItem(K))||[];Q.push({k:k,m:m||'-',w:(at||w()).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});localStorage.setItem(K,JSON.stringify(Q.slice(-20)))}catch(e){}}
 window.LOGB=add;addEventListener('error',function(e){if(e.message)add('error',e.message+' :'+(e.lineno||0)+':'+(e.colno||0)+' '+(e.error&&e.error.stack||'').split('\n').slice(0,4).join(' < '))});
