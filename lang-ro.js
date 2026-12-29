@@ -598,7 +598,6 @@ Park (everyone)	Parc (toți)
 ← All chats	Toate chaturile
 Everyone in the park sees this. You write as <b>{0}</b>.	Toți cei din parc văd asta. Scrii ca <b>{0}</b>.
 📷 Photo	Poză
-Say hi	Salută
 📷 (old photo)	(poză veche)
 The phone memory is full: the photo was not kept	Memoria telefonului e plină: poza nu s-a păstrat
 So cute! :love:	Ce drăguț! :love:
@@ -1623,6 +1622,312 @@ Focus +{0}	Concentrare +{0}
 The Airport	Aeroportul
 Fly a plane, run on the wings, save the bags, dive from the sky	Pilotează un avion, aleargă pe aripi, salvează valizele, sari din cer
 The Airport opens. Legend chapters with gold stars in every place	Aeroportul se deschide. Capitole legendare cu stele de aur în fiecare loc
+Opens at level 27	Se deschide la nivelul 27
+🌳 In the park	🌳 În parc
+Nine levels with three sports, or play with people who are online.	Nouă niveluri cu trei sporturi, sau joacă cu oameni online.
+Play the levels	Joacă nivelurile
+<b>Your dog grows:</b> {0}. The title <b>Champion</b> itself is won at the World Show.	<b>Câinele tău crește:</b> {0}. Titlul de <b>Campion</b> se câștigă la World Show.
+<b>⟳</b> turns the view. Sniff also turns it towards where you need to go, and a yellow arrow at the edge of the screen points there.	<b>⟳</b> rotește imaginea. Și Adulmecă o rotește spre locul unde trebuie să mergi, iar o săgeată galbenă de la marginea ecranului arată direcția.
+<b>Needs:</b> 🍖 food (red bowl), 💧 water (blue bowl), 🌳 pee (outside, at a tree), 💤 sleep (the bed), 🎾 fun (toys or other dogs). They go down slowly, even when the game is closed. Your dog never gets sick, it is only sad and weaker in the ring.	<b>Nevoi:</b> 🍖 mâncare (bolul roșu), 💧 apă (bolul albastru), 🌳 pipi (afară, la un copac), 💤 somn (patul), 🎾 distracție (jucării sau alți câini). Scad încet, chiar și când jocul e închis. Câinele tău nu se îmbolnăvește niciodată, e doar trist și mai slab în ring.
+Close view	Vedere de aproape
+Far view: the whole area	Vedere de departe: toată zona
+Normal view	Vedere normală
+The same missions as in the 2D version: stars, chapters, daily missions and golden bones.	Aceleași misiuni ca în versiunea 2D: stele, capitole, misiuni zilnice și oase de aur.
+The game for people who love Staffordshire bull terriers. It is <b>by invitation only</b>: a friend sends you a link with a code.	Jocul pentru cei care iubesc Staffordshire bull terrierii. Se intră <b>doar cu invitație</b>: un prieten îți trimite un link cu un cod.
+You need an invite code.	Ai nevoie de un cod de invitație.
+It is <b>by invitation only</b>: a friend sends you a link with a code.	Se intră <b>doar cu invitație</b>: un prieten îți trimite un link cu un cod.
+I have an invite code	Am un cod de invitație
+Loading your invites… (you need internet)	Se încarcă invitațiile tale… (ai nevoie de internet)
+Your friend joined ✓	Prietenul tău a intrat ✓
+Link copied. Waiting for your friend	Link copiat. Așteptăm prietenul tău
+Free invite	Invitație liberă
+Copy again	Copiază din nou
+Copy link	Copiază linkul
+➕ New invite link (club admin)	➕ Link nou de invitație (admin club)
+The game is by invitation only. You have <b>3 invites</b>. Send a link: your friend opens it and installs the game. Every new player gets 3 invites too. Each code works for one person.	Jocul e doar cu invitație. Ai <b>3 invitații</b>. Trimite un link: prietenul tău îl deschide și instalează jocul. Și fiecare jucător nou primește 3 invitații. Fiecare cod e valabil pentru o persoană.
+In the full game you log in with <b>Google or your email</b>. Your dog is kept on the server, so you can log out, change phones and log in again: nothing is lost.	În jocul complet intri cu <b>Google sau emailul tău</b>. Câinele tău e păstrat pe server: poți ieși, schimba telefonul și intra din nou fără să pierzi nimic.
+In this demo the dog lives only on this phone. Logging out here <b>deletes the demo dog</b>.	În acest demo câinele trăiește doar pe acest telefon. Dacă ieși, <b>câinele demo se șterge</b>.
+Log out and delete the demo dog	Ieși și șterge câinele demo
+Invite link copied:	Link de invitație copiat:
+Your invite link	Linkul tău de invitație
+Code: <b>{1}</b>. Your friend can also type the code at the start of the game.	Cod: <b>{1}</b>. Prietenul tău îl poate scrie și la începutul jocului.
+🐾 All places in order	🐾 Toate locurile în ordine
+Follow the road: the places open one by one as your level grows.	Urmează drumul: locurile se deschid pe rând, pe măsură ce crești în nivel.
+Judges, titles and the World Show	Judecători, titluri și Expoziția mondială
+Today {0}/{1} · Golden bones {2}/3	Azi {0}/{1} · Oase de aur {2}/3
+⭐ is where to go now · the yellow arrow is {0}.	⭐ e locul unde să mergi acum · săgeata galbenă este {0}.
+Golden bones {0}/3	Oase de aur {0}/3
+Say hi	Salută
+{0} says hi to {1}. What now?	{0} îl salută pe {1}. Și acum?
+🌳 The park is big. Go near another dog and press <b>Say hi</b> to sniff, play or growl.	🌳 Parcul e mare. Apropie-te de alt câine și apasă <b>Salută</b> ca să adulmeci, să te joci sau să mârâi.
+<b>Other dogs:</b> go near one and press Say hi: Sniff, Play or Growl. Tap a dog to see its card and send it a message.	<b>Alți câini:</b> apropie-te și apasă Salută: Adulmecă, Joacă-te sau Mârâie. Atinge un câine ca să-i vezi fișa și să-i scrii.
+Always open	Mereu deschis
+🎉 Always open	🎉 Mereu deschis
+The National Circuit is open for you now.	Circuitul național este deschis acum pentru tine.
+The World Show is open for you now.	Expoziția mondială este deschisă acum pentru tine.
+The Lake is open	Lacul este deschis
+The Forest is open	Pădurea este deschisă
+The Sports Arena, the Show Ring and Bone Drop are open from the first day. There your dog collects skills and points.	Arena sportivă, Ringul și Ploaia de oase sunt deschise din prima zi. Acolo câinele tău adună abilități și puncte.
+Every other place is locked until you reach its level. Points come from games, missions, care and today's list.	Orice alt loc este închis până ajungi la nivelul lui. Punctele vin din jocuri, misiuni, îngrijire și lista de azi.
+<b>Levels in a place:</b> they go from easy to hard. Win one and the next one opens. The stars show how well you did.	<b>Niveluri într-un loc:</b> merg de la ușor la greu. Câștigă unul și se deschide următorul. Stelele arată cât de bine te-ai descurcat.
+<b>In the games:</b> the joystick is at the bottom left, the jump button is at the bottom right, and the small arrow at the top left takes you back to the park.	<b>În jocuri:</b> joystickul este în stânga jos, săritura în dreapta jos, iar săgeata mică din stânga sus te duce înapoi în parc.
+<b>Train your dog</b> (in the Map): the skills open with the level. Swim comes by itself at level 3 for the Lake and the Beach, Track at level 9 for the Forest. Big jump, Fast legs and Dig cost bones.	<b>Antrenează câinele</b> (în Hartă): abilitățile se deschid cu nivelul. Înotul vine singur la nivelul 3 pentru Lac și Plajă, Urmărirea la nivelul 9 pentru Pădure. Săritura mare, Picioare iuți și Sapă costă oase.
+<b>Champion 👑:</b> win the City shows, then the National Circuit, then Best in Show at the World Show. Your dog gets a crown, and the Lost Temple and the Black Gate open.	<b>Campion 👑:</b> câștigă expozițiile din oraș, apoi Circuitul național, apoi Best in Show la Expoziția mondială. Câinele primește o coroană și se deschid Templul pierdut și Poarta Neagră.
+<b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Joc cu oameni:</b> Arena sportivă, Ringul și jocurile cu un prieten sunt pentru până la 5 câini online.
+Your dog can swim in the Lake and at the Beach	Câinele poate înota în Lac și la Plajă
+Your dog sees paw prints in the Forest	Câinele vede urmele de labe în Pădure
+Follow the golden trail and press the green button	Urmează dâra de aur și apasă butonul verde
+Open the Map and tap the boss	Deschide Harta și apasă pe boss
+You are a Champion: this place is open for you now	Ești Campion: locul acesta este deschis acum pentru tine
+Collect points in the Sports Arena, the Show Ring and Bone Drop	Adună puncte la Arena sportivă, Ring și Ploaia de oase
+{0}: opens at level {1}	{0}: se deschide la nivelul {1}
+🗺️ The Sports Arena, the Show Ring and Bone Drop are always open. All other places open one by one with your level: see the <b>Map</b>.	🗺️ Arena sportivă, Ringul și Ploaia de oase sunt mereu deschise. Celelalte locuri se deschid pe rând, cu nivelul tău: vezi <b>Harta</b>.
+{0} · chapter {1}	{0} · capitolul {1}
+What do we play?	Ce jucăm?
+Chase	Prinselea
+Catch, then run away	Prinde, apoi fugi
+Who is stronger	Cine e mai puternic
+Steal the bone	Fură osul
+First to bring 2 bones	Primul cu 2 oase
+← Back	← Înapoi
+Sprint	Sprint
+Catch {0}!	Prinde-l pe {0}!
+Bring the golden bone to your green circle!	Du osul de aur în cercul tău verde!
+Got you! Now {0} chases you	L-ai prins! Acum {0} te aleargă
+Too fast! Now {0} chases you	Prea rapid! Acum {0} te aleargă
+{0} took the bone!	{0} a luat osul!
+You took it! Run home!	L-ai luat! Fugi la cerc!
+Run after the other dog. The green button is a sprint	Aleargă după celălalt câine. Butonul verde este sprint
+Take the golden bone and run to your green circle	Ia osul de aur și fugi la cercul tău verde
+Catch {0}! {1} s	Prinde-l pe {0}! {1} s
+The green button is a sprint	Butonul verde este sprint
+Run away! {0} s	Fugi! {0} s
+Turn sharply, sprint, or jump over	Virează brusc, sprintează sau sari
+Run home! {0} : {1} · {2} s	Fugi la cerc! {0} : {1} · {2} s
+To your green circle	Spre cercul tău verde
+Take the bone back! {0} : {1} · {2} s	Ia osul înapoi! {0} : {1} · {2} s
+Touch the other dog	Atinge celălalt câine
+Get the bone! {0} : {1} · {2} s	Ia osul! {0} : {1} · {2} s
+A draw! 🤝	Egalitate! 🤝
+You caught the other dog ✓	Ai prins celălalt câine ✓
+The other dog was faster	Celălalt câine a fost mai rapid
+You got away ✓	Ai scăpat ✓
+You were caught	Ai fost prins
+You caught the other dog ✓ · You got away ✓	Ai prins celălalt câine ✓ · Ai scăpat ✓
+You caught the other dog ✓ · You were caught	Ai prins celălalt câine ✓ · Ai fost prins
+The other dog was faster · You got away ✓	Celălalt câine a fost mai rapid · Ai scăpat ✓
+The other dog was faster · You were caught	Celălalt câine a fost mai rapid · Ai fost prins
+Speed +1	Viteză +1
+Agility +1	Agility +1
+Perfect growl! 💥	Mârâit perfect! 💥
+{0} in a row! 🔥	{0} la rând! 🔥
+GRRRRR!!!	GRRRRR!!!
+Collars	Zgărzi
+Bandanas	Bandane
+Scarves	Fulare
+Glasses	Ochelari
+Clothes	Haine
+Tap something to try it on	Apasă pe ceva ca să-l probezi
+Buy for {0} 🦴	Cumpără cu {0} 🦴
+You need {0} 🦴	Îți trebuie {0} 🦴
+Wearing ✓	Purtat ✓
+Turn	Rotește
+Pink collar	Zgardă roz
+Spiked collar	Zgardă cu ținte
+Pearls	Perle
+Gold chain	Lanț de aur
+Dotted bandana	Bandană cu buline
+Cowboy bandana	Bandană de cowboy
+Bandana with paws	Bandană cu lăbuțe
+Checked bandana	Bandană în carouri
+Camouflage bandana	Bandană camuflaj
+Red scarf	Fular roșu
+Striped scarf	Fular în dungi
+Grey wool scarf	Fular gri de lână
+Green and gold scarf	Fular verde cu auriu
+Pink scarf	Fular roz
+Rainbow scarf	Fular curcubeu
+Black sunglasses	Ochelari de soare negri
+Round glasses	Ochelari rotunzi
+Heart glasses	Ochelari inimă
+Star glasses	Ochelari stea
+Ski goggles	Ochelari de schi
+Smart glasses	Ochelari de tocilar
+Sailor shirt	Tricou de marinar
+Team shirt	Tricou de echipă
+Leather jacket	Geacă de piele
+Raincoat	Pelerină de ploaie
+Pink dress	Rochie roz
+Superhero suit	Costum de supererou
+Camouflage vest	Vestă camuflaj
+Tuxedo	Smoking
+Winter sweater	Pulover de iarnă
+you	tu
+your team	echipa ta
+Your place	Locul tău
+The place of your team	Locul echipei tale
+You are first!	Ești pe primul loc!
+Your team is first!	Echipa ta este prima!
+{0} points to pass	{0} puncte ca să depășești pe
+Keep playing, the others are right behind you!	Joacă mai departe, ceilalți sunt chiar în spatele tău!
+The points of all dogs from one country make its team.	Punctele tuturor câinilor dintr-o țară formează echipa ei.
+Pop the balloons	Sparge baloanele
+Run under a balloon and jump	Aleargă sub un balon și sari
+Golden butterflies	Fluturi aurii
+Catch the butterflies, they fly away from you	Prinde fluturii, ei zboară de tine
+Staffy scores!	Staffy marchează!
+Push the ball into the goal with your nose	Împinge mingea în poartă cu nasul
+The path of light	Drumul luminii
+Run through all the rings of light	Treci prin toate inelele de lumină
+Where is the mole?	Unde e cârtița?
+Be there before it hides again	Ajungi înainte să se ascundă iar
+A friend is hiding. Cold, warm or hot?	Un prieten s-a ascuns. Rece, cald sau fierbinte?
+Stop, thief!	Stai, hoțule!
+The hare has stolen a sock. Catch it!	Iepurele a furat o șosetă. Prinde-l!
+The living statue	Statuia vie
+Go into the ring and do not move, whatever happens	Intră în cerc și nu te mișca, orice s-ar întâmpla
+The lost picnic	Picnicul pierdut
+Collect the sausages before they get cold	Adună cârnații înainte să se răcească
+The morning post	Poșta de dimineață
+Bring the newspapers to the door of the house	Du ziarele la ușa casei
+The buried treasure	Comoara îngropată
+Your nose knows where it is: cold, warm or hot?	Nasul tău știe unde e: rece, cald sau fierbinte?
+Falling stars	Stele căzătoare
+Catch every star before it goes out	Prinde fiecare stea înainte să se stingă
+The ducks ran away	Rățuștele au fugit
+Find all the rubber ducks	Găsește toate rățuștele de cauciuc
+Zoomies!	Alergare nebună!
+Run and run, do not stop	Aleargă, aleargă, nu te opri
+Tennis balls everywhere	Mingi de tenis peste tot
+Collect all the balls	Adună toate mingile
+The sock hunter	Vânătorul de șosete
+Find all the socks in the house	Găsește toate șosetele din casă
+Crazy robot vacuum	Aspiratorul robot nebun
+Catch the robot three times	Prinde robotul de trei ori
+The mouse in the house	Șoarecele din casă
+Slippers for my human	Papuci pentru omul meu
+Bring the slippers to the bed	Du papucii la pat
+Soap bubbles	Baloane de săpun
+Run under a bubble and jump	Aleargă sub un balon de săpun și sari
+Where is my toy?	Unde e jucăria mea?
+Cold, warm or hot?	Rece, cald sau fierbinte?
+Do not wake my human	Nu-l trezi pe omul meu
+The red dot	Punctul roșu
+Catch the red dot, it jumps all the time	Prinde punctul roșu, sare mereu
+The birthday cake	Tortul aniversar
+Bring the cakes to the toys, the party starts!	Du torturile la jucării, începe petrecerea!
+Night run in the house	Alergare de noapte în casă
+Mini missions	Mini misiuni
+🐾 Mini missions	🐾 Mini misiuni
+🐾 Mini missions today	🐾 Mini misiunile de azi
+🐾 To the other mini missions	🐾 La celelalte mini misiuni
+🐾 Mini missions in the park and at home	🐾 Mini misiuni în parc și acasă
+Mini mission: {0}	Mini misiune: {0}
+3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 în parc și 2 acasă. Mâine vor fi altele. Fiecare dă +15 puncte și +5 oase, toate împreună +40 de puncte și Legătură +5.
+Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Sarcini mici în parc pentru fiecare zi. Fiecare dă +15 puncte și +5 oase, toate împreună +40 de puncte și Legătură +5.
+All of today is done! +40 points, Bond +5	Totul e gata pe azi! +40 de puncte, Legătură +5
+In the park	În parc
+At home	Acasă
+Go to the fridge in the kitchen and tap Today's list	Mergi la frigiderul din bucătărie și apasă lista de azi
+Go to the board with the sun and choose it	Mergi la panoul cu soare și alege-o
+Follow the golden trail to the board with the sun	Urmează dâra aurie până la panoul cu soare
+Time is up!	Timpul a expirat!
+🙂 Warm	🙂 Cald
+🔥 Hot!	🔥 Fierbinte!
+🎯 Here it is!	🎯 Aici e!
+Now to the blue ring	Acum la cercul albastru
+You moved! Again from the start	Te-ai mișcat! De la început
+Do not stop! Again from the start	Nu te opri! De la început
+🐦 Tweet!	🐦 Cip-cirip!
+🍖 It smells so good…	🍖 Miroase atât de bine…
+🎾 A ball rolls by…	🎾 Trece o minge…
+🐈 Meow!	🐈 Miau!
+You found me!	M-ai găsit!
+☀️ Daily missions	☀️ Misiunile zilei
+Daily missions: {0} of 5	Misiunile zilei: {0} din 5
+5 new ones every day	5 noi în fiecare zi
+5 small games with a surprise. Tomorrow there are 5 new ones.	5 jocuri mici cu surpriză. Mâine vor fi 5 noi.
+The treasure of the day	Comoara zilei
+The treasure is yours!	Comoara e a ta!
+Come back tomorrow	Revino mâine
+Tap to open it!	Apasă ca s-o deschizi!
+Finish all 5 missions to open it	Termină toate cele 5 misiuni ca s-o deschizi
+🔥 Days in a row. Every day the treasure is bigger, and on every 7th day there is something from the shop in it.	🔥 Zile la rând. În fiecare zi comoara crește, iar în fiecare a 7-a zi are ceva din magazin.
+🔥 Days in a row: {0}	🔥 Zile la rând: {0}
+The gift waits for you in the shop, in your things.	Cadoul te așteaptă în magazin, la lucrurile tale.
+The treasure of the daily missions	Comoara din misiunile zilei
+The Dig skill	Abilitatea Săpat
+Bigger prizes in the daily missions	Premii mai mari în misiunile zilei
+Turbo	Turbo
+Everything is 30% faster	Totul e cu 30% mai rapid
+Mirror	Oglindă
+Left and right have changed places	Stânga și dreapta și-au schimbat locurile
+One heart	O inimă
+No mistakes: you have only one heart	Fără greșeli: ai o singură inimă
+Golden	De aur
+Three times more bones	De trei ori mai multe oase
+Old film	Film vechi
+Black and white, like long ago	Alb-negru, ca pe vremuri
+Disco	Disco
+The lights are dancing	Luminile dansează
+Giant	Uriaș
+Your dog is huge today	Azi câinele tău e uriaș
+Mini	Mini
+Your dog is tiny today	Azi câinele tău e micuț
+Toy town rush	Goană printre jucării
+The silent burglar	Hoțul mut
+Golden balloons	Baloanele aurii
+The room in the mirror	Camera din oglindă
+The fastest rabbit	Cel mai rapid iepure
+The old strongman	Atletul de altădată
+The giant in the arena	Uriașul din arenă
+Small dog, big race	Câine mic, cursă mare
+Agility in the mirror	Agility în oglindă
+Bone disco	Disco cu oase
+Golden rain	Ploaie de aur
+Wild wind	Vânt nebun
+The cat from the old film	Pisica din filmul vechi
+Pirates of the silent sea	Pirații mării mute
+The river in the mirror	Râul din oglindă
+Water ski party	Petrecere pe schi nautic
+Do not wake the monster	Nu trezi monstrul
+The golden secret	Secretul de aur
+Giant on the rooftops	Uriaș pe acoperișuri
+Rocket skateboard	Skateboard rachetă
+Disco metro	Metrou disco
+Detective Staffy	Detectivul Staffy
+The tiny escape	Mica evadare
+The late bus	Autobuzul întârziat
+No brakes, wrong way	Fără frâne, invers
+Golden flight	Zbor de aur
+The ghost film	Filmul cu fantome
+Firefly party	Petrecerea licuricilor
+Small as a squirrel	Mic cât o veveriță
+One heart in the woods	O inimă în pădure
+Rocket wave	Val rachetă
+The gold of the captain	Aurul căpitanului
+Dolphin disco	Disco cu delfini
+Turbo tractor	Tractor turbo
+Fear in the corn	Spaimă în porumb
+Giant against the tornado	Uriaș contra tornadei
+The brave sled	Sania curajoasă
+The eagle in the mirror	Vulturul din oglindă
+The golden cave	Peștera de aur
+Mouse on the train	Șoarece pe tren
+Crazy avalanche	Avalanșa nebună
+Circus of lights	Circul luminilor
+First dog on the Moon	Primul câine pe Lună
+The golden pilot	Pilotul de aur
+Too big for the wing	Prea mare pentru aripă
+Suitcase party	Petrecerea valizelor
+The sky in the mirror	Cerul din oglindă
+Rings of light	Inele de lumină
+One heart, many tiles	O inimă, multe plăci
+Rainbow rocket	Racheta curcubeu
+<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misiunile zilei</b> (de la nivelul 4, la panoul cu soare și în meniu): 5 jocuri mici în fiecare zi, fiecare cu o surpriză: turbo, oglindă, uriaș, mini, disco, film vechi, de aur sau o inimă. Termină-le pe toate 5 și se deschide <b>comoara zilei</b>. Vino în fiecare zi: comoara crește, iar în fiecare a 7-a zi are ceva din magazin.
+<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Mini misiuni</b> (în meniu): în fiecare zi 3 în parc și 2 acasă, scurte, chiar acolo unde ești: baloane, de-a v-ați ascunselea, cârtița, șosete pierdute, șoarecele și multe altele. Mâine vor fi altele.
+Level {0} · {1}/{2} · {3}	Nivelul {0} · {1}/{2} · {3}
+<b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> a ajuns din cățeluș mic o legendă. <b>Zgarda de aur</b> e a ta, iar numele tău e în <b>Sala celebrităților</b>.
 Yes, call me	Da, chemați-mă
 No, thank you	Nu, mulțumesc
 Judge: Mr. Ivanov	Arbitru: Dl Ivanov

@@ -524,9 +524,9 @@ Go home	Прибери се вкъщи
 Your house is at the south end of the park, under the HOME sign	Къщата ти е в долния край на парка, под табелата ДОМ
 {0} needs to pee!	{0} трябва да пишка!
 Take your dog outside to a tree	Изведи кучето навън до дърво
-{0} is thirsty	{0} е на вода
+{0} is thirsty	{0} иска вода
 Go to the blue water bowl in the kitchen	Отиди до синята купа с вода в кухнята
-{0} is hungry	{0} е на глад
+{0} is hungry	{0} иска храна
 Go to the red food bowl in the kitchen	Отиди до червената купа с храна в кухнята
 {0} is tired	{0} иска да спи
 Go to the bed in your house	Отиди до леглото в къщата ти
@@ -589,7 +589,6 @@ Park (everyone)	Парк (всички)
 ← All chats	Всички чатове
 Everyone in the park sees this. You write as <b>{0}</b>.	Всички в парка виждат това. Пишеш като <b>{0}</b>.
 📷 Photo	Снимка
-Say hi	Кажи здрасти
 📷 (old photo)	(стара снимка)
 The phone memory is full: the photo was not kept	Паметта на телефона е пълна: снимката не се запази
 So cute! :love:	Колко сладко! :love:
@@ -1569,7 +1568,7 @@ Run while the temple falls down behind you	Бягаш, докато храмът
 Fly up	Излети
 👑 For Champions	👑 За шампиони
 Only for Champions	Само за шампиони
-Only for Champions. Win Best in Show at the World Show, and it opens for you.	Само за шампиони. Спечели Best in Show на Световното изложение и ще се отвори за теб.
+Only for Champions. Win Best in Show at the World Show, and it opens for you.	Само за шампиони. Спечели Best in Show на Световната изложба и ще се отвори за теб.
 Loading…	Зарежда…
 The Rooftops	Покривите
 Run and jump over the roofs of the town at sunset	Тичаш и скачаш по покривите на града по залез
@@ -1648,6 +1647,287 @@ Focus +{0}	Фокус +{0}
 The Airport	Летището
 Fly a plane, run on the wings, save the bags, dive from the sky	Караш самолет, тичаш по крилата, спасяваш куфарите, скачаш от небето
 The Airport opens. Legend chapters with gold stars in every place	Летището отваря. Легендарни глави със златни звезди на всяко място
+Opens at level 27	Отваря на ниво 27
+🌳 In the park	🌳 В парка
+Nine levels with three sports, or play with people who are online.	Девет нива с три спорта, или играй с хора, които са онлайн.
+Play the levels	Играй нивата
+🐾 All places in order	🐾 Всички места подред
+Follow the road: the places open one by one as your level grows.	Следвай пътя: местата се отварят едно след друго, докато вдигаш ниво.
+Judges, titles and the World Show	Съдии, титли и Световната изложба
+Today {0}/{1} · Golden bones {2}/3	Днес {0}/{1} · Златни кокали {2}/3
+⭐ is where to go now · the yellow arrow is {0}.	⭐ е мястото, където да отидеш · жълтата стрелка е {0}.
+Golden bones {0}/3	Златни кокали {0}/3
+Say hi	Здрасти
+{0} says hi to {1}. What now?	{0} поздравява {1}. А сега?
+🌳 The park is big. Go near another dog and press <b>Say hi</b> to sniff, play or growl.	🌳 Паркът е голям. Приближи се до друго куче и натисни <b>Здрасти</b>, за да подушиш, играеш или ръмжиш.
+<b>Other dogs:</b> go near one and press Say hi: Sniff, Play or Growl. Tap a dog to see its card and send it a message.	<b>Други кучета:</b> приближи се и натисни Здрасти: Подуши, Играй или Ръмжи. Докосни куче, за да видиш картата му и да му пишеш.
+Always open	Винаги отворено
+🎉 Always open	🎉 Винаги отворено
+The National Circuit is open for you now.	Националният турнир вече е отворен за теб.
+The World Show is open for you now.	Световната изложба вече е отворена за теб.
+The Lake is open	Езерото е отворено
+The Forest is open	Гората е отворена
+The Sports Arena, the Show Ring and Bone Drop are open from the first day. There your dog collects skills and points.	Спортната арена, Рингът и Дъжд от кокали са отворени от първия ден. Там кучето трупа умения и точки.
+Every other place is locked until you reach its level. Points come from games, missions, care and today's list.	Всяко друго място е заключено, докато стигнеш нивото му. Точки идват от игри, мисии, грижи и задачите за днес.
+<b>Levels in a place:</b> they go from easy to hard. Win one and the next one opens. The stars show how well you did.	<b>Нива в едно място:</b> вървят от лесно към трудно. Спечели едно и се отваря следващото. Звездите показват колко добре си се справил.
+<b>In the games:</b> the joystick is at the bottom left, the jump button is at the bottom right, and the small arrow at the top left takes you back to the park.	<b>В игрите:</b> джойстикът е долу вляво, бутонът за скок е долу вдясно, а малката стрелка горе вляво те връща в парка.
+<b>Train your dog</b> (in the Map): the skills open with the level. Swim comes by itself at level 3 for the Lake and the Beach, Track at level 9 for the Forest. Big jump, Fast legs and Dig cost bones.	<b>Обучи кучето</b> (в Картата): уменията се отварят с нивото. Плуването идва само на ниво 3 за Езерото и Плажа, Следенето на ниво 9 за Гората. Голям скок, Бързи крака и Копай струват кокали.
+<b>Champion 👑:</b> win the City shows, then the National Circuit, then Best in Show at the World Show. Your dog gets a crown, and the Lost Temple and the Black Gate open.	<b>Шампион 👑:</b> спечели Градския турнир, после Националния турнир, после Best in Show на Световната изложба. Кучето получава корона и се отварят Изгубеният храм и Черната порта.
+<b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Игра с хора:</b> Спортната арена, Рингът и игрите с приятел са за до 5 кучета онлайн.
+Your dog can swim in the Lake and at the Beach	Кучето може да плува в Езерото и на Плажа
+Your dog sees paw prints in the Forest	Кучето вижда следи от лапи в Гората
+Follow the golden trail and press the green button	Следвай златната следа и натисни зеления бутон
+Open the Map and tap the boss	Отвори Картата и натисни шефа
+You are a Champion: this place is open for you now	Ти си Шампион: това място вече е отворено за теб
+Collect points in the Sports Arena, the Show Ring and Bone Drop	Събирай точки на Спортната арена, Ринга и Дъжд от кокали
+{0}: opens at level {1}	{0}: отваря на ниво {1}
+🗺️ The Sports Arena, the Show Ring and Bone Drop are always open. All other places open one by one with your level: see the <b>Map</b>.	🗺️ Спортната арена, Рингът и Дъжд от кокали са винаги отворени. Всички други места се отварят едно по едно с нивото ти: виж <b>Картата</b>.
+{0} · chapter {1}	{0} · глава {1}
+What do we play?	На какво да играем?
+Chase	Гоненица
+Catch, then run away	Хвани го, после бягай
+Who is stronger	Кой е по-силен
+Steal the bone	Открадни кокала
+First to bring 2 bones	Първи донеси 2 кокала
+← Back	← Назад
+Sprint	Спринт
+Catch {0}!	Хвани {0}!
+Bring the golden bone to your green circle!	Занеси златния кокал в зеления си кръг!
+Got you! Now {0} chases you	Хвана го! Сега {0} гони теб
+Too fast! Now {0} chases you	Избяга ти! Сега {0} гони теб
+{0} took the bone!	{0} взе кокала!
+You took it! Run home!	Взе го! Тичай към кръга!
+Run after the other dog. The green button is a sprint	Гони другото куче. Зеленият бутон е спринт
+Take the golden bone and run to your green circle	Вземи златния кокал и тичай към зеления си кръг
+Catch {0}! {1} s	Хвани {0}! {1} сек
+The green button is a sprint	Зеленият бутон е спринт
+Run away! {0} s	Бягай! {0} сек
+Turn sharply, sprint, or jump over	Завивай рязко, спринтирай или прескочи
+Run home! {0} : {1} · {2} s	Тичай към кръга! {0} : {1} · {2} сек
+To your green circle	Към зеления ти кръг
+Take the bone back! {0} : {1} · {2} s	Вземи си кокала! {0} : {1} · {2} сек
+Touch the other dog	Докосни другото куче
+Get the bone! {0} : {1} · {2} s	Вземи кокала! {0} : {1} · {2} сек
+A draw! 🤝	Равенство! 🤝
+You caught the other dog ✓	Хвана другото куче ✓
+The other dog was faster	Другото куче беше по-бързо
+You got away ✓	Избяга ✓
+You were caught	Хванаха те
+You caught the other dog ✓ · You got away ✓	Хвана другото куче ✓ · Избяга ✓
+You caught the other dog ✓ · You were caught	Хвана другото куче ✓ · Хванаха те
+The other dog was faster · You got away ✓	Другото куче беше по-бързо · Избяга ✓
+The other dog was faster · You were caught	Другото куче беше по-бързо · Хванаха те
+Speed +1	Скорост +1
+Agility +1	Аджилити +1
+Perfect growl! 💥	Страхотно ръмжене! 💥
+{0} in a row! 🔥	{0} поред! 🔥
+GRRRRR!!!	ГРРРРР!!!
+Collars	Нашийници
+Bandanas	Бандани
+Scarves	Шалове
+Glasses	Очила
+Clothes	Дрехи
+Tap something to try it on	Натисни нещо, за да го пробваш
+Buy for {0} 🦴	Купи за {0} 🦴
+You need {0} 🦴	Трябват ти {0} 🦴
+Wearing ✓	Облечено ✓
+Turn	Завърти
+Pink collar	Розов нашийник
+Spiked collar	Нашийник с шипове
+Pearls	Перли
+Gold chain	Златна верига
+Dotted bandana	Бандана на точки
+Cowboy bandana	Каубойска бандана
+Bandana with paws	Бандана с лапи
+Checked bandana	Карирана бандана
+Camouflage bandana	Камуфлажна бандана
+Red scarf	Червен шал
+Striped scarf	Раиран шал
+Grey wool scarf	Сив вълнен шал
+Green and gold scarf	Зелено-златен шал
+Pink scarf	Розов шал
+Rainbow scarf	Шал дъга
+Black sunglasses	Черни очила
+Round glasses	Кръгли очила
+Heart glasses	Очила сърца
+Star glasses	Очила звезди
+Ski goggles	Ски очила
+Smart glasses	Очила на умник
+Sailor shirt	Моряшка фланелка
+Team shirt	Отборна фланелка
+Leather jacket	Кожено яке
+Raincoat	Дъждобран
+Pink dress	Розова рокля
+Superhero suit	Костюм на супергерой
+Camouflage vest	Камуфлажна жилетка
+Tuxedo	Смокинг
+Winter sweater	Зимен пуловер
+you	ти
+your team	твоят отбор
+Your place	Твоето място
+The place of your team	Мястото на твоя отбор
+You are first!	Ти си на първо място!
+Your team is first!	Твоят отбор е първи!
+{0} points to pass	{0} точки, за да изпревариш
+Keep playing, the others are right behind you!	Играй още, другите са точно зад теб!
+The points of all dogs from one country make its team.	Точките на всички кучета от една държава правят нейния отбор.
+Pop the balloons	Спукай балоните
+Run under a balloon and jump	Застани под балон и скочи
+Golden butterflies	Златни пеперуди
+Catch the butterflies, they fly away from you	Хвани пеперудите, те бягат от теб
+Staffy scores!	Гол на Стафи!
+Push the ball into the goal with your nose	Вкарай топката във вратата с нос
+The path of light	Пътят на светлината
+Run through all the rings of light	Мини през всички светещи кръгове
+Where is the mole?	Къде е къртицата?
+Be there before it hides again	Стигни, преди да се скрие пак
+A friend is hiding. Cold, warm or hot?	Приятел се е скрил. Студено, топло или горещо?
+Stop, thief!	Дръж крадеца!
+The hare has stolen a sock. Catch it!	Заекът открадна чорап. Хвани го!
+The living statue	Жива статуя
+Go into the ring and do not move, whatever happens	Влез в кръга и не мърдай, каквото и да стане
+The lost picnic	Изгубеният пикник
+Collect the sausages before they get cold	Събери наденичките, преди да изстинат
+The morning post	Сутрешната поща
+Bring the newspapers to the door of the house	Занеси вестниците до вратата на къщата
+The buried treasure	Заровеното съкровище
+Your nose knows where it is: cold, warm or hot?	Носът ти знае къде е: студено, топло или горещо?
+Falling stars	Падащи звезди
+Catch every star before it goes out	Хвани всяка звезда, преди да угасне
+The ducks ran away	Патетата избягаха
+Find all the rubber ducks	Намери всички гумени патета
+Zoomies!	Луди бягания!
+Run and run, do not stop	Тичай, тичай и не спирай
+Tennis balls everywhere	Тенис топки навсякъде
+Collect all the balls	Събери всички топки
+The sock hunter	Ловец на чорапи
+Find all the socks in the house	Намери всички чорапи вкъщи
+Crazy robot vacuum	Лудата прахосмукачка
+Catch the robot three times	Хвани робота три пъти
+The mouse in the house	Мишката вкъщи
+Slippers for my human	Чехли за моя човек
+Bring the slippers to the bed	Занеси чехлите до леглото
+Soap bubbles	Сапунени балони
+Run under a bubble and jump	Застани под балонче и скочи
+Where is my toy?	Къде ми е играчката?
+Cold, warm or hot?	Студено, топло или горещо?
+Do not wake my human	Не буди моя човек
+The red dot	Червената точка
+Catch the red dot, it jumps all the time	Хвани червената точка, тя все скача
+The birthday cake	Тортата за рождения ден
+Bring the cakes to the toys, the party starts!	Занеси тортите при играчките, купонът започва!
+Night run in the house	Нощно бягане вкъщи
+Mini missions	Мини мисии
+🐾 Mini missions	🐾 Мини мисии
+🐾 Mini missions today	🐾 Мини мисии за днес
+🐾 To the other mini missions	🐾 Към другите мини мисии
+🐾 Mini missions in the park and at home	🐾 Мини мисии в парка и вкъщи
+Mini mission: {0}	Мини мисия: {0}
+3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 в парка и 2 вкъщи. Утре ще са други. Всяка дава +15 точки и +5 кокала, а всичките заедно +40 точки и Връзка +5.
+Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Малки задачи в парка за всеки ден. Всяка дава +15 точки и +5 кокала, а всичките заедно +40 точки и Връзка +5.
+All of today is done! +40 points, Bond +5	Всичко за днес е готово! +40 точки, Връзка +5
+In the park	В парка
+At home	Вкъщи
+Go to the fridge in the kitchen and tap Today's list	Отиди до хладилника в кухнята и натисни Задачите
+Go to the board with the sun and choose it	Отиди до таблото със слънцето и я избери
+Follow the golden trail to the board with the sun	Следвай златната диря до таблото със слънцето
+Time is up!	Времето свърши!
+🙂 Warm	🙂 Топло
+🔥 Hot!	🔥 Горещо!
+🎯 Here it is!	🎯 Тук е!
+Now to the blue ring	Сега към синия кръг
+You moved! Again from the start	Мръдна! Пак отначало
+Do not stop! Again from the start	Не спирай! Пак отначало
+🐦 Tweet!	🐦 Чик-чирик!
+🍖 It smells so good…	🍖 Мирише толкова хубаво…
+🎾 A ball rolls by…	🎾 Минава топка…
+🐈 Meow!	🐈 Мяу!
+You found me!	Намери ме!
+☀️ Daily missions	☀️ Мисии за деня
+Daily missions: {0} of 5	Мисии за деня: {0} от 5
+5 new ones every day	5 нови всеки ден
+5 small games with a surprise. Tomorrow there are 5 new ones.	5 малки игри с изненада. Утре ще има 5 нови.
+The treasure of the day	Съкровището на деня
+The treasure is yours!	Съкровището е твое!
+Come back tomorrow	Ела пак утре
+Tap to open it!	Натисни, за да го отвориш!
+Finish all 5 missions to open it	Мини и петте мисии, за да го отвориш
+🔥 Days in a row. Every day the treasure is bigger, and on every 7th day there is something from the shop in it.	🔥 Поредни дни. Всеки ден съкровището расте, а на всеки 7-ми ден в него има нещо от магазина.
+🔥 Days in a row: {0}	🔥 Поредни дни: {0}
+The gift waits for you in the shop, in your things.	Подаръкът те чака в магазина, при твоите неща.
+The treasure of the daily missions	Съкровището от мисиите за деня
+The Dig skill	Умението Копане
+Bigger prizes in the daily missions	По-големи награди в мисиите за деня
+Turbo	Турбо
+Everything is 30% faster	Всичко е с 30% по-бързо
+Mirror	Огледало
+Left and right have changed places	Ляво и дясно са си разменили местата
+One heart	Едно сърце
+No mistakes: you have only one heart	Без грешки: имаш само едно сърце
+Golden	Златна
+Three times more bones	Три пъти повече кокали
+Old film	Стар филм
+Black and white, like long ago	Черно-бяла, като едно време
+Disco	Диско
+The lights are dancing	Светлините танцуват
+Giant	Гигант
+Your dog is huge today	Днес кучето ти е огромно
+Mini	Мини
+Your dog is tiny today	Днес кучето ти е мъничко
+Toy town rush	Лудница сред играчките
+The silent burglar	Нямият крадец
+Golden balloons	Златните балони
+The room in the mirror	Стаята в огледалото
+The fastest rabbit	Най-бързият заек
+The old strongman	Силачът от едно време
+The giant in the arena	Гигантът на арената
+Small dog, big race	Малко куче, голямо състезание
+Agility in the mirror	Аджилити в огледалото
+Bone disco	Кокалено диско
+Golden rain	Златен дъжд
+Wild wind	Лудият вятър
+The cat from the old film	Котката от стария филм
+Pirates of the silent sea	Пирати от нямото море
+The river in the mirror	Реката в огледалото
+Water ski party	Купон на водни ски
+Do not wake the monster	Не буди чудовището
+The golden secret	Златната тайна
+Giant on the rooftops	Гигант по покривите
+Rocket skateboard	Скейтборд ракета
+Disco metro	Диско метро
+Detective Staffy	Детектив Стафи
+The tiny escape	Мъничкото бягство
+The late bus	Закъснелият автобус
+No brakes, wrong way	Без спирачки, наопаки
+Golden flight	Златен полет
+The ghost film	Филмът с призраци
+Firefly party	Купонът на светулките
+Small as a squirrel	Малък като катеричка
+One heart in the woods	Едно сърце в гората
+Rocket wave	Вълна ракета
+The gold of the captain	Златото на капитана
+Dolphin disco	Диско с делфини
+Turbo tractor	Турбо трактор
+Fear in the corn	Страх в царевицата
+Giant against the tornado	Гигант срещу торнадото
+The brave sled	Смелата шейна
+The eagle in the mirror	Орелът в огледалото
+The golden cave	Златната пещера
+Mouse on the train	Мишка на влака
+Crazy avalanche	Лудата лавина
+Circus of lights	Цирк от светлини
+First dog on the Moon	Първото куче на Луната
+The golden pilot	Златният пилот
+Too big for the wing	Твърде голям за крилото
+Suitcase party	Купонът на куфарите
+The sky in the mirror	Небето в огледалото
+Rings of light	Пръстени от светлина
+One heart, many tiles	Едно сърце, много плочки
+Rainbow rocket	Ракета по дъгата
+<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Мисии за деня</b> (от ниво 4, на таблото със слънцето и в менюто): 5 малки игри всеки ден, всяка с изненада: турбо, огледало, гигант, мини, диско, стар филм, златна или едно сърце. Мини и петте и се отваря <b>съкровището на деня</b>. Идвай всеки ден: съкровището расте, а на всеки 7-ми ден в него има нещо от магазина.
+<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Мини мисии</b> (в менюто): всеки ден 3 в парка и 2 вкъщи, кратки, точно там, където си: балони, криеница, къртицата, изгубени чорапи, мишката и още много. Утре ще са други.
+Level {0} · {1}/{2} · {3}	Ниво {0} · {1}/{2} · {3}
+<b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> мина пътя от малко кученце до легенда. <b>Златният нашийник</b> е твой, а името ти е в <b>Залата на славата</b>.
 Yes, call me	Да, викайте ме
 No, thank you	Не, благодаря
 Judge: Mr. Ivanov	Съдия: Г-н Иванов

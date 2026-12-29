@@ -598,7 +598,6 @@ Park (everyone)	Parco (tutti)
 ← All chats	Tutte le chat
 Everyone in the park sees this. You write as <b>{0}</b>.	Tutti nel parco lo vedono. Scrivi come <b>{0}</b>.
 📷 Photo	Foto
-Say hi	Saluta
 📷 (old photo)	(foto vecchia)
 The phone memory is full: the photo was not kept	La memoria del telefono è piena: la foto non è stata salvata
 So cute! :love:	Che carino! :love:
@@ -1623,6 +1622,312 @@ Focus +{0}	Concentrazione +{0}
 The Airport	L’aeroporto
 Fly a plane, run on the wings, save the bags, dive from the sky	Pilota un aereo, corri sulle ali, salva le valigie, tuffati dal cielo
 The Airport opens. Legend chapters with gold stars in every place	L’aeroporto apre. Capitoli leggendari con stelle d'oro in ogni posto
+Opens at level 27	Apre al livello 27
+🌳 In the park	🌳 Nel parco
+Nine levels with three sports, or play with people who are online.	Nove livelli con tre sport, o gioca con persone online.
+Play the levels	Gioca i livelli
+<b>Your dog grows:</b> {0}. The title <b>Champion</b> itself is won at the World Show.	<b>Il tuo cane cresce:</b> {0}. Il titolo di <b>Campione</b> si vince solo al World Show.
+<b>⟳</b> turns the view. Sniff also turns it towards where you need to go, and a yellow arrow at the edge of the screen points there.	<b>⟳</b> gira la vista. Anche Annusa la gira verso dove devi andare, e una freccia gialla sul bordo dello schermo indica la direzione.
+<b>Needs:</b> 🍖 food (red bowl), 💧 water (blue bowl), 🌳 pee (outside, at a tree), 💤 sleep (the bed), 🎾 fun (toys or other dogs). They go down slowly, even when the game is closed. Your dog never gets sick, it is only sad and weaker in the ring.	<b>Bisogni:</b> 🍖 cibo (ciotola rossa), 💧 acqua (ciotola blu), 🌳 pipì (fuori, vicino a un albero), 💤 sonno (la cuccia), 🎾 gioco (giocattoli o altri cani). Calano piano, anche a gioco chiuso. Il tuo cane non si ammala mai, è solo triste e più debole nel ring.
+Close view	Vista da vicino
+Far view: the whole area	Vista da lontano: tutta la zona
+Normal view	Vista normale
+The same missions as in the 2D version: stars, chapters, daily missions and golden bones.	Le stesse missioni della versione 2D: stelle, capitoli, missioni del giorno e ossi d’oro.
+The game for people who love Staffordshire bull terriers. It is <b>by invitation only</b>: a friend sends you a link with a code.	Il gioco per chi ama gli Staffordshire bull terrier. Si entra <b>solo su invito</b>: un amico ti manda un link con un codice.
+You need an invite code.	Ti serve un codice d’invito.
+It is <b>by invitation only</b>: a friend sends you a link with a code.	Si entra <b>solo su invito</b>: un amico ti manda un link con un codice.
+I have an invite code	Ho un codice d’invito
+Loading your invites… (you need internet)	Carico i tuoi inviti… (serve internet)
+Your friend joined ✓	Il tuo amico è entrato ✓
+Link copied. Waiting for your friend	Link copiato. In attesa del tuo amico
+Free invite	Invito libero
+Copy again	Copia di nuovo
+Copy link	Copia link
+➕ New invite link (club admin)	➕ Nuovo link d’invito (admin del club)
+The game is by invitation only. You have <b>3 invites</b>. Send a link: your friend opens it and installs the game. Every new player gets 3 invites too. Each code works for one person.	Il gioco è solo su invito. Hai <b>3 inviti</b>. Manda un link: il tuo amico lo apre e installa il gioco. Anche ogni nuovo giocatore riceve 3 inviti. Ogni codice vale per una persona.
+In the full game you log in with <b>Google or your email</b>. Your dog is kept on the server, so you can log out, change phones and log in again: nothing is lost.	Nel gioco completo entri con <b>Google o la tua email</b>. Il tuo cane è salvato sul server: puoi uscire, cambiare telefono e rientrare senza perdere nulla.
+In this demo the dog lives only on this phone. Logging out here <b>deletes the demo dog</b>.	In questa demo il cane vive solo su questo telefono. Se esci, <b>il cane demo viene cancellato</b>.
+Log out and delete the demo dog	Esci e cancella il cane demo
+Invite link copied:	Link d’invito copiato:
+Your invite link	Il tuo link d’invito
+Code: <b>{1}</b>. Your friend can also type the code at the start of the game.	Codice: <b>{1}</b>. Il tuo amico può anche scriverlo all’inizio del gioco.
+🐾 All places in order	🐾 Tutti i posti in ordine
+Follow the road: the places open one by one as your level grows.	Segui la strada: i posti si aprono uno dopo l’altro quando sali di livello.
+Judges, titles and the World Show	Giudici, titoli e l’Esposizione mondiale
+Today {0}/{1} · Golden bones {2}/3	Oggi {0}/{1} · Ossi d’oro {2}/3
+⭐ is where to go now · the yellow arrow is {0}.	⭐ è dove andare ora · la freccia gialla è {0}.
+Golden bones {0}/3	Ossi d’oro {0}/3
+Say hi	Saluta
+{0} says hi to {1}. What now?	{0} saluta {1}. E adesso?
+🌳 The park is big. Go near another dog and press <b>Say hi</b> to sniff, play or growl.	🌳 Il parco è grande. Avvicinati a un altro cane e premi <b>Saluta</b> per annusare, giocare o ringhiare.
+<b>Other dogs:</b> go near one and press Say hi: Sniff, Play or Growl. Tap a dog to see its card and send it a message.	<b>Altri cani:</b> avvicinati e premi Saluta: Annusa, Gioca o Ringhia. Tocca un cane per vedere la sua scheda e scrivergli.
+Always open	Sempre aperto
+🎉 Always open	🎉 Sempre aperto
+The National Circuit is open for you now.	Il Circuito nazionale ora è aperto per te.
+The World Show is open for you now.	L’Esposizione mondiale ora è aperta per te.
+The Lake is open	Il Lago è aperto
+The Forest is open	La Foresta è aperta
+The Sports Arena, the Show Ring and Bone Drop are open from the first day. There your dog collects skills and points.	L’Arena sportiva, il Ring e la Pioggia di ossi sono aperti dal primo giorno. Lì il tuo cane raccoglie abilità e punti.
+Every other place is locked until you reach its level. Points come from games, missions, care and today's list.	Ogni altro posto è chiuso finché non raggiungi il suo livello. I punti arrivano da giochi, missioni, cure e dalla lista di oggi.
+<b>Levels in a place:</b> they go from easy to hard. Win one and the next one opens. The stars show how well you did.	<b>Livelli in un posto:</b> vanno dal facile al difficile. Vincine uno e si apre il successivo. Le stelle mostrano quanto sei andato bene.
+<b>In the games:</b> the joystick is at the bottom left, the jump button is at the bottom right, and the small arrow at the top left takes you back to the park.	<b>Nei giochi:</b> il joystick è in basso a sinistra, il salto in basso a destra e la piccola freccia in alto a sinistra ti riporta al parco.
+<b>Train your dog</b> (in the Map): the skills open with the level. Swim comes by itself at level 3 for the Lake and the Beach, Track at level 9 for the Forest. Big jump, Fast legs and Dig cost bones.	<b>Addestra il cane</b> (nella Mappa): le abilità si aprono con il livello. Il Nuoto arriva da solo al livello 3 per il Lago e la Spiaggia, la Pista al livello 9 per la Foresta. Grande salto, Zampe veloci e Scava costano ossi.
+<b>Champion 👑:</b> win the City shows, then the National Circuit, then Best in Show at the World Show. Your dog gets a crown, and the Lost Temple and the Black Gate open.	<b>Campione 👑:</b> vinci le mostre cittadine, poi il Circuito nazionale, poi Best in Show all’Esposizione mondiale. Il cane riceve una corona e si aprono il Tempio perduto e la Porta Nera.
+<b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Giocare con altri:</b> l’Arena sportiva, il Ring e i giochi con un amico sono per un massimo di 5 cani online.
+Your dog can swim in the Lake and at the Beach	Il cane può nuotare nel Lago e in Spiaggia
+Your dog sees paw prints in the Forest	Il cane vede le impronte nella Foresta
+Follow the golden trail and press the green button	Segui la scia d’oro e premi il pulsante verde
+Open the Map and tap the boss	Apri la Mappa e tocca il boss
+You are a Champion: this place is open for you now	Sei un Campione: questo posto ora è aperto per te
+Collect points in the Sports Arena, the Show Ring and Bone Drop	Raccogli punti nell’Arena sportiva, nel Ring e nella Pioggia di ossi
+{0}: opens at level {1}	{0}: apre al livello {1}
+🗺️ The Sports Arena, the Show Ring and Bone Drop are always open. All other places open one by one with your level: see the <b>Map</b>.	🗺️ L’Arena sportiva, il Ring e la Pioggia di ossi sono sempre aperti. Gli altri posti si aprono uno alla volta con il tuo livello: guarda la <b>Mappa</b>.
+{0} · chapter {1}	{0} · capitolo {1}
+What do we play?	A cosa giochiamo?
+Chase	Acchiapparella
+Catch, then run away	Prendi, poi scappa
+Who is stronger	Chi è più forte
+Steal the bone	Ruba l’osso
+First to bring 2 bones	Vince chi porta 2 ossi
+← Back	← Indietro
+Sprint	Scatto
+Catch {0}!	Prendi {0}!
+Bring the golden bone to your green circle!	Porta l’osso d’oro nel tuo cerchio verde!
+Got you! Now {0} chases you	Preso! Ora {0} insegue te
+Too fast! Now {0} chases you	Troppo veloce! Ora {0} insegue te
+{0} took the bone!	{0} ha preso l’osso!
+You took it! Run home!	L’hai preso! Corri al cerchio!
+Run after the other dog. The green button is a sprint	Insegui l’altro cane. Il pulsante verde è lo scatto
+Take the golden bone and run to your green circle	Prendi l’osso d’oro e corri al tuo cerchio verde
+Catch {0}! {1} s	Prendi {0}! {1} s
+The green button is a sprint	Il pulsante verde è lo scatto
+Run away! {0} s	Scappa! {0} s
+Turn sharply, sprint, or jump over	Svolta di colpo, scatta o salta
+Run home! {0} : {1} · {2} s	Corri al cerchio! {0} : {1} · {2} s
+To your green circle	Al tuo cerchio verde
+Take the bone back! {0} : {1} · {2} s	Riprendi l’osso! {0} : {1} · {2} s
+Touch the other dog	Tocca l’altro cane
+Get the bone! {0} : {1} · {2} s	Prendi l’osso! {0} : {1} · {2} s
+A draw! 🤝	Pareggio! 🤝
+You caught the other dog ✓	Hai preso l’altro cane ✓
+The other dog was faster	L’altro cane è stato più veloce
+You got away ✓	Sei scappato ✓
+You were caught	Ti hanno preso
+You caught the other dog ✓ · You got away ✓	Hai preso l’altro cane ✓ · Sei scappato ✓
+You caught the other dog ✓ · You were caught	Hai preso l’altro cane ✓ · Ti hanno preso
+The other dog was faster · You got away ✓	L’altro cane è stato più veloce · Sei scappato ✓
+The other dog was faster · You were caught	L’altro cane è stato più veloce · Ti hanno preso
+Speed +1	Velocità +1
+Agility +1	Agility +1
+Perfect growl! 💥	Ringhio perfetto! 💥
+{0} in a row! 🔥	{0} di fila! 🔥
+GRRRRR!!!	GRRRRR!!!
+Collars	Collari
+Bandanas	Bandane
+Scarves	Sciarpe
+Glasses	Occhiali
+Clothes	Vestiti
+Tap something to try it on	Tocca qualcosa per provarlo
+Buy for {0} 🦴	Compra per {0} 🦴
+You need {0} 🦴	Ti servono {0} 🦴
+Wearing ✓	Indossato ✓
+Turn	Gira
+Pink collar	Collare rosa
+Spiked collar	Collare con borchie
+Pearls	Perle
+Gold chain	Catena d’oro
+Dotted bandana	Bandana a pois
+Cowboy bandana	Bandana da cowboy
+Bandana with paws	Bandana con zampe
+Checked bandana	Bandana a quadri
+Camouflage bandana	Bandana mimetica
+Red scarf	Sciarpa rossa
+Striped scarf	Sciarpa a righe
+Grey wool scarf	Sciarpa di lana grigia
+Green and gold scarf	Sciarpa verde e oro
+Pink scarf	Sciarpa rosa
+Rainbow scarf	Sciarpa arcobaleno
+Black sunglasses	Occhiali da sole neri
+Round glasses	Occhiali tondi
+Heart glasses	Occhiali a cuore
+Star glasses	Occhiali a stella
+Ski goggles	Maschera da sci
+Smart glasses	Occhiali da studioso
+Sailor shirt	Maglia da marinaio
+Team shirt	Maglia della squadra
+Leather jacket	Giacca di pelle
+Raincoat	Impermeabile
+Pink dress	Vestito rosa
+Superhero suit	Costume da supereroe
+Camouflage vest	Gilet mimetico
+Tuxedo	Smoking
+Winter sweater	Maglione invernale
+you	tu
+your team	la tua squadra
+Your place	Il tuo posto
+The place of your team	Il posto della tua squadra
+You are first!	Sei al primo posto!
+Your team is first!	La tua squadra è prima!
+{0} points to pass	{0} punti per superare
+Keep playing, the others are right behind you!	Continua a giocare, gli altri sono proprio dietro di te!
+The points of all dogs from one country make its team.	I punti di tutti i cani di un paese formano la sua squadra.
+Pop the balloons	Fai scoppiare i palloncini
+Run under a balloon and jump	Corri sotto un palloncino e salta
+Golden butterflies	Farfalle dorate
+Catch the butterflies, they fly away from you	Prendi le farfalle, volano via da te
+Staffy scores!	Staffy segna!
+Push the ball into the goal with your nose	Spingi la palla in porta col naso
+The path of light	Il sentiero di luce
+Run through all the rings of light	Passa attraverso tutti gli anelli di luce
+Where is the mole?	Dov’è la talpa?
+Be there before it hides again	Arriva prima che si nasconda di nuovo
+A friend is hiding. Cold, warm or hot?	Un amico si nasconde. Acqua, fuochino o fuoco?
+Stop, thief!	Al ladro!
+The hare has stolen a sock. Catch it!	La lepre ha rubato un calzino. Prendila!
+The living statue	La statua vivente
+Go into the ring and do not move, whatever happens	Entra nel cerchio e non muoverti, qualunque cosa accada
+The lost picnic	Il picnic perduto
+Collect the sausages before they get cold	Raccogli le salsicce prima che si raffreddino
+The morning post	La posta del mattino
+Bring the newspapers to the door of the house	Porta i giornali alla porta di casa
+The buried treasure	Il tesoro sepolto
+Your nose knows where it is: cold, warm or hot?	Il tuo naso sa dov’è: acqua, fuochino o fuoco?
+Falling stars	Stelle cadenti
+Catch every star before it goes out	Prendi ogni stella prima che si spenga
+The ducks ran away	Le paperelle sono scappate
+Find all the rubber ducks	Trova tutte le paperelle di gomma
+Zoomies!	Corsa pazza!
+Run and run, do not stop	Corri, corri, non fermarti
+Tennis balls everywhere	Palline da tennis ovunque
+Collect all the balls	Raccogli tutte le palline
+The sock hunter	Il cacciatore di calzini
+Find all the socks in the house	Trova tutti i calzini in casa
+Crazy robot vacuum	Il robot aspirapolvere pazzo
+Catch the robot three times	Prendi il robot tre volte
+The mouse in the house	Il topo in casa
+Slippers for my human	Pantofole per il mio umano
+Bring the slippers to the bed	Porta le pantofole al letto
+Soap bubbles	Bolle di sapone
+Run under a bubble and jump	Corri sotto una bolla e salta
+Where is my toy?	Dov’è il mio gioco?
+Cold, warm or hot?	Acqua, fuochino o fuoco?
+Do not wake my human	Non svegliare il mio umano
+The red dot	Il puntino rosso
+Catch the red dot, it jumps all the time	Prendi il puntino rosso, salta di continuo
+The birthday cake	La torta di compleanno
+Bring the cakes to the toys, the party starts!	Porta le torte ai giochi, inizia la festa!
+Night run in the house	Corsa notturna in casa
+Mini missions	Mini missioni
+🐾 Mini missions	🐾 Mini missioni
+🐾 Mini missions today	🐾 Mini missioni di oggi
+🐾 To the other mini missions	🐾 Alle altre mini missioni
+🐾 Mini missions in the park and at home	🐾 Mini missioni nel parco e a casa
+Mini mission: {0}	Mini missione: {0}
+3 in the park and 2 at home. Tomorrow there are others. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	3 nel parco e 2 a casa. Domani ce ne sono altre. Ognuna dà +15 punti e +5 ossi, tutte insieme +40 punti e Legame +5.
+Small tasks in the park for every day. Each gives +15 points and +5 bones, all of them +40 points and Bond +5.	Piccoli compiti nel parco per ogni giorno. Ognuno dà +15 punti e +5 ossi, tutti insieme +40 punti e Legame +5.
+All of today is done! +40 points, Bond +5	Tutto fatto per oggi! +40 punti, Legame +5
+In the park	Nel parco
+At home	A casa
+Go to the fridge in the kitchen and tap Today's list	Vai al frigo in cucina e tocca la lista di oggi
+Go to the board with the sun and choose it	Vai alla bacheca col sole e sceglila
+Follow the golden trail to the board with the sun	Segui la scia dorata fino alla bacheca col sole
+Time is up!	Tempo scaduto!
+🙂 Warm	🙂 Fuochino
+🔥 Hot!	🔥 Fuoco!
+🎯 Here it is!	🎯 Eccolo!
+Now to the blue ring	Ora al cerchio blu
+You moved! Again from the start	Ti sei mosso! Si ricomincia
+Do not stop! Again from the start	Non fermarti! Si ricomincia
+🐦 Tweet!	🐦 Cip cip!
+🍖 It smells so good…	🍖 Che buon profumino…
+🎾 A ball rolls by…	🎾 Passa una pallina…
+🐈 Meow!	🐈 Miao!
+You found me!	Mi hai trovato!
+☀️ Daily missions	☀️ Missioni del giorno
+Daily missions: {0} of 5	Missioni del giorno: {0} di 5
+5 new ones every day	5 nuove ogni giorno
+5 small games with a surprise. Tomorrow there are 5 new ones.	5 piccoli giochi con sorpresa. Domani ce ne sono 5 nuovi.
+The treasure of the day	Il tesoro del giorno
+The treasure is yours!	Il tesoro è tuo!
+Come back tomorrow	Torna domani
+Tap to open it!	Tocca per aprirlo!
+Finish all 5 missions to open it	Completa tutte e 5 le missioni per aprirlo
+🔥 Days in a row. Every day the treasure is bigger, and on every 7th day there is something from the shop in it.	🔥 Giorni di fila. Ogni giorno il tesoro cresce e ogni 7 giorni contiene qualcosa del negozio.
+🔥 Days in a row: {0}	🔥 Giorni di fila: {0}
+The gift waits for you in the shop, in your things.	Il regalo ti aspetta nel negozio, tra le tue cose.
+The treasure of the daily missions	Il tesoro delle missioni del giorno
+The Dig skill	L’abilità Scavare
+Bigger prizes in the daily missions	Premi più grandi nelle missioni del giorno
+Turbo	Turbo
+Everything is 30% faster	Tutto è più veloce del 30%
+Mirror	Specchio
+Left and right have changed places	Destra e sinistra si sono scambiate
+One heart	Un cuore
+No mistakes: you have only one heart	Niente errori: hai un solo cuore
+Golden	D’oro
+Three times more bones	Tre volte più ossi
+Old film	Vecchio film
+Black and white, like long ago	In bianco e nero, come una volta
+Disco	Disco
+The lights are dancing	Le luci ballano
+Giant	Gigante
+Your dog is huge today	Oggi il tuo cane è enorme
+Mini	Mini
+Your dog is tiny today	Oggi il tuo cane è piccolissimo
+Toy town rush	Corsa tra i giocattoli
+The silent burglar	Il ladro muto
+Golden balloons	Palloncini d’oro
+The room in the mirror	La stanza nello specchio
+The fastest rabbit	Il coniglio più veloce
+The old strongman	Il forzuto di una volta
+The giant in the arena	Il gigante nell’arena
+Small dog, big race	Cane piccolo, grande corsa
+Agility in the mirror	Agility allo specchio
+Bone disco	Disco degli ossi
+Golden rain	Pioggia d’oro
+Wild wind	Vento selvaggio
+The cat from the old film	Il gatto del vecchio film
+Pirates of the silent sea	Pirati del mare muto
+The river in the mirror	Il fiume nello specchio
+Water ski party	Festa sugli sci d’acqua
+Do not wake the monster	Non svegliare il mostro
+The golden secret	Il segreto d’oro
+Giant on the rooftops	Gigante sui tetti
+Rocket skateboard	Skateboard razzo
+Disco metro	Metro disco
+Detective Staffy	Detective Staffy
+The tiny escape	La piccola fuga
+The late bus	L’autobus in ritardo
+No brakes, wrong way	Senza freni, al contrario
+Golden flight	Volo d’oro
+The ghost film	Il film dei fantasmi
+Firefly party	La festa delle lucciole
+Small as a squirrel	Piccolo come uno scoiattolo
+One heart in the woods	Un cuore nel bosco
+Rocket wave	Onda razzo
+The gold of the captain	L’oro del capitano
+Dolphin disco	Disco dei delfini
+Turbo tractor	Trattore turbo
+Fear in the corn	Paura nel mais
+Giant against the tornado	Gigante contro il tornado
+The brave sled	La slitta coraggiosa
+The eagle in the mirror	L’aquila nello specchio
+The golden cave	La grotta d’oro
+Mouse on the train	Un topo sul treno
+Crazy avalanche	Valanga pazza
+Circus of lights	Circo di luci
+First dog on the Moon	Il primo cane sulla Luna
+The golden pilot	Il pilota d’oro
+Too big for the wing	Troppo grande per l’ala
+Suitcase party	La festa delle valigie
+The sky in the mirror	Il cielo nello specchio
+Rings of light	Anelli di luce
+One heart, many tiles	Un cuore, tante piastrelle
+Rainbow rocket	Razzo arcobaleno
+<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Missioni del giorno</b> (dal livello 4, alla bacheca col sole e nel menu): 5 piccoli giochi ogni giorno, ognuno con una sorpresa: turbo, specchio, gigante, mini, disco, vecchio film, d’oro o un cuore. Completali tutti e 5 e si apre il <b>tesoro del giorno</b>. Torna ogni giorno: il tesoro cresce e ogni 7 giorni contiene qualcosa del negozio.
+<b>🐾 Mini missions</b> (in the menu): every day 3 in the park and 2 at home, short ones, right where you are: balloons, hide and seek, the mole, lost socks, the mouse and many more. Tomorrow there are others.	<b>🐾 Mini missioni</b> (nel menu): ogni giorno 3 nel parco e 2 a casa, brevi, proprio dove sei: palloncini, nascondino, la talpa, calzini perduti, il topo e tante altre. Domani ce ne sono altre.
+Level {0} · {1}/{2} · {3}	Livello {0} · {1}/{2} · {3}
+<b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> da piccolo cucciolo è diventato una leggenda. Il <b>collare d'oro</b> è tuo e il tuo nome è nella <b>Hall of Fame</b>.
 Yes, call me	Sì, chiamatemi
 No, thank you	No, grazie
 Judge: Mr. Ivanov	Giudice: Sig. Ivanov
