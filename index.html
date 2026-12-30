@@ -150,7 +150,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='30.12-2',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='30.12-3',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
@@ -839,7 +839,7 @@ $('#act').addEventListener('pointerdown',e=>{e.preventDefault();if(mode=='mis'&&
  else if(c.k=='pee'){const full=N.pee>85;{const T_=c.t,si=me.legs[2].side;if(!FEM)me.yaw=Math.atan2(T_.x-p.x,T_.z-p.z)-si*Math.PI/2;me.act='pee';me.actT=1.9;setTimeout(()=>peeFlow(1.2,si),350);setTimeout(()=>{if(!me.act&&mode=='walk'){me.act='kick';me.actT=.9}},1980)}setTimeout(()=>{N.pee=100;const m=new THREE.Mesh(new THREE.CircleGeometry(.35,14),peeMat);m.rotation.x=-Math.PI/2;m.position.set(p.x-Math.sin(me.yaw)*.5,.025,p.z-Math.cos(me.yaw)*.5);scene.add(m);setTimeout(()=>scene.remove(m),20000);
   const D=daily(),i=trees.indexOf(c.t);let msg='Good dog!';if(!D.walk){D.walk=true;gain({bond:2});msg='Walk done! Bond +2'}if(!D.trees.includes(i)){D.trees.push(i);prog('tree');msg=D.walk&&msg!='Good dog!'?msg+' · Tree marked!':'Tree marked!'}award(5);fx(msg)},1600)}
  else if(c.k=='poo'){me.act='poo';me.actT=2.6;const y=me.yaw;setTimeout(()=>{N.poo=100;pooDrop(p.x-Math.sin(y)*.52,p.z-Math.cos(y)*.52)},2100);setTimeout(()=>{if(!me.act&&mode=='walk'){me.act='kick';me.actT=1}award(5);fx('Good dog! Now clean it up with a bag',3000)},2650)}
- else if(c.k=='bag'){me.act='sniff';me.actT=.8;setTimeout(()=>{const i=POOS.indexOf(c.q);if(i<0)return;POOS.splice(i,1);scene.remove(c.q.m);SND.play('coin');award(5,3);prog('clean');fx('All clean! You are a good owner. +3 bones')},800)}
+ else if(c.k=='bag'){me.act='sniff';me.actT=.8;setTimeout(()=>{const i=POOS.indexOf(c.q);if(i<0)return;POOS.splice(i,1);scene.remove(c.q.m);SND.play('gold');award(5,3);prog('clean');fx('All clean! You are a good owner. +3 bones')},800)}
  else if(c.k=='dig'){SND.play('dig');me.act='sniff';me.actT=1.4;setTimeout(()=>{ST.gold.got=true;mound.visible=false;goldM.visible=true;goldM.position.set(ST.gold.x,.5,ST.gold.z);setTimeout(()=>goldM.visible=false,1500);award(10,5);prog('bone',5);fx('Golden bone! +5 bones')},1400)}
  else if(c.k=='throw')throwBall();
  else if(c.k=='list')openList();else if(c.k=='dd')openDaily();
@@ -2782,7 +2782,7 @@ function rhyUI(on){let r=$('#rhy');if(!on){if(r)r.style.display='none';return}
  r.style.display='block';r.querySelector('.nt').innerHTML='';r.querySelector('.cb').textContent='Get ready…'}
 const RHY_LEAD=2.2;// seconds a note takes to slide to the circle
 function rhyTap(){if(!MS||MS.M.type!='rhythm'||!MS.go||MS.done||MS.rt<(MS.lock||-9))return;SND.play('bark',barkP(me));me.act='bark';me.actT=.25;const now=MS.rt;let best=null,bd=9;for(let i=MS.ni;i<Math.min(MS.notes.length,MS.ni+3);i++){const n=MS.notes[i];if(n.res)continue;const d=Math.abs(n.t-now);if(d<bd){bd=d;best=n}}
- const cb=$('#rhy .cb');if(best&&bd<.2){best.res=1;MS.combo++;let n=MS.combo>=5&&MS.combo%5==0?2:1;for(let k=0;k<n;k++){const pg=MS.pig.find(q=>!q.fly);if(pg){pg.fly=1;const a=Math.random()*6.28;pg.vx=Math.cos(a)*2;pg.vz=Math.sin(a)*2;MS.got++}}cb.textContent=(bd<.09?'Perfect!':'Good!')+(MS.combo>1?` Combo ${MS.combo}`:'')+(n>1?' · 2 pigeons!':'');cb.style.color='#1f9d55';if(MS.got>=MS.M.k)setTimeout(()=>misFinish(true),300)}
+ const cb=$('#rhy .cb');if(best&&bd<.2){best.res=1;MS.combo++;let n=MS.combo>=5&&MS.combo%5==0?2:1;for(let k=0;k<n;k++){const pg=MS.pig.find(q=>!q.fly);if(pg){pg.fly=1;SND.play('wings');const a=Math.random()*6.28;pg.vx=Math.cos(a)*2;pg.vz=Math.sin(a)*2;MS.got++}}cb.textContent=(bd<.09?'Perfect!':'Good!')+(MS.combo>1?` Combo ${MS.combo}`:'')+(n>1?' · 2 pigeons!':'');cb.style.color='#1f9d55';if(MS.got>=MS.M.k)setTimeout(()=>misFinish(true),300)}
  else{MS.combo=0;MS.lock=MS.rt+.65;cb.textContent='Miss! Wait for the circle';cb.style.color='#d64534'}}
 function cityStep(M_,dt,t,p,near){const ty=M_.type;
  if(ty=='lick'){let st='away',seen=null;for(const K of MS.kids){const s=wStep(K.W,dt);if(s=='look')st='look';else if(s=='turn'&&st!='look')st='turn';if(!seen&&wSees(K.W,p,MS.cover))seen=K;
@@ -3173,7 +3173,7 @@ function loop(now){DUCKS.forEach((d,i)=>{d.position.y=.12+Math.sin(now*.002+i*2)
  if(dir){const sw=inWater(p.x,p.z)&&me.y<.1;const sp=(run?6.8:3.6)*(sw?.55:1)*SPD()*WXS()*(DG?DG.go>0?0:DG.dash>0?1.4:1:1);const nx=p.x+dir.x*sp*dt,nz=p.z+dir.z*sp*dt;
   if(canGo(p.x,p.z,nx,nz)&&(mode!='bones'||inBox(BF,nx,nz))){p.x=nx;p.z=nz}else if(canGo(p.x,p.z,nx,p.z))p.x=nx;else if(canGo(p.x,p.z,p.x,nz))p.z=nz;
   const want=Math.atan2(dir.x,dir.z);let dy=want-me.yaw;while(dy>Math.PI)dy-=2*Math.PI;while(dy<-Math.PI)dy+=2*Math.PI;me.yaw+=dy*Math.min(1,dt*18);
-  if(sw&&!me.swim){me.swim=1;if(performance.now()-(me.swimT||-1e9)>6000){fx('Splash! Swimming');ST.need.fun=Math.min(100,ST.need.fun+5)}}if(sw)me.swimT=performance.now();if(!sw)me.swim=0}
+  if(sw&&!me.swim){me.swim=1;if(performance.now()-(me.swimT||-1e9)>6000){fx('Splash! Swimming');ST.need.fun=Math.min(100,ST.need.fun+5)}}if(sw){me.swimT=performance.now();if(me.swimT-(me.swS||0)>2600){me.swS=me.swimT;SND.play('swim')}}if(!sw){if(me.swim)SND.play('shake');me.swim=0}}
  if(mode=='walk'||mode=='mis'||mode=='meet'||mode=='growl')me.root.rotation.y=me.yaw;
  if(me.y>0||me.vy>0){me.vy-=16*dt;me.y=Math.max(0,me.y+me.vy*dt);if(me.y<=0){me.y=0;me.vy=0;SND.play('land')}}
  if(window.__pz)window.__pz();else if(mode!='show'&&mode!='race')animDog(me,dt,moving,run,t);

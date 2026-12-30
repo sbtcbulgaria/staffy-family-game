@@ -47,7 +47,12 @@ const S={
  level:[8,()=>{[[523,0],[523,.12],[523,.24],[698,.36],[880,.54],[784,.72],[1047,.86]].forEach(([f,t])=>{tone(f,now()+t,t>.8?.8:.24,.15,'triangle');tone(f/2,now()+t,.24,.07,'square')});[1568,2093,2637].forEach((f,i)=>tone(f,now()+1+i*.08,.5,.06))},[30,50,30,50,120]],
  count:[4,()=>tone(660,now(),.1,.13,'square')],
  go:[5,()=>tone(1320,now(),.35,.14,'square'),25],
- splash:[3,()=>rec(any('splash1','splash2'),now(),.75,vary(.9,.1),2600)||noise(now()+.02,.34,.1,'lowpass',800,.5,240,.05)],
+ shake:[2,()=>two('shake',.7,vary(1,.08))||noise(now(),.5,.08,'bandpass',900,.8,500,.03)],
+ swim:[1,()=>two('swim',.45,vary(1,.08))],
+ baa:[4,()=>two('baa',.8,vary(1,.1))||S.bad[1]()],
+ hen:[4,()=>two('hen',.8,vary(1,.1))||S.bad[1]()],
+ wings:[1,()=>two('wings',.6,vary(1,.1))],
+ splash:[3,()=>two('splash',.8,vary(1,.1))||rec(any('splash1','splash2'),now(),.75,vary(.9,.1),2600)||noise(now()+.02,.34,.1,'lowpass',800,.5,240,.05)],
  eat:[3,()=>['eat1','eat2','eat3','eat4','eat2'].forEach((k,i)=>rec(k,now()+i*.34,.55,vary(1.05,.12),4200)||noise(now()+i*.32,.09,.22,'bandpass',1300+Math.random()*700,1.6))],
  drink:[3,()=>[0,.24,.48,.72,.96,1.2].forEach((t,i)=>rec(i%2?'drop1':'drop2',now()+t,.4,vary(1.25,.15),3000)||tone(330,now()+t,.09,.12,'sine',720))],
  sleep:[2,()=>[0,1.7,3.4].forEach(t=>rec('huff',now()+t,.35,.62,900)||noise(now()+t,.6,.09,'bandpass',260,2,420))],
@@ -58,7 +63,7 @@ const S={
  whistle:[4,()=>{for(const f of[740,880,1108])tone(f,now(),.75,.055,'triangle',f*.985);noise(now(),.75,.03,'bandpass',2400,1)}],
  air:[2,()=>noise(now(),.32,.16,'bandpass',500,.8,1500,.07)],
  // the dog hits something: a soft thump, no crying
- thud:[5,o=>{const v=o||1;rec('step3',now(),1.1*v,vary(.5,.1),420);tone(105,now(),.13,.34*v,'sine',52)},25],
+ thud:[5,o=>{const v=o||1;if(two('bump',.85*v,vary(.92,.1)))return;rec('step3',now(),1.1*v,vary(.5,.1),420);tone(105,now(),.13,.34*v,'sine',52)},25],
  fall:[3,()=>tone(620,now(),.5,.1,'triangle',160)],
  tick:[1,()=>tone(1500,now(),.03,.05,'square')],
  drip:[1,()=>tone(900,now(),.09,.05,'sine',1500)],
@@ -70,21 +75,25 @@ export function play(k,o){const s=S[k];if(!s)return;const t=performance.now();if
 export const log=[],canVibrate=()=>!!navigator.vibrate&&/Mobi|Android/i.test(navigator.userAgent),state=()=>A?A.state:'none';
 export function set(s,v){on=!!s;vib=!!v;if(OUT)OUT.gain.value=on?.55:0;if(on)wake();ambGoLater()}
 // the game says what happened in English: the sound is chosen from that text
-const RULES=[[/^Level \d/,'level'],[/^✓|All five tasks/,'task'],[/Golden bone|All 15 stars/,'gold'],[/^\+1 bone|^\+\d+ .*bones/,'bone'],[/Splash! He hosed|washed you back/,'bad'],[/Splash/,'splash'],[/^GRRR/,'growl'],[/fox runs away/,'bark'],[/Meow|Meeow/,'meow'],[/^Beep/,'horn'],
+const RULES=[[/^Meh-eh/,'baa'],[/took a hen/,'hen'],[/^Waaah/,'bad'],[/^Level \d/,'level'],[/^✓|All five tasks/,'task'],[/Golden bone|All 15 stars/,'gold'],[/^\+1 bone|^\+\d+ .*bones/,'bone'],[/Splash! He hosed|washed you back/,'bad'],[/Splash/,'splash'],[/^GRRR/,'growl'],[/fox runs away/,'bark'],[/Meow|Meeow/,'meow'],[/^Beep/,'horn'],
  [/[Bb]ack to the start|^Missed|^Miss!|^Wrong|^Slipped|Too much bait|dropped it|Distracted|^Pinch|Jumped on the tunnel|took a hen|bus left|−3 seconds|Meh-eh|hosed|cried|No internet|^🔒|backs down this time/,'bad'],
- [/^Knocked/,'thud'],[/^Fetch/,'bark'],[/^Zzz/,'sleep'],[/^Pull!/,'pull'],[/^Get ready/,'count'],[/Good dog|Nice jump|Through the tunnel|^Good|Perfect|Clear|^Got |^Found|Delivered|^Safe|^Caught|^Dug|^Lick|friend now|Good to see|Zoomies|Rested|marked|Bought|^Learned|You found|Speed|backs down|in the pen|Walk done|Smooth|Nice and close|Sent|Sheep/,'good']];
+ [/^Knocked/,'thud'],[/^Go!/,'go'],[/^\d$/,'count'],[/^\d+\/\d+/,'bone'],[/^Fetch/,'bark'],[/^Zzz/,'sleep'],[/^Pull!/,'pull'],[/^Get ready/,'count'],[/Good dog|Nice jump|Through the tunnel|^Good|Perfect|Clear|^Got |^Found|Delivered|^Safe|^Caught|^Dug|^Lick|friend now|Good to see|Zoomies|Rested|marked|Bought|^Learned|You found|Speed|backs down|in the pen|Walk done|Smooth|Nice and close|Sent|Sheep/,'good']];
 export function forText(t){for(const[r,k]of RULES)if(r.test(t)){play(k);return}}
 
 const ambGoLater=()=>{if(!A)return;on?ambGo():ambStop()};
 /* ---- the second file: places and big games. It comes only when a place asks for it ---- */
-const R2={"waves":[0.06,3.2,1],"wind":[3.46,6,1],"rain":[9.66,5,1],"birds":[14.86,9,1],"crick":[24.06,4,1],"river":[28.26,4,1],"road":[32.46,5,1],"eng":[37.66,0.6025,1],"steam":[38.4625,4,1],"mach":[42.6625,3,1],"thund":[45.8025,3],"roar":[48.8825,2.6],"roar2":[51.5625,0.2627],"roar3":[51.9053,0.9507],"howl":[52.936,0.4929],"boom":[53.5089,1.8],"cannon":[55.3889,1.3883],"hit1":[56.8573,0.1752],"hit2":[57.1125,0.1224],"wood":[57.3149,0.1999],"metal":[57.5948,0.4737],"glass":[58.1485,0.2688],"stone":[58.4973,0.3495],"spring":[58.9268,0.4987],"plop":[59.5055,0.0516],"bell":[59.6371,0.9515],"gong":[60.6686,1.1051],"door":[61.8537,0.293],"box":[62.2267,0.275],"sw1":[62.5817,0.0897],"sw2":[62.7514,0.0806],"sw3":[62.912,0.1073],"splash":[63.0993,0.5259],"ghost":[63.7052,0.2493],"cute":[64.0345,0.5],"baa":[64.6145,0.7866],"gull":[65.4811,2],"wet":[67.5611,0.2251],"wstep":[67.8662,0.185],"mstep":[68.1311,0.3997]};
-let B2=null,S2=0,ask2=0;
+const R2={"waves":[0.06,3.2,1],"wind":[3.46,6,1],"rain":[9.66,5,1],"birds":[14.86,9,1],"crick":[24.06,4,1],"river":[28.26,4,1],"road":[32.46,5,1],"eng":[37.66,0.6025,1],"steam":[38.4625,4,1],"mach":[42.6625,3,1],"thund":[45.8025,3],"roar":[48.8825,2.6],"roar2":[51.5625,0.2627],"roar3":[51.9053,0.9507],"howl":[52.936,0.4929],"boom":[53.5089,1.8],"cannon":[55.3889,1.3883],"hit1":[56.8573,0.1752],"hit2":[57.1125,0.1224],"wood":[57.3149,0.1999],"metal":[57.5948,0.4737],"glass":[58.1485,0.2688],"stone":[58.4973,0.3495],"spring":[58.9268,0.4987],"plop":[59.5055,0.0516],"bell":[59.6371,0.9515],"gong":[60.6686,1.1051],"door":[61.8537,0.293],"box":[62.2267,0.275],"sw1":[62.5817,0.0897],"sw2":[62.7514,0.0806],"sw3":[62.912,0.1073],"splash":[63.0993,0.5259],"ghost":[63.7052,0.2493],"cute":[64.0345,0.5],"baa":[64.6145,0.7866],"gull":[65.4811,2],"wet":[67.5611,0.2251],"wstep":[67.8662,0.185],"mstep":[68.1311,0.3997],"crow":[68.6109,0.4228],"crow2":[69.1136,0.6009],"hen":[69.7945,0.999],"hen2":[70.8736,1.5717],"fox":[72.5252,1.3],"fox2":[73.9052,0.5903],"owl":[74.5755,2.9985],"owl2":[77.654,2.8188],"dolphin":[80.5528,1.8],"dolphin2":[82.4328,1.8],"camel":[84.3128,0.5875],"wings":[84.9803,0.5008],"wings2":[85.5612,1.0539],"scarab":[86.6951,1.3994],"rockfall":[88.1745,2.5822],"rockfall2":[90.8367,2.8],"crash":[93.7167,0.6007],"crash2":[94.3974,2.0775],"fire":[96.5549,0.6391],"fire2":[97.274,1.7999],"net":[99.1539,0.4133],"chute":[99.6472,0.5441],"chute2":[100.2713,2],"rush":[102.3513,1.2651],"sand":[103.6964,2.2],"beat":[105.9764,0.6598],"hey":[106.7162,0.6463],"hey2":[107.4425,0.3384],"bump":[107.8609,0.1567],"bump2":[108.0976,0.3576],"bump3":[108.5352,0.6],"bump4":[109.2152,0.2005],"spl1":[109.4957,1.4133],"spl2":[110.989,1.4985],"spl3":[112.5675,1.5],"shake":[114.1475,1.0965],"shake2":[115.324,1.3],"shake3":[116.704,1.3],"swim":[118.144,3,1],"under":[121.344,4,1]};
+// recordings from freesound.org, all CC0; where there are more of one kind they take turns: [names, loudness of each]
+const VAR={crow:['crow','crow2'],hen:['hen','hen2'],fox:['fox','fox2'],owl:['owl','owl2'],dolphin:['dolphin','dolphin2'],wings:['wings','wings2',1.5],rockfall:['rockfall','rockfall2',1.2],crash:['crash','crash2'],fire:['fire','fire2'],chute:['chute','chute2'],hey:['hey','hey2'],bump:['bump','bump2','bump3','bump4'],splash:['splash','spl1','spl2','spl3',1.25],shake:['shake','shake2','shake3',1.5]},GAIN={scarab:1.8,sand:1.5};let vi=0;let B2=null,S2=0,ask2=0;
 async function fetch2(){if(ask2||!A)return;ask2=1;try{const b=await(await fetch((globalThis.SOUNDS_URL||'./sounds.m4a').replace('sounds.m4a','sounds2.m4a'))).arrayBuffer();const x=await new Promise((y,n)=>{const p=A.decodeAudioData(b,y,n);if(p&&p.catch)p.catch(n)});
  // the shift of this browser, measured on the thunder's neighbour: the first loud sample after the silence before the cannon
  const d=x.getChannelData(0),r=x.sampleRate,a=(R2.cannon[0]-.07)*r|0;let i=a;while(i<a+r*.4&&Math.abs(d[i])<.03)i++;S2=Math.max(0,Math.min(.1,i/r-R2.cannon[0]));B2=x;ambGo()}catch(e){ask2=0}}
 // one recording of the second file: loudness, speed, left/right (-1..1), muffled below, later by
+// a recording for the park: the second file is asked for at the first need
+const two=(k,v,r)=>{if(!B2){fetch2();return false}return fx(k,v,r)};
 export function fx(k,v=1,rate=1,pan=0,lp=0,late=0){if(!on||!A||A.state!='running'||!B2||!R2[k])return false;const t=performance.now();if(t-(last['2'+k]||-1e9)<60)return true;last['2'+k]=t;log.push(k);if(log.length>200)log.shift();
- const[s,d]=R2[k],q=A.createBufferSource(),g=A.createGain();q.buffer=B2;q.playbackRate.value=rate;g.gain.value=v;let e=q;if(lp){const f=A.createBiquadFilter();f.type='lowpass';f.frequency.value=lp;e.connect(f);e=f}e.connect(g);if(pan&&A.createStereoPanner){const p=A.createStereoPanner();p.pan.value=Math.max(-1,Math.min(1,pan));g.connect(p);p.connect(OUT)}else g.connect(OUT);q.start(now()+late,s+S2,d);return true}
+ let kk=k;v*=GAIN[k]||1;const V=VAR[k];if(V){const n=V.filter(x=>typeof x=='string');if(n.length<V.length)v*=V[V.length-1];kk=n[vi=(vi+1+Math.floor(Math.random()*(n.length-1)))%n.length]}
+ const[s,d,lo]=R2[kk],q=A.createBufferSource(),g=A.createGain();q.buffer=B2;q.playbackRate.value=rate;g.gain.value=v;if(lo){g.gain.setValueAtTime(0,now()+late);g.gain.linearRampToValueAtTime(v,now()+late+.15);g.gain.setTargetAtTime(0,now()+late+d/rate-.7,.18)}let e=q;if(lp){const f=A.createBiquadFilter();f.type='lowpass';f.frequency.value=lp;e.connect(f);e=f}e.connect(g);if(pan&&A.createStereoPanner){const p=A.createStereoPanner();p.pan.value=Math.max(-1,Math.min(1,pan));g.connect(p);p.connect(OUT)}else g.connect(OUT);q.start(now()+late,s+S2,d);return true}
 // the air of a place: [[name, loudness, speed, muffled below], …]; a new list fades the old one out
 let AMB=[],AMBL=[],AMBK='';
 function ambStop(){for(const a of AMB)try{a.g.gain.cancelScheduledValues(now());a.g.gain.setTargetAtTime(0,now(),.25);a.q.stop(now()+1.4)}catch(e){}AMB=[]}
