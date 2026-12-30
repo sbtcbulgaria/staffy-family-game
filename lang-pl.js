@@ -1629,4 +1629,10 @@ New place: the Ninja Park!: {0}. Follow the golden trail!	Nowe miejsce: Ninja Pa
 New place: the Desert!	Nowe miejsce: Pustynia!
 New place: the Desert!: {0}	Nowe miejsce: Pustynia! {0}
 New place: the Desert!: {0}. Follow the golden trail!	Nowe miejsce: Pustynia! {0}. Idź za złotym śladem!
+Feed your dog, give it water and put it to bed.	Nakarm psa, daj mu wodę i połóż go spać.
+Bottom left. A little to walk, all the way to run.	Na dole po lewej. Lekko: idzie. Do końca: biegnie.
+Golden trail	Złoty ślad
+It leads you to what comes next.	Prowadzi do tego, co dalej.
+18 places full of games. They open as your level grows.	18 miejsc pełnych gier. Otwierają się z twoim poziomem.
+5 small games every day, from level 4.	5 małych gier każdego dnia, od poziomu 4.
 `;

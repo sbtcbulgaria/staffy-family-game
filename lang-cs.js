@@ -1629,4 +1629,10 @@ New place: the Ninja Park!: {0}. Follow the golden trail!	Nové místo: Ninja pa
 New place: the Desert!	Nové místo: Poušť!
 New place: the Desert!: {0}	Nové místo: Poušť! {0}
 New place: the Desert!: {0}. Follow the golden trail!	Nové místo: Poušť! {0}. Jdi po zlaté stopě!
+Feed your dog, give it water and put it to bed.	Nakrm psa, dej mu vodu a ulož ho spát.
+Bottom left. A little to walk, all the way to run.	Vlevo dole. Trochu: jde. Naplno: běží.
+Golden trail	Zlatá stopa
+It leads you to what comes next.	Vede tě k tomu, co je dál.
+18 places full of games. They open as your level grows.	18 míst plných her. Otevírají se s tvou úrovní.
+5 small games every day, from level 4.	5 malých her každý den, od úrovně 4.
 `;

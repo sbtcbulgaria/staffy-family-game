@@ -2186,4 +2186,10 @@ Falling leaves	Frunze în cădere
 Snow and ice	Zăpadă și gheață
 The world under one roof	Lumea într-un singur loc
 Every evening has other games. Tonight's mix is new.	În fiecare seară sunt alte jocuri. Programul de azi este nou.
+Feed your dog, give it water and put it to bed.	Dă-i de mâncare și apă și culcă-l.
+Bottom left. A little to walk, all the way to run.	Stânga jos. Puțin: merge. Până la capăt: aleargă.
+Golden trail	Urma aurie
+It leads you to what comes next.	Te duce la ce urmează.
+18 places full of games. They open as your level grows.	18 locuri pline de jocuri. Se deschid când crești în nivel.
+5 small games every day, from level 4.	5 jocuri mici în fiecare zi, de la nivelul 4.
 `;

@@ -1629,4 +1629,10 @@ New place: the Ninja Park!: {0}. Follow the golden trail!	Áit nua: Páirc Ninja
 New place: the Desert!	Áit nua: An Fásach!
 New place: the Desert!: {0}	Áit nua: An Fásach! {0}
 New place: the Desert!: {0}. Follow the golden trail!	Áit nua: An Fásach! {0}. Lean an rian órga!
+Feed your dog, give it water and put it to bed.	Tabhair bia agus uisce do do mhadra agus cuir a chodladh é.
+Bottom left. A little to walk, all the way to run.	Ag bun ar chlé. Beagán: siúl. Go hiomlán: rith.
+Golden trail	Rian órga
+It leads you to what comes next.	Treoraíonn sé thú go dtí an chéad rud eile.
+18 places full of games. They open as your level grows.	18 áit lán de chluichí. Osclaíonn siad de réir mar a ardaíonn do leibhéal.
+5 small games every day, from level 4.	5 chluiche bheaga gach lá, ó leibhéal 4.
 `;

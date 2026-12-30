@@ -2186,4 +2186,10 @@ Falling leaves	Foglie d'autunno
 Snow and ice	Neve e ghiaccio
 The world under one roof	Il mondo in un solo posto
 Every evening has other games. Tonight's mix is new.	Ogni sera ci sono altri giochi. Il programma di stasera è nuovo.
+Feed your dog, give it water and put it to bed.	Dagli da mangiare e da bere e mettilo a dormire.
+Bottom left. A little to walk, all the way to run.	In basso a sinistra. Poco per camminare, tutto per correre.
+Golden trail	Scia dorata
+It leads you to what comes next.	Ti porta alla prossima cosa da fare.
+18 places full of games. They open as your level grows.	18 posti pieni di giochi. Si aprono quando sali di livello.
+5 small games every day, from level 4.	5 piccoli giochi ogni giorno, dal livello 4.
 `;

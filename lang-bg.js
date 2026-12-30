@@ -2186,4 +2186,10 @@ Falling leaves	Есенни листа
 Snow and ice	Сняг и лед
 The world under one roof	Светът на едно място
 Every evening has other games. Tonight's mix is new.	Всяка вечер има други игри. Тазвечерната програма е нова.
+Feed your dog, give it water and put it to bed.	Нахрани кучето, дай му вода и го сложи да спи.
+Bottom left. A little to walk, all the way to run.	Долу вляво. Леко: ходи. Докрай: тича.
+Golden trail	Златна следа
+It leads you to what comes next.	Води те към следващото нещо.
+18 places full of games. They open as your level grows.	18 места, пълни с игри. Отварят се, докато вдигаш ниво.
+5 small games every day, from level 4.	5 малки игри всеки ден, от ниво 4.
 `;

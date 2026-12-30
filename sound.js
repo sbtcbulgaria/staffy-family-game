@@ -57,6 +57,8 @@ const S={
  msg:[3,()=>seq([880,1175],.08,.15,.1)],
  whistle:[4,()=>{for(const f of[740,880,1108])tone(f,now(),.75,.055,'triangle',f*.985);noise(now(),.75,.03,'bandpass',2400,1)}],
  air:[2,()=>noise(now(),.32,.16,'bandpass',500,.8,1500,.07)],
+ // the dog hits something: a soft thump, no crying
+ thud:[5,o=>{const v=o||1;rec('step3',now(),1.1*v,vary(.5,.1),420);tone(105,now(),.13,.34*v,'sine',52)},25],
  fall:[3,()=>tone(620,now(),.5,.1,'triangle',160)],
  tick:[1,()=>tone(1500,now(),.03,.05,'square')],
  drip:[1,()=>tone(900,now(),.09,.05,'sine',1500)],
@@ -69,8 +71,8 @@ export const log=[],canVibrate=()=>!!navigator.vibrate&&/Mobi|Android/i.test(nav
 export function set(s,v){on=!!s;vib=!!v;if(OUT)OUT.gain.value=on?.55:0;if(on)wake();ambGoLater()}
 // the game says what happened in English: the sound is chosen from that text
 const RULES=[[/^Level \d/,'level'],[/^✓|All five tasks/,'task'],[/Golden bone|All 15 stars/,'gold'],[/^\+1 bone|^\+\d+ .*bones/,'bone'],[/Splash! He hosed|washed you back/,'bad'],[/Splash/,'splash'],[/^GRRR/,'growl'],[/fox runs away/,'bark'],[/Meow|Meeow/,'meow'],[/^Beep/,'horn'],
- [/[Bb]ack to the start|^Missed|^Miss!|^Wrong|^Slipped|Knocked|Too much bait|dropped it|Distracted|^Pinch|Jumped on the tunnel|took a hen|bus left|−3 seconds|Meh-eh|hosed|cried|No internet|^🔒|backs down this time/,'bad'],
- [/^Fetch/,'bark'],[/^Zzz/,'sleep'],[/^Pull!/,'pull'],[/^Get ready/,'count'],[/Good dog|Nice jump|Through the tunnel|^Good|Perfect|Clear|^Got |^Found|Delivered|^Safe|^Caught|^Dug|^Lick|friend now|Good to see|Zoomies|Rested|marked|Bought|^Learned|You found|Speed|backs down|in the pen|Walk done|Smooth|Nice and close|Sent|Sheep/,'good']];
+ [/[Bb]ack to the start|^Missed|^Miss!|^Wrong|^Slipped|Too much bait|dropped it|Distracted|^Pinch|Jumped on the tunnel|took a hen|bus left|−3 seconds|Meh-eh|hosed|cried|No internet|^🔒|backs down this time/,'bad'],
+ [/^Knocked/,'thud'],[/^Fetch/,'bark'],[/^Zzz/,'sleep'],[/^Pull!/,'pull'],[/^Get ready/,'count'],[/Good dog|Nice jump|Through the tunnel|^Good|Perfect|Clear|^Got |^Found|Delivered|^Safe|^Caught|^Dug|^Lick|friend now|Good to see|Zoomies|Rested|marked|Bought|^Learned|You found|Speed|backs down|in the pen|Walk done|Smooth|Nice and close|Sent|Sheep/,'good']];
 export function forText(t){for(const[r,k]of RULES)if(r.test(t)){play(k);return}}
 
 const ambGoLater=()=>{if(!A)return;on?ambGo():ambStop()};
