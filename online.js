@@ -107,4 +107,4 @@ export const note={on:()=>ON&&!!(PUSH.url&&PUSH.key),is:()=>localStorage.getItem
  // I came to the park: the server calls the others who said yes (it keeps the limits)
  here(lang){if(!note.on())return;const n=Date.now();if(n-(+localStorage.getItem(NK+'-t')||0)<6e5)return;localStorage.setItem(NK+'-t',n);if(note.is())nLang(lang);nCall('/here').catch(()=>{})},
  // the game was closed: from now on this phone can be called again. Plain text, so the browser asks nothing first
- bye(){if(!note.on()||!note.is())return;localStorage.removeItem(NK+'-t');auth.currentUser.getIdToken().then(token=>fetch(PUSH.url+'/bye',{method:'POST',keepalive:true,headers:{'content-type':'text/plain'},body:JSON.stringify({token})})).catch(()=>{})}};
+ bye(){if(!note.on()||!note.is())return;localStorage.removeItem(NK+'-t');auth.currentUser?.getIdToken().then(token=>fetch(PUSH.url+'/bye',{method:'POST',keepalive:true,headers:{'content-type':'text/plain'},body:JSON.stringify({token})})).catch(()=>{})}};

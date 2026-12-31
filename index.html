@@ -151,7 +151,7 @@ button{font-family:inherit}
 <div class="sp" aria-hidden="true"><svg viewBox="0 0 44 44"><g transform="rotate(-35 22 22)" fill="#fffaf0" stroke="#b98a4a" stroke-width="2" stroke-linejoin="round"><path d="M12 18.500a5 5 0 1 0-7 3.500 5 5 0 1 0 7 3.500h20a5 5 0 1 0 7-3.500 5 5 0 1 0-7-3.500z"/></g></svg></div>
 <div class="br"><i id="ldi"></i></div><div id="ldt"></div><button id="ldb"></button></div>
 <script>/* error log: technical facts only (what broke, where, speed, kind of phone), never names, messages or e-mails */
-(function(){var V='31.12-1',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
+(function(){var V='31.12-2',Q=[],n=0,seen={};try{Q=JSON.parse(localStorage.getItem('staffy3d-log'))||[]}catch(e){}
 window.LOG={add:function(k,m,f){m=String(m||'').replace(/https?:\/\/[^\s?)]*\//g,'').replace(/\S+@\S+/g,'').slice(0,300);var w='';try{w=window.WHERE?WHERE():'loading'}catch(e){}var id=k+(k=='slow'?w:m);if(seen[id]||n>=12)return;seen[id]=1;n++;Q.push({k:k,m:m||'-',w:String(w).slice(0,60),d:navigator.userAgent.slice(0,200),v:V,f:Math.round(f||0)});if(Q.length>20)Q.shift();LOG.keep();LOG.flush()},
  keep:function(){try{localStorage.setItem('staffy3d-log',JSON.stringify(Q))}catch(e){}},send:null,
  flush:function(){if(!LOG.send||!Q.length||LOG.busy)return;LOG.busy=1;var o=Q[0];LOG.send(o).then(function(){Q.shift();LOG.keep();LOG.busy=0;LOG.flush()},function(e){LOG.busy=0;if(/PERMISSION/i.test(String(e&&(e.code||e.message)||e))){Q.length=0;LOG.keep();LOG.send=null}})}};
@@ -3164,7 +3164,7 @@ const LITE=/[?&]lite/.test(location.search),QL=[[2,1024],[1.6,1024],[1.25,512],[
 function qSet(i){qi=i;if(LITE)return;const[r,s]=QL[i];R.setPixelRatio(Math.min(r,devicePixelRatio||1));resize();const on=s>0;if(sun.castShadow!=on)sun.castShadow=on;if(on&&sun.shadow.mapSize.x!=s){sun.shadow.mapSize.set(s,s);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null}}}
 if(!ST.qv){ST.qv=1;delete ST.qi} // older versions took loading stops for a weak phone and kept the lowest picture for good
 const QTOP=matchMedia('(pointer:coarse)').matches?1:0; // the best step the game goes back to by itself
-function qMode(){const m=ST.qm||'auto';qSet(m=='high'?0:m=='low'?4:Math.max(0,Math.min(5,(ST.qi??(matchMedia('(pointer:coarse)').matches?2:0))-1)));qS={n:0,s:0,bad:0,skip:3,b0:0,from:qi,off:m!='auto'||LITE}}
+function qMode(){const m=ST.qm||'auto';qSet(m=='high'?0:m=='low'?4:Math.max(0,Math.min(5,(ST.qi??(matchMedia('(pointer:coarse)').matches?2:0))-1)));qS={n:0,s:0,bad:0,skip:3,b0:0,from:qi,off:m!='auto'||LITE||Date.now()-(+sessionStorage.getItem('champ-cap')||0)<6e5}}
 function qStep(ms){const q=qS;if(q.off||document.hidden||mode=='emb')return;if(mode=='race'&&RC2&&RC2.go<=0){q.n=q.s=0;return}if(ms>400){q.n=q.s=0;q.skip=Math.max(q.skip,1);return}q.s+=Math.min(ms,70);q.n++;if(q.s<2000)return;const a=q.s/q.n;q.n=q.s=0;if(q.skip>0){q.skip--;return}
  if(a<25){q.bad=0;if(q.b0&&ST.qi!=qi){ST.qi=qi;save()}q.b0=0;q.from=qi;
   // smooth for about 12 seconds: one step nicer again. If that was too much, it goes back and stays there until the next start
@@ -3172,7 +3172,9 @@ function qStep(ms){const q=qS;if(q.off||document.hidden||mode=='emb')return;if(m
   if(QL[qi-1][1]&&!QL[qi][1]){if(ST.qi!=qi){ST.qi=qi;save()}return} // shadows come back at the next start, switching them on now would stop the picture
   qSet(qi-1);q.up=1;q.skip=1;ST.qi=qi;save();return}
  q.good=0;if(q.up)q.cap=1;
- const v=a>45;if(++q.bad<2&&!v)return;q.bad=0;if(!q.b0)q.b0=a;if(qi<QL.length-1){qSet(Math.min(QL.length-1,qi+(v?2:1)));q.skip=1;return}
+ const v=a>45;if(++q.bad<2&&!v)return;q.bad=0;
+ // one lighter step brought nothing and the phone stays near 30 frames: a battery saver. Every new size can blink black on an iPhone, so back at once and no more steps for a while
+ if(q.b0&&q.b0<38&&a<38&&a>q.b0*.88){qSet(q.from);q.off=true;try{sessionStorage.setItem('champ-cap',Date.now())}catch(e){}return}if(!q.b0)q.b0=a;if(qi<QL.length-1){qSet(Math.min(QL.length-1,qi+(v?2:1)));q.skip=1;return}
  // the lowest step did not help (for example a battery saver that limits every page to 30 frames): give the nice picture back
  if(a>q.b0*.88)qSet(q.from);else{ST.qi=qi;save()}q.off=true}
 const joyV=new THREE.Vector3();joyShow();let shF=false;const LS={n:0,s:0,w:'',max:0,min:0,ms:0};window.WHERE=()=>mode+(mode=='race'&&RC2?' '+RC2.g:mode=='mis'&&MS?' '+(MS.M&&MS.M.type||''):'')+' q'+qi;
