@@ -43,6 +43,14 @@ export async function invites(){const have=await slow(val('slots/'+me.uid))||{},
   let v=await slow(val('invites/'+c));if(!v){v={by:me.uid,t:Date.now(),slot:i};await slow(F.set(at('invites/'+c),v))}out.push({c,used:!!v.used})}return out}
 export async function extraInvite(){const c=newCode();await slow(F.set(at('invites/'+c),{by:me.uid,t:Date.now()}));return c}
 export async function wipe(){if(ON&&me.member){await slow(F.update(at('users/'+me.uid),{save:'',t:Date.now()}));lastSent=''}}
+// the whole profile goes: own messages and photos, the dog, the save, the login. The password is asked again.
+export async function erase(pw,known=[]){const u=auth.currentUser;if(!u||!u.email)throw{code:'net'};await slow(F.signInWithEmailAndPassword(auth,u.email,pw));const id=me.uid;
+ if(note.on())await note.stop().catch(()=>{});
+ const room=async b=>{const a=await slow(val(b+'/m'),30000)||{},o={};for(const k in a)if(a[k].u==id){o['m/'+k]=null;if(a[k].p)o['p/'+k]=null}if(Object.keys(o).length)await slow(F.update(at(b),o),30000)};
+ await room('chat');const all=[...new Set([...Object.keys(await slow(val('dogs'))||{}),...known])].filter(x=>x!=id);
+ for(let i=0;i<all.length;i+=12)await Promise.all(all.slice(i,i+12).map(x=>room('dm/'+[id,x].sort().join('_'))));
+ for(const k in await slow(val('ev/'+id))||{})await slow(F.remove(at('ev/'+id+'/'+k)));
+ await live.leave();await slow(F.remove(at('dogs/'+id)));await slow(F.update(at('users/'+id),{save:null,t:null}));await slow(F.deleteUser(auth.currentUser));me.uid=null;me.member=false}
 /* ---- live park, chat, rankings ---- */
 export const live={
  profile:d=>slow(F.set(at('dogs/'+me.uid),d)),

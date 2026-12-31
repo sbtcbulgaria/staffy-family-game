@@ -939,7 +939,7 @@ This game has already started	Questa partita è già iniziata
 came to the park 🐾	è arrivato al parco
 Level {6}	Livello {6}
 Walk to {13}	Vai da {13}
-Only you two see this chat in the game. Messages are stored in the game database, which the club runs.	Solo voi due vedete questa chat nel gioco. I messaggi sono salvati nel database del gioco, gestito dal club.
+Only you two see this chat in the game. Messages are stored in the game database.	Solo voi due vedete questa chat nel gioco. I messaggi sono salvati nel database del gioco.
 : only you right now	: solo tu per ora
 <b>{0} online</b>{1}. Everyone in the game can read this.	<b>{0} online</b>{1}. Tutti nel gioco possono leggere qui.
 not in the park	non è nel parco
@@ -1508,6 +1508,7 @@ Decline	Rifiuto
 Go now	Vai ora
 Invite again	Invita di nuovo
 Accepted ✓ You go there right after this game.	Accettato ✓ Ci vai subito dopo questa partita.
+You left the park. This game is over	Sei fuori dal parco. Questa partita è finita
 Accepted ✓ This game is over, you can go.	Accettato ✓ Questa partita è finita, puoi andare.
 You are playing with people now. If you accept, you go there after this game.	Ora stai giocando con altre persone. Se accetti, ci vai dopo questa partita.
 If you accept, the game you are in now stops.	Se accetti, la partita che stai giocando si ferma.
@@ -1671,7 +1672,7 @@ Every other place is locked until you reach its level. Points come from games, m
 <b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Giocare con altri:</b> l’Arena sportiva, il Ring e i giochi con un amico sono per un massimo di 5 cani online.
 Your dog can swim in the Lake and at the Beach	Il cane può nuotare nel Lago e in Spiaggia
 Your dog sees paw prints in the Forest	Il cane vede le impronte nella Foresta
-Follow the golden trail and press the green button	Segui la scia d’oro e premi il pulsante verde
+Follow the golden trail and press the orange button	Segui la scia d’oro e premi il pulsante arancione
 Open the Map and tap the boss	Apri la Mappa e tocca il boss
 You are a Champion: this place is open for you now	Sei un Campione: questo posto ora è aperto per te
 Collect points in the Sports Arena, the Show Ring and Bone Drop	Raccogli punti nell’Arena sportiva, nel Ring e nella Pioggia di ossi
@@ -1692,10 +1693,10 @@ Got you! Now {0} chases you	Preso! Ora {0} insegue te
 Too fast! Now {0} chases you	Troppo veloce! Ora {0} insegue te
 {0} took the bone!	{0} ha preso l’osso!
 You took it! Run home!	L’hai preso! Corri al cerchio!
-Run after the other dog. The green button is a sprint	Insegui l’altro cane. Il pulsante verde è lo scatto
+Run after the other dog. The orange button is a sprint	Insegui l’altro cane. Il pulsante arancione è lo scatto
 Take the golden bone and run to your green circle	Prendi l’osso d’oro e corri al tuo cerchio verde
 Catch {0}! {1} s	Prendi {0}! {1} s
-The green button is a sprint	Il pulsante verde è lo scatto
+The orange button is a sprint	Il pulsante arancione è lo scatto
 Run away! {0} s	Scappa! {0} s
 Turn sharply, sprint, or jump over	Svolta di colpo, scatta o salta
 Run home! {0} : {1} · {2} s	Corri al cerchio! {0} : {1} · {2} s
@@ -1857,7 +1858,7 @@ The sky in the mirror	Il cielo nello specchio
 Rings of light	Anelli di luce
 One heart, many tiles	Un cuore, tante piastrelle
 Rainbow rocket	Razzo arcobaleno
-<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Missioni del giorno</b> (dal livello 4, alla bacheca col sole e nel menu): 5 piccoli giochi ogni giorno, ognuno con una sorpresa: turbo, specchio, gigante, mini, disco, vecchio film, d’oro o un cuore. Completali tutti e 5 e si apre il <b>tesoro del giorno</b>. Torna ogni giorno: il tesoro cresce e ogni 7 giorni contiene qualcosa del negozio.
+<b>☀️ Daily missions</b> (from level 2, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Missioni del giorno</b> (dal livello 2, alla bacheca col sole e nel menu): 5 piccoli giochi ogni giorno, ognuno con una sorpresa: turbo, specchio, gigante, mini, disco, vecchio film, d’oro o un cuore. Completali tutti e 5 e si apre il <b>tesoro del giorno</b>. Torna ogni giorno: il tesoro cresce e ogni 7 giorni contiene qualcosa del negozio.
 Level {0} · {1}/{2} · {3}	Livello {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> da piccolo cucciolo è diventato una leggenda. Il <b>collare d'oro</b> è tuo e il tuo nome è nella <b>Hall of Fame</b>.
 {0} points to level {1}	{0} punti al livello {1}
@@ -2191,5 +2192,46 @@ Bottom left. A little to walk, all the way to run.	In basso a sinistra. Poco per
 Golden trail	Scia dorata
 It leads you to what comes next.	Ti porta alla prossima cosa da fare.
 18 places full of games. They open as your level grows.	18 posti pieni di giochi. Si aprono quando sali di livello.
-5 small games every day, from level 4.	5 piccoli giochi ogni giorno, dal livello 4.
+5 small games every day, from level 2.	5 piccoli giochi ogni giorno, dal livello 2.
+Rules and privacy	Regole e privacy
+What the game keeps and your rights	Cosa conserva il gioco e i tuoi diritti
+Short and in plain words	In breve e con parole semplici
+By making a profile you accept the rules of the game.	Creando un profilo accetti le regole del gioco.
+House rules	Regole del gioco
+Be kind. No insults, threats, hate or indecent photos.	Sii gentile. Niente insulti, minacce, odio o foto indecenti.
+Send only photos that are yours. If another person is in the photo, ask them first.	Invia solo foto tue. Se nella foto c’è un’altra persona, chiedile prima.
+Do not write addresses, phone numbers, passwords or bank details in the chat.	Non scrivere in chat indirizzi, telefoni, password o dati bancari.
+The chat and the photos are only for people aged 16 or over.	La chat e le foto sono solo per chi ha almeno 16 anni.
+You can block or report a player from the message itself. Anyone who breaks the rules can be removed from the game.	Puoi bloccare o segnalare un giocatore dal suo messaggio. Chi non rispetta le regole può essere escluso dal gioco.
+Points, bones and prizes are only for fun. They have no value in money.	Punti, ossi e premi sono solo per divertimento. Non valgono denaro.
+The game is free. We look after it, but we cannot promise that it will always work without a break.	Il gioco è gratuito. Ce ne prendiamo cura, ma non possiamo promettere che funzioni sempre senza interruzioni.
+What the game keeps	Cosa conserva il gioco
+Your email and password, for logging in. Other players do not see the email. Nobody sees the password, not even us.	La tua email e la password, per accedere. Gli altri giocatori non vedono l’email. La password non la vede nessuno, nemmeno noi.
+Your dog, country, level, points and progress. Other players see your dog with its name, country, level and points, and where it is in the park.	Il tuo cane, il paese, il livello, i punti e i progressi. Gli altri vedono il tuo cane con nome, paese, livello e punti, e dove si trova nel parco.
+The messages and photos you send. Private messages are for you and the other player, but whoever runs the game can technically open them.	I messaggi e le foto che invii. I messaggi privati sono per te e l’altro giocatore, ma chi gestisce il gioco tecnicamente può aprirli.
+For the chat: whether you are 16, or the month when the chat opens for you. Nothing else about your age.	Per la chat: se hai 16 anni, oppure il mese in cui si aprirà per te. Nient’altro sulla tua età.
+If you turn on notifications: the address your phone gives for them.	Se attivi le notifiche: l’indirizzo che il tuo telefono fornisce per riceverle.
+If something breaks: what broke, and the kind of phone and browser. No names and no messages.	Se qualcosa si rompe: cosa si è rotto e il tipo di telefono e browser. Niente nomi né messaggi.
+There are no ads and no tracking. We do not sell your data.	Niente pubblicità e nessun tracciamento. Non vendiamo i tuoi dati.
+Why and where	Perché e dove
+We need this so that you can log in, play with others and be safe in the game.	Ci serve perché tu possa accedere, giocare con gli altri ed essere al sicuro nel gioco.
+The game data is with Google Firebase, on servers in the European Union. The login may also be handled outside it. Notifications go through Cloudflare and the game page is on GitHub. These companies see the internet address of your phone.	I dati del gioco sono su Google Firebase, su server nell’Unione europea. L’accesso può essere gestito anche fuori. Le notifiche passano da Cloudflare e la pagina del gioco è su GitHub. Queste aziende vedono l’indirizzo internet del tuo telefono.
+Your data stays until you delete it or delete your profile. Reports about bad behaviour may stay longer.	I tuoi dati restano finché non li cancelli o non cancelli il profilo. Le segnalazioni per cattivo comportamento possono restare più a lungo.
+Your rights	I tuoi diritti
+You can ask to see your data, correct it, get a copy or have it deleted. Write to us and we answer within one month.	Puoi chiedere di vedere i tuoi dati, correggerli, averne una copia o farli cancellare. Scrivici e rispondiamo entro un mese.
+You can also complain to the data protection office in your country. In Bulgaria it is the Commission for Personal Data Protection.	Puoi anche fare reclamo all’autorità per la protezione dei dati del tuo paese. In Bulgaria è la Commissione per la protezione dei dati personali.
+Contact	Contatti
+The owner of the game in Bulgaria is responsible for it and for your data.	Il proprietario del gioco, in Bulgaria, è responsabile del gioco e dei tuoi dati.
+Delete my profile	Cancella il mio profilo
+This deletes your login, your dog, all points and progress, and the messages and photos you sent. It cannot be undone.	Vengono cancellati il tuo accesso, il cane, tutti i punti e i progressi, e i messaggi e le foto che hai inviato. Non si può annullare.
+Your password	La tua password
+Yes, delete everything	Sì, cancella tutto
+Deleting…	Cancellazione…
+Before the chat	Prima della chat
+When were you born? We ask only once.	Scegli il mese e l’anno di nascita. Lo chiediamo una volta sola.
+Month	Mese
+Year	Anno
+The chat is not open for you yet	La chat non è ancora aperta per te
+The chat and the photos will open later. Everything else in the game is yours to play.	La chat e le foto si apriranno più avanti. Tutto il resto del gioco è tuo.
+Type a name first	Scrivi prima un nome
 `;

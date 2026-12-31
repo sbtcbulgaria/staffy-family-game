@@ -770,7 +770,7 @@ Your started show will be replaced.	Tvoje rozehraná výstava se nahradí.
 {0} invites you	{0} tě zve
 came to the park 🐾	je v parku 🐾
 Level {6}	Úroveň {6}
-Only you two see this chat in the game. Messages are stored in the game database, which the club runs.	Tento chat ve hře vidíte jen vy dva. Zprávy jsou uložené v databázi hry, kterou spravuje klub.
+Only you two see this chat in the game. Messages are stored in the game database.	Tento chat ve hře vidíte jen vy dva. Zprávy jsou uložené v databázi hry.
 : only you right now	: teď jen ty
 <b>{0} online</b>{1}. Everyone in the game can read this.	<b>Online: {0}</b>{1}. Tohle si může přečíst každý ve hře.
 not in the park	není v parku
@@ -970,6 +970,7 @@ Decline	Odmítnout
 Go now	Jít hned
 Invite again	Pozvat znovu
 Accepted ✓ You go there right after this game.	Přijato ✓ Půjdeš tam hned po této hře.
+You left the park. This game is over	Jsi mimo park. Tahle hra skončila
 Accepted ✓ This game is over, you can go.	Přijato ✓ Tahle hra skončila, můžeš jít.
 You are playing with people now. If you accept, you go there after this game.	Právě hraješ s lidmi. Když přijmeš, půjdeš tam po této hře.
 If you accept, the game you are in now stops.	Když přijmeš, hra, kterou teď hraješ, skončí.
@@ -1099,7 +1100,7 @@ Every other place is locked until you reach its level. Points come from games, m
 <b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Hraní s lidmi:</b> Sportovní aréna, Výstavní kruh a hry s kamarádem jsou až pro 5 psů online.
 Your dog can swim in the Lake and at the Beach	Tvůj pes umí plavat v Jezeře a na Pláži
 Your dog sees paw prints in the Forest	Tvůj pes vidí v Lese otisky tlapek
-Follow the golden trail and press the green button	Jdi po zlaté stopě a zmáčkni zelené tlačítko
+Follow the golden trail and press the orange button	Jdi po zlaté stopě a zmáčkni oranžové tlačítko
 Open the Map and tap the boss	Otevři Mapu a ťukni na bosse
 You are a Champion: this place is open for you now	Máš titul Šampion: tohle místo je teď pro tebe otevřené
 Collect points in the Sports Arena, the Show Ring and Bone Drop	Sbírej body ve Sportovní aréně, Výstavním kruhu a Dešti kostí
@@ -1119,10 +1120,10 @@ Got you! Now {0} chases you	Mám tě! Teď tě honí {0}
 Too fast! Now {0} chases you	Moc rychlý! Teď tě honí {0}
 {0} took the bone!	Kost teď má {0}!
 You took it! Run home!	Máš ji! Utíkej domů!
-Run after the other dog. The green button is a sprint	Běž za druhým psem. Zelené tlačítko je sprint
+Run after the other dog. The orange button is a sprint	Běž za druhým psem. Oranžové tlačítko je sprint
 Take the golden bone and run to your green circle	Vezmi zlatou kost a běž do svého zeleného kruhu
 Catch {0}! {1} s	Chyť: {0}! {1} s
-The green button is a sprint	Zelené tlačítko je sprint
+The orange button is a sprint	Oranžové tlačítko je sprint
 Run away! {0} s	Utíkej! {0} s
 Turn sharply, sprint, or jump over	Prudce zatoč, sprintuj nebo přeskoč
 Run home! {0} : {1} · {2} s	Utíkej domů! {0} : {1} · {2} s
@@ -1272,7 +1273,7 @@ The sky in the mirror	Nebe v zrcadle
 Rings of light	Kruhy světla
 One heart, many tiles	Jedno srdce, mnoho dlaždic
 Rainbow rocket	Duhová raketa
-<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Denní mise</b> (od úrovně 4, u tabule se sluncem a v menu): každý den 5 malých her, každá s překvapením: turbo, zrcadlo, obr, mini, disko, starý film, zlatá nebo jedno srdce. Splň všech 5 a otevře se <b>poklad dne</b>. Přijď každý den: poklad roste a každý 7. den je v něm něco z obchodu.
+<b>☀️ Daily missions</b> (from level 2, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Denní mise</b> (od úrovně 2, u tabule se sluncem a v menu): každý den 5 malých her, každá s překvapením: turbo, zrcadlo, obr, mini, disko, starý film, zlatá nebo jedno srdce. Splň všech 5 a otevře se <b>poklad dne</b>. Přijď každý den: poklad roste a každý 7. den je v něm něco z obchodu.
 Level {0} · {1}/{2} · {3}	Úroveň {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b>: z malého štěněte legendou. <b>Zlatý obojek</b> je tvůj a tvoje jméno je v <b>Síni slávy</b>.
 {0} points to level {1}	{0} bodů do úrovně {1}
@@ -1634,5 +1635,46 @@ Bottom left. A little to walk, all the way to run.	Vlevo dole. Trochu: jde. Napl
 Golden trail	Zlatá stopa
 It leads you to what comes next.	Vede tě k tomu, co je dál.
 18 places full of games. They open as your level grows.	18 míst plných her. Otevírají se s tvou úrovní.
-5 small games every day, from level 4.	5 malých her každý den, od úrovně 4.
+5 small games every day, from level 2.	5 malých her každý den, od úrovně 2.
+Rules and privacy	Pravidla a soukromí
+What the game keeps and your rights	Co hra ukládá a jaká máš práva
+Short and in plain words	Krátce a jednoduše
+By making a profile you accept the rules of the game.	Vytvořením profilu přijímáš pravidla hry.
+House rules	Pravidla hry
+Be kind. No insults, threats, hate or indecent photos.	Chovej se slušně. Žádné urážky, výhrůžky, nenávist ani neslušné fotky.
+Send only photos that are yours. If another person is in the photo, ask them first.	Posílej jen vlastní fotky. Je-li na fotce někdo jiný, nejdřív se ho zeptej.
+Do not write addresses, phone numbers, passwords or bank details in the chat.	Do chatu nepiš adresy, telefony, hesla ani bankovní údaje.
+The chat and the photos are only for people aged 16 or over.	Chat a fotky jsou jen pro lidi od 16 let.
+You can block or report a player from the message itself. Anyone who breaks the rules can be removed from the game.	Hráče můžeš zablokovat nebo nahlásit přímo u jeho zprávy. Kdo pravidla porušuje, může být ze hry vyloučen.
+Points, bones and prizes are only for fun. They have no value in money.	Body, kosti a ceny jsou jen pro zábavu. Nemají žádnou peněžní hodnotu.
+The game is free. We look after it, but we cannot promise that it will always work without a break.	Hra je zdarma. Staráme se o ni, ale nemůžeme slíbit, že vždy poběží bez výpadku.
+What the game keeps	Co hra ukládá
+Your email and password, for logging in. Other players do not see the email. Nobody sees the password, not even us.	Tvůj e-mail a heslo pro přihlášení. Ostatní hráči e-mail nevidí. Heslo nevidí nikdo, ani my.
+Your dog, country, level, points and progress. Other players see your dog with its name, country, level and points, and where it is in the park.	Tvého psa, zemi, úroveň, body a postup. Ostatní vidí tvého psa, jeho jméno, zemi, úroveň a body a to, kde v parku je.
+The messages and photos you send. Private messages are for you and the other player, but whoever runs the game can technically open them.	Zprávy a fotky, které pošleš. Soukromé zprávy jsou pro tebe a druhého hráče, ale správce hry je technicky může otevřít.
+For the chat: whether you are 16, or the month when the chat opens for you. Nothing else about your age.	Kvůli chatu: zda ti je 16, nebo měsíc, kdy se ti chat otevře. Nic dalšího o tvém věku.
+If you turn on notifications: the address your phone gives for them.	Když zapneš oznámení: adresu, kterou pro ně dá tvůj telefon.
+If something breaks: what broke, and the kind of phone and browser. No names and no messages.	Když se něco pokazí: co se pokazilo a druh telefonu a prohlížeče. Žádná jména ani zprávy.
+There are no ads and no tracking. We do not sell your data.	Žádné reklamy ani sledování. Tvoje údaje neprodáváme.
+Why and where	Proč a kde
+We need this so that you can log in, play with others and be safe in the game.	Potřebujeme to, aby fungovalo přihlášení, hra s ostatními a bezpečí ve hře.
+The game data is with Google Firebase, on servers in the European Union. The login may also be handled outside it. Notifications go through Cloudflare and the game page is on GitHub. These companies see the internet address of your phone.	Data hry jsou u Google Firebase na serverech v Evropské unii. Přihlášení se může zpracovat i mimo ni. Oznámení jdou přes Cloudflare a stránka hry je na GitHubu. Tyto firmy vidí internetovou adresu tvého telefonu.
+Your data stays until you delete it or delete your profile. Reports about bad behaviour may stay longer.	Tvoje údaje zůstávají, dokud je nesmažeš nebo nesmažeš profil. Hlášení o špatném chování mohou zůstat déle.
+Your rights	Tvoje práva
+You can ask to see your data, correct it, get a copy or have it deleted. Write to us and we answer within one month.	Můžeš si vyžádat své údaje, jejich opravu, kopii nebo smazání. Napiš nám a do měsíce odpovíme.
+You can also complain to the data protection office in your country. In Bulgaria it is the Commission for Personal Data Protection.	Můžeš si také stěžovat u úřadu pro ochranu osobních údajů ve své zemi. V Bulharsku je to Komise pro ochranu osobních údajů.
+Contact	Kontakt
+The owner of the game in Bulgaria is responsible for it and for your data.	Za hru a za tvoje údaje odpovídá majitel hry v Bulharsku.
+Delete my profile	Smazat můj profil
+This deletes your login, your dog, all points and progress, and the messages and photos you sent. It cannot be undone.	Smaže se tvoje přihlášení, pes, všechny body a postup i zprávy a fotky, které jsou od tebe. Nejde to vrátit.
+Your password	Tvoje heslo
+Yes, delete everything	Ano, smazat všechno
+Deleting…	Mažu…
+Before the chat	Než otevřeš chat
+When were you born? We ask only once.	Vyber měsíc a rok svého narození. Ptáme se jen jednou.
+Month	Měsíc
+Year	Rok
+The chat is not open for you yet	Chat pro tebe ještě není otevřený
+The chat and the photos will open later. Everything else in the game is yours to play.	Chat a fotky se otevřou později. Všechno ostatní ve hře můžeš hrát.
+Type a name first	Nejdřív napiš jméno
 `;

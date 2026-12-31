@@ -114,7 +114,7 @@ Demo: make the dog hungry and needing to pee	Демо: кучето е глад�
 Cancel	Отказ
 Speed	Скорост
 Strength	Сила
-Agility	Ловкост
+Agility	Аджилити
 Confidence	Увереност
 Solo	Сам
 With people	С хора
@@ -941,7 +941,7 @@ This game has already started	Тази игра вече започна
 came to the park 🐾	дойде в парка
 Level {6}	Ниво {6}
 Walk to {13}	Отиди при {13}
-Only you two see this chat in the game. Messages are stored in the game database, which the club runs.	Само вие двамата виждате този чат в играта. Съобщенията се пазят в базата на играта, която се поддържа от клуба.
+Only you two see this chat in the game. Messages are stored in the game database.	Само вие двамата виждате този чат в играта. Съобщенията се пазят в базата на играта.
 : only you right now	: само ти си тук
 <b>{0} online</b>{1}. Everyone in the game can read this.	<b>{0} онлайн</b>{1}. Всички в играта могат да четат това.
 not in the park	не е в парка
@@ -1533,6 +1533,7 @@ Decline	Отказвам
 Go now	Отиди сега
 Invite again	Покани пак
 Accepted ✓ You go there right after this game.	Прието ✓ Отиваш там веднага след тази игра.
+You left the park. This game is over	Излезе от парка. Тази игра свърши
 Accepted ✓ This game is over, you can go.	Прието ✓ Тази игра свърши, можеш да отидеш.
 You are playing with people now. If you accept, you go there after this game.	Сега играеш с хора. Ако приемеш, отиваш там след тази игра.
 If you accept, the game you are in now stops.	Ако приемеш, сегашната ти игра спира.
@@ -1563,7 +1564,7 @@ Run while the temple falls down behind you	Бягаш, докато храмът
 Fly up	Излети
 👑 For Champions	👑 За шампиони
 Only for Champions	Само за шампиони
-Only for Champions. Win Best in Show at the World Show, and it opens for you.	Само за шампиони. Спечели Best in Show на Световната изложба и ще се отвори за теб.
+Only for Champions. Win Best in Show at the World Show, and it opens for you.	Само за шампиони. Стани Най-добър в изложбата на Световната изложба и ще се отвори за теб.
 Loading…	Зарежда…
 The Rooftops	Покривите
 Run and jump over the roofs of the town at sunset	Тичаш и скачаш по покривите на града по залез
@@ -1620,7 +1621,7 @@ A giant machine hunts you through the night city	Огромна машина т�
 A ship in the storm, eight arms and one glowing eye	Кораб в бурята, осем пипала и едно светещо око
 Climb the mountain that walks	Катери се по планината, която ходи
 A golden key!	Златен ключ!
-Bone Drop: who catches more bones	Bone Drop: кой ще хване повече кости
+Bone Drop: who catches more bones	Дъжд от кокали: кой ще хване повече кости
 The skateboard race	Състезание със скейтборд
 The race through the rainbow rings	Състезание през дъговите пръстени
 One more level to the Flying Island	Още едно ниво до Летящия остров
@@ -1667,11 +1668,11 @@ Every other place is locked until you reach its level. Points come from games, m
 <b>Levels in a place:</b> they go from easy to hard. Win one and the next one opens. The stars show how well you did.	<b>Нива в едно място:</b> вървят от лесно към трудно. Спечели едно и се отваря следващото. Звездите показват колко добре си се справил.
 <b>In the games:</b> the joystick is at the bottom left, the jump button is at the bottom right, and the small arrow at the top left takes you back to the park.	<b>В игрите:</b> джойстикът е долу вляво, бутонът за скок е долу вдясно, а малката стрелка горе вляво те връща в парка.
 <b>Train your dog</b> (in the Map): the skills open with the level. Swim comes by itself at level 3 for the Lake and the Beach, Track at level 9 for the Forest. Big jump, Fast legs and Dig cost bones.	<b>Обучи кучето</b> (в Картата): уменията се отварят с нивото. Плуването идва само на ниво 3 за Езерото и Плажа, Следенето на ниво 9 за Гората. Голям скок, Бързи крака и Копай струват кокали.
-<b>Champion 👑:</b> win the City shows, then the National Circuit, then Best in Show at the World Show. Your dog gets a crown, and the Lost Temple and the Black Gate open.	<b>Шампион 👑:</b> спечели Градския турнир, после Националния турнир, после Best in Show на Световната изложба. Кучето получава корона и се отварят Изгубеният храм и Черната порта.
+<b>Champion 👑:</b> win the City shows, then the National Circuit, then Best in Show at the World Show. Your dog gets a crown, and the Lost Temple and the Black Gate open.	<b>Шампион 👑:</b> спечели Градския турнир, после Националния турнир, после стани Най-добър в изложбата на Световната изложба. Кучето получава корона и се отварят Изгубеният храм и Черната порта.
 <b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Игра с хора:</b> Спортната арена, Рингът и игрите с приятел са за до 5 кучета онлайн.
 Your dog can swim in the Lake and at the Beach	Кучето може да плува в Езерото и на Плажа
 Your dog sees paw prints in the Forest	Кучето вижда следи от лапи в Гората
-Follow the golden trail and press the green button	Следвай златната следа и натисни зеления бутон
+Follow the golden trail and press the orange button	Следвай златната следа и натисни оранжевия бутон
 Open the Map and tap the boss	Отвори Картата и натисни шефа
 You are a Champion: this place is open for you now	Ти си Шампион: това място вече е отворено за теб
 Collect points in the Sports Arena, the Show Ring and Bone Drop	Събирай точки на Спортната арена, Ринга и Дъжд от кокали
@@ -1692,10 +1693,10 @@ Got you! Now {0} chases you	Хвана го! Сега {0} гони теб
 Too fast! Now {0} chases you	Избяга ти! Сега {0} гони теб
 {0} took the bone!	{0} взе кокала!
 You took it! Run home!	Взе го! Тичай към кръга!
-Run after the other dog. The green button is a sprint	Гони другото куче. Зеленият бутон е спринт
+Run after the other dog. The orange button is a sprint	Гони другото куче. Оранжевият бутон е спринт
 Take the golden bone and run to your green circle	Вземи златния кокал и тичай към зеления си кръг
 Catch {0}! {1} s	Хвани {0}! {1} сек
-The green button is a sprint	Зеленият бутон е спринт
+The orange button is a sprint	Оранжевият бутон е спринт
 Run away! {0} s	Бягай! {0} сек
 Turn sharply, sprint, or jump over	Завивай рязко, спринтирай или прескочи
 Run home! {0} : {1} · {2} s	Тичай към кръга! {0} : {1} · {2} сек
@@ -1857,7 +1858,7 @@ The sky in the mirror	Небето в огледалото
 Rings of light	Пръстени от светлина
 One heart, many tiles	Едно сърце, много плочки
 Rainbow rocket	Ракета по дъгата
-<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Мисии за деня</b> (от ниво 4, на таблото със слънцето и в менюто): 5 малки игри всеки ден, всяка с изненада: турбо, огледало, гигант, мини, диско, стар филм, златна или едно сърце. Мини и петте и се отваря <b>съкровището на деня</b>. Идвай всеки ден: съкровището расте, а на всеки 7-ми ден в него има нещо от магазина.
+<b>☀️ Daily missions</b> (from level 2, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Мисии за деня</b> (от ниво 2, на таблото със слънцето и в менюто): 5 малки игри всеки ден, всяка с изненада: турбо, огледало, гигант, мини, диско, стар филм, златна или едно сърце. Мини и петте и се отваря <b>съкровището на деня</b>. Идвай всеки ден: съкровището расте, а на всеки 7-ми ден в него има нещо от магазина.
 Level {0} · {1}/{2} · {3}	Ниво {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> мина пътя от малко кученце до легенда. <b>Златният нашийник</b> е твой, а името ти е в <b>Залата на славата</b>.
 {0} points to level {1}	{0} точки до ниво {1}
@@ -2191,5 +2192,46 @@ Bottom left. A little to walk, all the way to run.	Долу вляво. Леко
 Golden trail	Златна следа
 It leads you to what comes next.	Води те към следващото нещо.
 18 places full of games. They open as your level grows.	18 места, пълни с игри. Отварят се, докато вдигаш ниво.
-5 small games every day, from level 4.	5 малки игри всеки ден, от ниво 4.
+5 small games every day, from level 2.	5 малки игри всеки ден, от ниво 2.
+Rules and privacy	Правила и поверителност
+What the game keeps and your rights	Какво пази играта и какви права имаш
+Short and in plain words	Кратко и с прости думи
+By making a profile you accept the rules of the game.	Като правиш профил, приемаш правилата на играта.
+House rules	Правила на играта
+Be kind. No insults, threats, hate or indecent photos.	Бъди любезен с другите. Без обиди, заплахи, омраза и неприлични снимки.
+Send only photos that are yours. If another person is in the photo, ask them first.	Пращай само свои снимки. Ако на снимката има друг човек, първо го попитай.
+Do not write addresses, phone numbers, passwords or bank details in the chat.	Не пиши в чата адреси, телефони, пароли и банкови данни.
+The chat and the photos are only for people aged 16 or over.	Чатът и снимките са само за хора на 16 и повече години.
+You can block or report a player from the message itself. Anyone who breaks the rules can be removed from the game.	Можеш да блокираш играч или да се оплачеш от него направо от съобщението му. Който нарушава правилата, може да бъде изваден от играта.
+Points, bones and prizes are only for fun. They have no value in money.	Точките, кокалите и наградите са само за забавление. Те не струват пари.
+The game is free. We look after it, but we cannot promise that it will always work without a break.	Играта е безплатна. Грижим се за нея, но не можем да обещаем, че винаги ще работи без прекъсване.
+What the game keeps	Какво пази играта
+Your email and password, for logging in. Other players do not see the email. Nobody sees the password, not even us.	Имейла и паролата ти за влизане. Другите играчи не виждат имейла. Паролата не я вижда никой, дори и ние.
+Your dog, country, level, points and progress. Other players see your dog with its name, country, level and points, and where it is in the park.	Кучето, държавата, нивото, точките и напредъка ти. Другите виждат кучето ти с името, държавата, нивото и точките му, и къде е в парка.
+The messages and photos you send. Private messages are for you and the other player, but whoever runs the game can technically open them.	Съобщенията и снимките, които пращаш. Личните съобщения са за теб и другия играч, но този, който поддържа играта, технически може да ги отвори.
+For the chat: whether you are 16, or the month when the chat opens for you. Nothing else about your age.	За чата: дали имаш 16 години, или месеца, в който чатът ще се отвори за теб. Нищо друго за възрастта ти.
+If you turn on notifications: the address your phone gives for them.	Ако включиш известията: адреса, който телефонът ти дава за тях.
+If something breaks: what broke, and the kind of phone and browser. No names and no messages.	Ако нещо се развали: какво се е развалило и какъв е телефонът и браузърът. Без имена и без съобщения.
+There are no ads and no tracking. We do not sell your data.	Няма реклами и не те следим. Не продаваме данните ти.
+Why and where	Защо и къде
+We need this so that you can log in, play with others and be safe in the game.	Трябва ни, за да влизаш, да играеш с другите и да си в безопасност в играта.
+The game data is with Google Firebase, on servers in the European Union. The login may also be handled outside it. Notifications go through Cloudflare and the game page is on GitHub. These companies see the internet address of your phone.	Данните на играта са в Google Firebase, на сървъри в Европейския съюз. Влизането може да се обработва и извън него. Известията минават през Cloudflare, а страницата на играта е в GitHub. Тези фирми виждат интернет адреса на телефона ти.
+Your data stays until you delete it or delete your profile. Reports about bad behaviour may stay longer.	Данните ти стоят, докато не ги изтриеш или не изтриеш профила си. Оплакванията за лошо поведение може да останат по-дълго.
+Your rights	Твоите права
+You can ask to see your data, correct it, get a copy or have it deleted. Write to us and we answer within one month.	Можеш да поискаш да видиш данните си, да ги поправиш, да получиш копие или да бъдат изтрити. Пиши ни и ще отговорим до един месец.
+You can also complain to the data protection office in your country. In Bulgaria it is the Commission for Personal Data Protection.	Можеш и да се оплачеш в службата за защита на данните в твоята държава. В България това е Комисията за защита на личните данни.
+Contact	За връзка
+The owner of the game in Bulgaria is responsible for it and for your data.	За играта и за данните ти отговаря собственикът на играта в България.
+Delete my profile	Изтрий профила ми
+This deletes your login, your dog, all points and progress, and the messages and photos you sent. It cannot be undone.	Така се изтриват входът ти, кучето, всички точки и напредък и съобщенията и снимките, които си пратил. Не може да се върне.
+Your password	Твоята парола
+Yes, delete everything	Да, изтрий всичко
+Deleting…	Изтривам…
+Before the chat	Преди чата
+When were you born? We ask only once.	Избери месеца и годината си на раждане. Питаме само веднъж.
+Month	Месец
+Year	Година
+The chat is not open for you yet	Чатът още не е отворен за теб
+The chat and the photos will open later. Everything else in the game is yours to play.	Чатът и снимките ще се отворят по-късно. Всичко друго в играта е твое.
+Type a name first	Първо напиши име
 `;

@@ -939,7 +939,7 @@ This game has already started	Acest joc a început deja
 came to the park 🐾	a venit în parc
 Level {6}	Nivelul {6}
 Walk to {13}	Mergi la {13}
-Only you two see this chat in the game. Messages are stored in the game database, which the club runs.	Doar voi doi vedeți acest chat în joc. Mesajele se păstrează în baza de date a jocului, administrată de club.
+Only you two see this chat in the game. Messages are stored in the game database.	Doar voi doi vedeți acest chat în joc. Mesajele se păstrează în baza de date a jocului.
 : only you right now	: doar tu acum
 <b>{0} online</b>{1}. Everyone in the game can read this.	<b>{0} online</b>{1}. Toți cei din joc pot citi asta.
 not in the park	nu e în parc
@@ -1508,6 +1508,7 @@ Decline	Refuz
 Go now	Mergi acum
 Invite again	Invită din nou
 Accepted ✓ You go there right after this game.	Acceptat ✓ Mergi acolo imediat după acest joc.
+You left the park. This game is over	Ai ieșit din parc. Acest joc s-a terminat
 Accepted ✓ This game is over, you can go.	Acceptat ✓ Acest joc s-a terminat, poți merge.
 You are playing with people now. If you accept, you go there after this game.	Acum joci cu alți oameni. Dacă accepți, mergi acolo după acest joc.
 If you accept, the game you are in now stops.	Dacă accepți, jocul în care ești acum se oprește.
@@ -1671,7 +1672,7 @@ Every other place is locked until you reach its level. Points come from games, m
 <b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Joc cu oameni:</b> Arena sportivă, Ringul și jocurile cu un prieten sunt pentru până la 5 câini online.
 Your dog can swim in the Lake and at the Beach	Câinele poate înota în Lac și la Plajă
 Your dog sees paw prints in the Forest	Câinele vede urmele de labe în Pădure
-Follow the golden trail and press the green button	Urmează dâra de aur și apasă butonul verde
+Follow the golden trail and press the orange button	Urmează dâra de aur și apasă butonul portocaliu
 Open the Map and tap the boss	Deschide Harta și apasă pe boss
 You are a Champion: this place is open for you now	Ești Campion: locul acesta este deschis acum pentru tine
 Collect points in the Sports Arena, the Show Ring and Bone Drop	Adună puncte la Arena sportivă, Ring și Ploaia de oase
@@ -1692,10 +1693,10 @@ Got you! Now {0} chases you	L-ai prins! Acum {0} te aleargă
 Too fast! Now {0} chases you	Prea rapid! Acum {0} te aleargă
 {0} took the bone!	{0} a luat osul!
 You took it! Run home!	L-ai luat! Fugi la cerc!
-Run after the other dog. The green button is a sprint	Aleargă după celălalt câine. Butonul verde este sprint
+Run after the other dog. The orange button is a sprint	Aleargă după celălalt câine. Butonul portocaliu este sprint
 Take the golden bone and run to your green circle	Ia osul de aur și fugi la cercul tău verde
 Catch {0}! {1} s	Prinde-l pe {0}! {1} s
-The green button is a sprint	Butonul verde este sprint
+The orange button is a sprint	Butonul portocaliu este sprint
 Run away! {0} s	Fugi! {0} s
 Turn sharply, sprint, or jump over	Virează brusc, sprintează sau sari
 Run home! {0} : {1} · {2} s	Fugi la cerc! {0} : {1} · {2} s
@@ -1857,7 +1858,7 @@ The sky in the mirror	Cerul din oglindă
 Rings of light	Inele de lumină
 One heart, many tiles	O inimă, multe plăci
 Rainbow rocket	Racheta curcubeu
-<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misiunile zilei</b> (de la nivelul 4, la panoul cu soare și în meniu): 5 jocuri mici în fiecare zi, fiecare cu o surpriză: turbo, oglindă, uriaș, mini, disco, film vechi, de aur sau o inimă. Termină-le pe toate 5 și se deschide <b>comoara zilei</b>. Vino în fiecare zi: comoara crește, iar în fiecare a 7-a zi are ceva din magazin.
+<b>☀️ Daily missions</b> (from level 2, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misiunile zilei</b> (de la nivelul 2, la panoul cu soare și în meniu): 5 jocuri mici în fiecare zi, fiecare cu o surpriză: turbo, oglindă, uriaș, mini, disco, film vechi, de aur sau o inimă. Termină-le pe toate 5 și se deschide <b>comoara zilei</b>. Vino în fiecare zi: comoara crește, iar în fiecare a 7-a zi are ceva din magazin.
 Level {0} · {1}/{2} · {3}	Nivelul {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b> a ajuns din cățeluș mic o legendă. <b>Zgarda de aur</b> e a ta, iar numele tău e în <b>Sala celebrităților</b>.
 {0} points to level {1}	{0} puncte până la nivelul {1}
@@ -2191,5 +2192,46 @@ Bottom left. A little to walk, all the way to run.	Stânga jos. Puțin: merge. P
 Golden trail	Urma aurie
 It leads you to what comes next.	Te duce la ce urmează.
 18 places full of games. They open as your level grows.	18 locuri pline de jocuri. Se deschid când crești în nivel.
-5 small games every day, from level 4.	5 jocuri mici în fiecare zi, de la nivelul 4.
+5 small games every day, from level 2.	5 jocuri mici în fiecare zi, de la nivelul 2.
+Rules and privacy	Reguli și confidențialitate
+What the game keeps and your rights	Ce păstrează jocul și ce drepturi ai
+Short and in plain words	Pe scurt și pe înțeles
+By making a profile you accept the rules of the game.	Când îți faci un profil, accepți regulile jocului.
+House rules	Regulile jocului
+Be kind. No insults, threats, hate or indecent photos.	Poartă-te frumos. Fără insulte, amenințări, ură sau poze indecente.
+Send only photos that are yours. If another person is in the photo, ask them first.	Trimite doar pozele tale. Dacă în poză este altcineva, întreabă mai întâi.
+Do not write addresses, phone numbers, passwords or bank details in the chat.	Nu scrie în chat adrese, telefoane, parole sau date bancare.
+The chat and the photos are only for people aged 16 or over.	Chatul și pozele sunt doar pentru persoane de cel puțin 16 ani.
+You can block or report a player from the message itself. Anyone who breaks the rules can be removed from the game.	Poți bloca sau raporta un jucător chiar din mesajul lui. Cine încalcă regulile poate fi scos din joc.
+Points, bones and prizes are only for fun. They have no value in money.	Punctele, oasele și premiile sunt doar pentru distracție. Nu valorează bani.
+The game is free. We look after it, but we cannot promise that it will always work without a break.	Jocul este gratuit. Avem grijă de el, dar nu putem promite că va merge mereu fără întreruperi.
+What the game keeps	Ce păstrează jocul
+Your email and password, for logging in. Other players do not see the email. Nobody sees the password, not even us.	E-mailul și parola, pentru autentificare. Ceilalți jucători nu văd e-mailul. Parola nu o vede nimeni, nici măcar noi.
+Your dog, country, level, points and progress. Other players see your dog with its name, country, level and points, and where it is in the park.	Câinele, țara, nivelul, punctele și progresul tău. Ceilalți îți văd câinele cu numele, țara, nivelul și punctele lui și locul unde este în parc.
+The messages and photos you send. Private messages are for you and the other player, but whoever runs the game can technically open them.	Mesajele și pozele pe care le trimiți. Mesajele private sunt pentru tine și celălalt jucător, dar cine administrează jocul le poate deschide tehnic.
+For the chat: whether you are 16, or the month when the chat opens for you. Nothing else about your age.	Pentru chat: dacă ai 16 ani sau luna în care chatul se deschide pentru tine. Nimic altceva despre vârsta ta.
+If you turn on notifications: the address your phone gives for them.	Dacă pornești notificările: adresa pe care o dă telefonul pentru ele.
+If something breaks: what broke, and the kind of phone and browser. No names and no messages.	Dacă se strică ceva: ce s-a stricat și tipul de telefon și browser. Fără nume și fără mesaje.
+There are no ads and no tracking. We do not sell your data.	Nu există reclame și nu te urmărim. Nu îți vindem datele.
+Why and where	De ce și unde
+We need this so that you can log in, play with others and be safe in the game.	Avem nevoie de ele ca să poți intra, să te joci cu alții și să fii în siguranță în joc.
+The game data is with Google Firebase, on servers in the European Union. The login may also be handled outside it. Notifications go through Cloudflare and the game page is on GitHub. These companies see the internet address of your phone.	Datele jocului sunt la Google Firebase, pe servere din Uniunea Europeană. Autentificarea poate fi procesată și în afara ei. Notificările trec prin Cloudflare, iar pagina jocului este pe GitHub. Aceste firme văd adresa de internet a telefonului tău.
+Your data stays until you delete it or delete your profile. Reports about bad behaviour may stay longer.	Datele rămân până le ștergi sau îți ștergi profilul. Raportările pentru comportament urât pot rămâne mai mult.
+Your rights	Drepturile tale
+You can ask to see your data, correct it, get a copy or have it deleted. Write to us and we answer within one month.	Poți cere să îți vezi datele, să le corectezi, să primești o copie sau să fie șterse. Scrie-ne și răspundem în cel mult o lună.
+You can also complain to the data protection office in your country. In Bulgaria it is the Commission for Personal Data Protection.	Poți face plângere și la autoritatea pentru protecția datelor din țara ta. În Bulgaria este Comisia pentru Protecția Datelor cu Caracter Personal.
+Contact	Contact
+The owner of the game in Bulgaria is responsible for it and for your data.	Proprietarul jocului, din Bulgaria, răspunde de joc și de datele tale.
+Delete my profile	Șterge-mi profilul
+This deletes your login, your dog, all points and progress, and the messages and photos you sent. It cannot be undone.	Se șterg autentificarea, câinele, toate punctele și progresul, precum și mesajele și pozele trimise. Nu se poate anula.
+Your password	Parola ta
+Yes, delete everything	Da, șterge tot
+Deleting…	Se șterge…
+Before the chat	Înainte de chat
+When were you born? We ask only once.	Când te-ai născut? Întrebăm o singură dată.
+Month	Luna
+Year	Anul
+The chat is not open for you yet	Chatul nu este încă deschis pentru tine
+The chat and the photos will open later. Everything else in the game is yours to play.	Chatul și pozele se vor deschide mai târziu. Tot restul jocului este al tău.
+Type a name first	Scrie mai întâi un nume
 `;

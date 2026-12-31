@@ -770,7 +770,7 @@ Your started show will be replaced.	Cuirfear an seó nua in áit an tseó a thos
 {0} invites you	Tugann {0} cuireadh duit
 came to the park 🐾	tháinig sé go dtí an pháirc 🐾
 Level {6}	Leibhéal {6}
-Only you two see this chat in the game. Messages are stored in the game database, which the club runs.	Ní fheiceann ach sibhse beirt an comhrá seo sa chluiche. Stóráiltear teachtaireachtaí i mbunachar sonraí an chluiche, atá faoi chúram an chlub.
+Only you two see this chat in the game. Messages are stored in the game database.	Ní fheiceann ach sibhse beirt an comhrá seo sa chluiche. Stóráiltear teachtaireachtaí i mbunachar sonraí an chluiche.
 : only you right now	: níl ann ach tusa anois
 <b>{0} online</b>{1}. Everyone in the game can read this.	<b>{0} ar líne</b>{1}. Is féidir le gach duine sa chluiche é seo a léamh.
 not in the park	níl sé sa pháirc
@@ -970,6 +970,7 @@ Decline	Diúltaigh
 Go now	Téigh anois
 Invite again	Tabhair cuireadh arís
 Accepted ✓ You go there right after this game.	Glactha ✓ Rachaidh tú ann díreach tar éis an chluiche seo.
+You left the park. This game is over	D’fhág tú an pháirc. Tá an cluiche seo thart
 Accepted ✓ This game is over, you can go.	Glactha ✓ Tá an cluiche seo thart, is féidir leat dul.
 You are playing with people now. If you accept, you go there after this game.	Tá tú ag imirt le daoine anois. Má ghlacann tú leis, rachaidh tú ann tar éis an chluiche seo.
 If you accept, the game you are in now stops.	Má ghlacann tú leis, stopfaidh an cluiche ina bhfuil tú anois.
@@ -1099,7 +1100,7 @@ Every other place is locked until you reach its level. Points come from games, m
 <b>Playing with people:</b> the Sports Arena, the Show Ring and the games with a friend are for up to 5 dogs online.	<b>Ag imirt le daoine:</b> tá an Airéine Spóirt, Fáinne an Seó agus na cluichí le cara ann do suas le 5 mhadra ar líne.
 Your dog can swim in the Lake and at the Beach	Is féidir le do mhadra snámh sa Loch agus ag an Trá
 Your dog sees paw prints in the Forest	Feiceann do mhadra loirg lapaí san Fhoraois
-Follow the golden trail and press the green button	Lean an rian órga agus brúigh an cnaipe glas
+Follow the golden trail and press the orange button	Lean an rian órga agus brúigh an cnaipe oráiste
 Open the Map and tap the boss	Oscail an Léarscáil agus tapáil an bos
 You are a Champion: this place is open for you now	Is Curadh thú: tá an áit seo oscailte duit anois
 Collect points in the Sports Arena, the Show Ring and Bone Drop	Bailigh pointí san Airéine Spóirt, i bhFáinne an Seó agus i mBáisteach Cnámh
@@ -1119,10 +1120,10 @@ Got you! Now {0} chases you	Rug mé ort! Anois tá {0} i do dhiaidh
 Too fast! Now {0} chases you	Róthapa! Anois tá {0} i do dhiaidh
 {0} took the bone!	Thóg {0} an chnámh!
 You took it! Run home!	Thóg tú í! Rith abhaile!
-Run after the other dog. The green button is a sprint	Rith i ndiaidh an mhadra eile. Ráib atá sa chnaipe glas
+Run after the other dog. The orange button is a sprint	Rith i ndiaidh an mhadra eile. Ráib atá sa chnaipe oráiste
 Take the golden bone and run to your green circle	Tóg an chnámh órga agus rith go dtí do chiorcal glas
 Catch {0}! {1} s	Beir ar {0}! {1} s
-The green button is a sprint	Ráib atá sa chnaipe glas
+The orange button is a sprint	Ráib atá sa chnaipe oráiste
 Run away! {0} s	Rith leat! {0} s
 Turn sharply, sprint, or jump over	Cas go géar, déan ráib, nó léim thairis
 Run home! {0} : {1} · {2} s	Rith abhaile! {0} : {1} · {2} s
@@ -1272,7 +1273,7 @@ The sky in the mirror	An spéir sa scáthán
 Rings of light	Fáinní solais
 One heart, many tiles	Croí amháin, go leor leacán
 Rainbow rocket	Roicéad tuar ceatha
-<b>☀️ Daily missions</b> (from level 4, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misin an lae</b> (ó leibhéal 4, ag an gclár leis an ngrian agus sa roghchlár): 5 chluiche bheaga gach lá, iontas i ngach ceann: turbo, scáthán, fathach, mion, dioscó, seanscannán, órga nó croí amháin. Déan na 5 go léir agus osclaíonn <b>stór an lae</b>. Tar gach lá: fásann an stór, agus gach 7ú lá bíonn rud éigin ón siopa ann.
+<b>☀️ Daily missions</b> (from level 2, at the board with the sun and in the menu): 5 small games every day, each with a surprise: turbo, mirror, giant, mini, disco, old film, golden or one heart. Do all 5 and the <b>treasure of the day</b> opens. Come every day: the treasure grows, and on every 7th day there is something from the shop in it.	<b>☀️ Misin an lae</b> (ó leibhéal 2, ag an gclár leis an ngrian agus sa roghchlár): 5 chluiche bheaga gach lá, iontas i ngach ceann: turbo, scáthán, fathach, mion, dioscó, seanscannán, órga nó croí amháin. Déan na 5 go léir agus osclaíonn <b>stór an lae</b>. Tar gach lá: fásann an stór, agus gach 7ú lá bíonn rud éigin ón siopa ann.
 Level {0} · {1}/{2} · {3}	Leibhéal {0} · {1}/{2} · {3}
 <b>{0}</b> went from a small puppy to a Legend. The <b>golden collar</b> is yours, and your name is in the <b>Hall of Fame</b>.	<b>{0}</b>: ó choileán beag go Finscéal. Is leatsa an <b>coiléar órga</b>, agus tá d’ainm i <b>Halla na Laochra</b>.
 {0} points to level {1}	{0} pointe go leibhéal {1}
@@ -1634,5 +1635,46 @@ Bottom left. A little to walk, all the way to run.	Ag bun ar chlé. Beagán: si�
 Golden trail	Rian órga
 It leads you to what comes next.	Treoraíonn sé thú go dtí an chéad rud eile.
 18 places full of games. They open as your level grows.	18 áit lán de chluichí. Osclaíonn siad de réir mar a ardaíonn do leibhéal.
-5 small games every day, from level 4.	5 chluiche bheaga gach lá, ó leibhéal 4.
+5 small games every day, from level 2.	5 chluiche bheaga gach lá, ó leibhéal 2.
+Rules and privacy	Rialacha agus príobháideachas
+What the game keeps and your rights	Cad a choinníonn an cluiche agus do chearta
+Short and in plain words	Go gairid agus i bhfocail shimplí
+By making a profile you accept the rules of the game.	Nuair a dhéanann tú próifíl, glacann tú le rialacha an chluiche.
+House rules	Rialacha an chluiche
+Be kind. No insults, threats, hate or indecent photos.	Bí cineálta. Gan maslaí, bagairtí, fuath ná grianghraif mhígheanasacha.
+Send only photos that are yours. If another person is in the photo, ask them first.	Ná seol ach do ghrianghraif féin. Má tá duine eile sa ghrianghraf, fiafraigh de ar dtús.
+Do not write addresses, phone numbers, passwords or bank details in the chat.	Ná scríobh seoltaí, uimhreacha gutháin, pasfhocail ná sonraí bainc sa chomhrá.
+The chat and the photos are only for people aged 16 or over.	Is do dhaoine 16 bliana d’aois nó níos sine amháin an comhrá agus na grianghraif.
+You can block or report a player from the message itself. Anyone who breaks the rules can be removed from the game.	Is féidir leat imreoir a bhlocáil nó a thuairisciú ón teachtaireacht féin. Is féidir duine a bhriseann na rialacha a chur as an gcluiche.
+Points, bones and prizes are only for fun. They have no value in money.	Níl sna pointí, sna cnámha ná sna duaiseanna ach spraoi. Níl luach airgid orthu.
+The game is free. We look after it, but we cannot promise that it will always work without a break.	Tá an cluiche saor in aisce. Tugaimid aire dó, ach ní féidir linn a gheallúint go n-oibreoidh sé i gcónaí gan bhriseadh.
+What the game keeps	Cad a choinníonn an cluiche
+Your email and password, for logging in. Other players do not see the email. Nobody sees the password, not even us.	Do ríomhphost agus do phasfhocal, chun logáil isteach. Ní fheiceann imreoirí eile an ríomhphost. Ní fheiceann aon duine an pasfhocal, ná sinne fiú.
+Your dog, country, level, points and progress. Other players see your dog with its name, country, level and points, and where it is in the park.	Do mhadra, do thír, do leibhéal, do phointí agus do dhul chun cinn. Feiceann imreoirí eile do mhadra lena ainm, a thír, a leibhéal agus a phointí, agus an áit a bhfuil sé sa pháirc.
+The messages and photos you send. Private messages are for you and the other player, but whoever runs the game can technically open them.	Na teachtaireachtaí agus na grianghraif a sheolann tú. Is duitse agus don imreoir eile na teachtaireachtaí príobháideacha, ach d’fhéadfadh an té a reáchtálann an cluiche iad a oscailt go teicniúil.
+For the chat: whether you are 16, or the month when the chat opens for you. Nothing else about your age.	Don chomhrá: an bhfuil tú 16, nó an mhí a n-osclóidh an comhrá duit. Dada eile faoi d’aois.
+If you turn on notifications: the address your phone gives for them.	Má chuireann tú fógraí ar siúl: an seoladh a thugann do ghuthán dóibh.
+If something breaks: what broke, and the kind of phone and browser. No names and no messages.	Má bhriseann rud éigin: cad a bhris, agus an cineál gutháin agus brabhsálaí. Gan ainmneacha ná teachtaireachtaí.
+There are no ads and no tracking. We do not sell your data.	Níl aon fhógraí ná lorgaireacht ann. Ní dhíolaimid do chuid sonraí.
+Why and where	Cén fáth agus cén áit
+We need this so that you can log in, play with others and be safe in the game.	Teastaíonn sé seo uainn ionas gur féidir leat logáil isteach, imirt le daoine eile agus a bheith slán sa chluiche.
+The game data is with Google Firebase, on servers in the European Union. The login may also be handled outside it. Notifications go through Cloudflare and the game page is on GitHub. These companies see the internet address of your phone.	Tá sonraí an chluiche ag Google Firebase, ar fhreastalaithe san Aontas Eorpach. D’fhéadfaí an logáil isteach a láimhseáil lasmuigh de freisin. Téann fógraí trí Cloudflare agus tá leathanach an chluiche ar GitHub. Feiceann na comhlachtaí seo seoladh idirlín do ghutháin.
+Your data stays until you delete it or delete your profile. Reports about bad behaviour may stay longer.	Fanann do shonraí go dtí go scriosann tú iad nó do phróifíl. D’fhéadfadh tuairiscí faoi dhrochiompar fanacht níos faide.
+Your rights	Do chearta
+You can ask to see your data, correct it, get a copy or have it deleted. Write to us and we answer within one month.	Is féidir leat iarraidh do shonraí a fheiceáil, a cheartú, cóip a fháil nó iad a scriosadh. Scríobh chugainn agus freagróimid laistigh de mhí.
+You can also complain to the data protection office in your country. In Bulgaria it is the Commission for Personal Data Protection.	Is féidir leat gearán a dhéanamh freisin leis an oifig cosanta sonraí i do thír. Sa Bhulgáir is é an Coimisiún um Chosaint Sonraí Pearsanta é.
+Contact	Teagmháil
+The owner of the game in Bulgaria is responsible for it and for your data.	Tá úinéir an chluiche sa Bhulgáir freagrach as agus as do chuid sonraí.
+Delete my profile	Scrios mo phróifíl
+This deletes your login, your dog, all points and progress, and the messages and photos you sent. It cannot be undone.	Scriostar do logáil isteach, do mhadra, na pointí agus an dul chun cinn go léir, agus na teachtaireachtaí agus na grianghraif a sheol tú. Ní féidir é a chur ar ais.
+Your password	Do phasfhocal
+Yes, delete everything	Scrios gach rud
+Deleting…	Á scriosadh…
+Before the chat	Roimh an gcomhrá
+When were you born? We ask only once.	Cathain a rugadh tú? Ní chuirimid an cheist ach uair amháin.
+Month	Mí
+Year	Bliain
+The chat is not open for you yet	Níl an comhrá oscailte duit fós
+The chat and the photos will open later. Everything else in the game is yours to play.	Osclóidh an comhrá agus na grianghraif níos déanaí. Is leatsa gach rud eile sa chluiche.
+Type a name first	Scríobh ainm ar dtús
 `;
